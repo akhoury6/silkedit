@@ -264,6 +264,12 @@ cheats:
         HasArboriumMap: true
         HasAqueductMap: true
         HasWeavehomeMap: true
+        HasBayTownMap: true
+        HasBaySeaMap: true
+        HasBayFortMap: true
+        HasBlueIslandMap: true
+        HasBayGalleonMap: true
+        HasBayKelpForestMap: true
         hasPinBench: true
         hasPinCocoon: false
         hasPinShop: true
@@ -282,6 +288,554 @@ cheats:
             Data:
               Amount: 1
               IsSeenMask: 255
+              AmountWhileHidden: 0
+  all_reelbugs:
+    data:
+      playerData:
+        seenReelbugMsg: true
+        ReelbugsDeposited:
+          savedData:
+          - Name: Reelbug Spindle
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Sea Slug
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Prawn Baby
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Flit
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Sea Crab
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Urchin
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Cucumber
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Hermit Basic
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Hermit Pod
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Hermit Point
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Red Crab
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Blue Prawn
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Blue Tock
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Deep Jelly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Seahorse
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Worm
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Kelp Jelly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Jelly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Blue Jelly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Deep Worm
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Grand Jelly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Deep Fly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Moss
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Dragonfly
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Bone Worm Tiny
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Bone Basic
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Bone Worm
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Rock
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Rock Glow
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Tar Slug
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Bone Urchin
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Sail
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Redleaf
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Greyrag
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Chunky
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Wispcroak
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Pondskater
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Stick Insect
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Kite
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Servitor
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Gold Spindle
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Angel
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Cauldron Bug
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Shardswimmer
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Coralnut
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Iceshard
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Iceflake
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Grand Iceflake
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Scuttler
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Mucklip
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Mosquito Larva
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Swamp Worm
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Muckbaby
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Goldsack
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Mosquito Spit Larva
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Gourd
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Redwing
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug White Flit
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Long Kite
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+          - Name: Reelbug Cloverleaf
+            Data:
+              IsDeposited: true
+              HasSeenInRelicBoard: true
+        Collectables:
+          savedData:
+          - Name: Reelbug Spindle
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Sea Slug
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Prawn Baby
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Flit
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Sea Crab
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Urchin
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Cucumber
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Hermit Basic
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Hermit Pod
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Hermit Point
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Red Crab
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Blue Prawn
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Blue Tock
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Deep Jelly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Seahorse
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Worm
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Kelp Jelly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Jelly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Blue Jelly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Deep Worm
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Grand Jelly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Deep Fly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Moss
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Dragonfly
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Bone Worm Tiny
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Bone Basic
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Bone Worm
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Rock
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Rock Glow
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Tar Slug
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Bone Urchin
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Sail
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Redleaf
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Greyrag
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Chunky
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Wispcroak
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Pondskater
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Stick Insect
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Kite
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Servitor
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Gold Spindle
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Angel
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Cauldron Bug
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Shardswimmer
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Coralnut
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Iceshard
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Iceflake
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Grand Iceflake
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Scuttler
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Mucklip
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Mosquito Larva
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Swamp Worm
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Muckbaby
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Goldsack
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Mosquito Spit Larva
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Gourd
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Redwing
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug White Flit
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Long Kite
+            Data:
+              Amount: 0
+              IsSeenMask: 0
+              AmountWhileHidden: 0
+          - Name: Reelbug Cloverleaf
+            Data:
+              Amount: 0
+              IsSeenMask: 0
               AmountWhileHidden: 0
   all_spells:
     data:
@@ -756,6 +1310,34 @@ cheats:
               HasBeenSeen: true
               HasBeenSelected: false
               AmountLeft: 100
+          - Name: Treasure Tracker
+            Data:
+              IsUnlocked: true
+              IsHidden: false
+              HasBeenSeen: true
+              HasBeenSelected: false
+              AmountLeft: 100
+          - Name: Salt Satchel
+            Data:
+              IsUnlocked: true
+              IsHidden: false
+              HasBeenSeen: true
+              HasBeenSelected: false
+              AmountLeft: 100
+          - Name: Dustpilo
+            Data:
+              IsUnlocked: true
+              IsHidden: false
+              HasBeenSeen: true
+              HasBeenSelected: false
+              AmountLeft: 100
+          - Name: Deep Pearl
+            Data:
+              IsUnlocked: true
+              IsHidden: false
+              HasBeenSeen: true
+              HasBeenSelected: false
+              AmountLeft: 100
         ToolLiquids:
           savedData:
           - Name: Flea Brew
@@ -863,7 +1445,7 @@ cheats:
               IsAccepted: true
               CompletedCount: 0
               IsCompleted: true
-              WasEverCompleted: false
+              WasEverCompleted: true
   easy_dice_game_win:
     data:
       playerData:
@@ -909,6 +1491,11 @@ cheats:
               Amount: 100
               IsSeenMask: 1
               AmountWhileHidden: 0
+          - Name: Rosary_Set_Huge_Pearl
+            Data:
+              Amount: 100
+              IsSeenMask: 1
+              AmountWhileHidden: 0
           - Name: Shard Pouch
             Data:
               Amount: 100
@@ -943,6 +1530,28 @@ cheats:
     data:
       playerData:
         ConstructedFarsight: true
+  give_linecaster:
+    data:
+      playerData:
+        hasLavaLure: true
+        HasLocketLure: true
+        LinecasterToolState: 1
+        Tools:
+          savedData:
+          - Name: Linecaster
+            Data:
+              IsUnlocked: true
+              IsHidden: false
+              HasBeenSeen: true
+              HasBeenSelected: false
+              AmountLeft: 0
+        Collectables:
+          savedData:
+          - Name: Linecaster Lures
+            Data:
+              Amount: 0
+              IsSeenMask: 4
+              AmountWhileHidden: 0
   quill_none:
     data:
       playerData:
@@ -1144,6 +1753,14 @@ reference:
               Data:
                 IsUnlocked: true
                 DisplayNewIndicator: false
+            - Name: Seafarer
+              Data:
+                IsUnlocked: true
+                DisplayNewIndicator: false
+            - Name: Seafarer_v2
+              Data:
+                IsUnlocked: true
+                DisplayNewIndicator: false
   full_crests:
     playerData:
       CurrentCrestID: Hunter_v3
@@ -1299,6 +1916,44 @@ reference:
           Data:
             IsUnlocked: true
             Slots:
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            DisplayNewIndicator: false
+        - Name: Seafarer
+          Data:
+            IsUnlocked: true
+            Slots:
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
+            DisplayNewIndicator: false
+        - Name: Seafarer_v2
+          Data:
+            IsUnlocked: true
+            Slots:
+            - EquippedTool: ''
+              IsUnlocked: false
+            - EquippedTool: ''
+              IsUnlocked: false
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''

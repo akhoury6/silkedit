@@ -82,27 +82,61 @@ module Silkedit::Cheat
       )
     end
 
+    # Earlier versions an upgraded crest takes its tools and opened slots from, nearest first
+    CREST_UPGRADE_SOURCES = {
+      'Hunter_v2' => %w[Hunter],
+      'Hunter_v3' => %w[Hunter_v2 Hunter],
+      'Seafarer_v2' => %w[Seafarer]
+    }.freeze
+    # The final version an equipped crest is moved up to
+    CREST_FINAL_VERSIONS = { 'Hunter' => 'Hunter_v3', 'Hunter_v2' => 'Hunter_v3', 'Seafarer' => 'Seafarer_v2' }.freeze
+
+    # Copies of the empty slot layouts, so the save never shares objects with the reference data
+    def self.crest_slot_layout(crest_name)
+      crest = @cheatdata['reference']['full_crests']['playerData']['ToolEquips']['savedData'].find { |c| c['Name'] == crest_name }
+      slots = crest&.dig('Data', 'Slots')
+      slots.nil? ? nil : Marshal.load(Marshal.dump(slots))
+    end
+
     def all_crests
       cheatdata = Silkedit::Cheat::SilksongCheats.module_eval { @cheatdata }
-      Rbcli.log.info "Applying cheat all_crests", 'CHEATS'
-      Silkedit::Cheat.merge_cheat(@data, cheatdata['reference']['all_crests'], should_merge_arrays: true)
-      %w[CurrentCrestID PreviousCrestID].each do |equip|
-        %w[Hunter Hunter_v2].each do |hunter_crest_version|
-          @data['playerData'][equip] = 'Hunter_v3' if @data['playerData'][equip] == hunter_crest_version
+      Rbcli.log.info 'Applying cheat all_crests', 'CHEATS'
+      @data['playerData']['ToolEquips'] ||= {}
+      saved = (@data['playerData']['ToolEquips']['savedData'] ||= [])
+      has_slots = ->(crest) { !crest.nil? && !(crest.dig('Data', 'Slots') || []).empty? }
+      cheatdata['reference']['all_crests']['data']['playerData']['ToolEquips']['savedData'].each do |ref|
+        name = ref['Name']
+        crest = saved.find { |c| c['Name'] == name }
+        saved << (crest = { 'Name' => name }) if crest.nil?
+        data = crest['Data'] || {}
+        # Only a crest without slots is filled in. Slots and tools of crests already in the save are kept.
+        unless has_slots.call(crest)
+          source = (CREST_UPGRADE_SOURCES[name] || [])
+            .map { |source_name| saved.find { |c| c['Name'] == source_name } }
+            .find { |c| has_slots.call(c) && c.dig('Data', 'IsUnlocked') }
+          slots = source.nil? ? Silkedit::Cheat::SilksongCheats.crest_slot_layout(name) : Marshal.load(Marshal.dump(source['Data']['Slots']))
+          data = { 'IsUnlocked' => true, 'Slots' => slots || [] }.merge(data.reject { |k, _v| %w[IsUnlocked Slots].include?(k) })
         end
+        data['IsUnlocked'] = true
+        data['DisplayNewIndicator'] = false
+        crest['Data'] = data
+      end
+      # Move an equipped crest up to its final version
+      %w[CurrentCrestID PreviousCrestID].each do |equip|
+        current = @data['playerData'][equip]
+        @data['playerData'][equip] = CREST_FINAL_VERSIONS[current] if CREST_FINAL_VERSIONS.key?(current)
       end
       :success
     end
 
     def all_crest_unlocks
       Rbcli.log.info 'Applying cheat all_crest_unlocks', 'CHEATS'
-      cheatdata = Silkedit::Cheat::SilksongCheats.module_eval { @cheatdata }
       @data['playerData']['ToolEquips']['savedData'].each do |crest|
+        crest['Data'] = {} if crest['Data'].nil?
         if crest['Data']['Slots'].nil? || crest['Data']['Slots'].empty?
-          newcrest = cheatdata['reference']['full_crests']['playerData']['ToolEquips']['savedData'].find { |c| c['Name'] == crest['Name'] }
-          next if newcrest.nil?
-          crest['Data'] = {} if crest['Data'].nil?
-          crest['Data']['Slots'] = newcrest['Data']['Slots'] if newcrest.key?('Data') && newcrest['Data'].key?('Slots')
+          slots = Silkedit::Cheat::SilksongCheats.crest_slot_layout(crest['Name'])
+          next if slots.nil?
+          crest['Data']['Slots'] = slots
         end
         crest['Data']['Slots'].each { |slot| slot['IsUnlocked'] = true }
       end

@@ -3,12 +3,25 @@ require 'nokogiri'
 
 module Silkedit::Cheat
   module SilksongJournaler
-    @enemylist = YAML.safe_load_file(File.join(Silkedit::LIBDIR, 'config', 'silksong', 'enemylist.yaml'), symbolize_names: false)
+    GROUPS = %w[base steelsoul seaofsorrow].freeze
 
-    def update_journal(should_update_kills_only: true)
-      enemylist = Silkedit::Cheat::SilksongJournaler.module_eval { @enemylist }
+    @enemylist = YAML.safe_load_file(File.join(Silkedit::LIBDIR, 'config', 'silksong', 'enemylist.yaml'), symbolize_names: false)
+    @enemylist['playerData']['EnemyJournalKillData']['list'].each do |enemy|
+      next if GROUPS.include?(enemy['Group'])
+      raise "Enemy #{enemy['Name']} in enemylist.yaml has an invalid Group: #{enemy['Group'].inspect}. Must be one of: #{GROUPS.join(', ')}"
+    end
+
+    # Known enemies in journal order. An empty groups list means no filtering.
+    def self.known_enemies(groups = [])
+      groups = Array(groups)
+      list = @enemylist['playerData']['EnemyJournalKillData']['list']
+      list = list.select { |known_enemy| groups.include?(known_enemy['Group']) } unless groups.empty?
+      list.sort_by { |known_enemy| known_enemy['Position'] }
+    end
+
+    def update_journal(should_update_kills_only: true, groups: [])
       Rbcli.log.info 'Applying ', 'JOURNAL'
-      enemylist['playerData']['EnemyJournalKillData']['list'].sort_by { |known_enemy| known_enemy['Position']}.each do |known_enemy|
+      Silkedit::Cheat::SilksongJournaler.known_enemies(groups).each do |known_enemy|
         sleep 0.01
         player_enemy = @data['playerData']['EnemyJournalKillData']['list'].find { |i| i['Name'] == known_enemy['Name'] }
         self.display_enemy(known_enemy, player_enemy, show_images: false)
@@ -36,9 +49,8 @@ module Silkedit::Cheat
       end
     end
 
-    def enemy_list(only_missing: false, show_images: false)
-      enemylist = Silkedit::Cheat::SilksongJournaler.module_eval { @enemylist }
-      enemylist['playerData']['EnemyJournalKillData']['list'].sort_by { |known_enemy| known_enemy['Position']}.each do |known_enemy|
+    def enemy_list(only_missing: false, show_images: false, groups: [])
+      Silkedit::Cheat::SilksongJournaler.known_enemies(groups).each do |known_enemy|
         player_enemy = @data['playerData']['EnemyJournalKillData']['list'].find { |i| i['Name'] == known_enemy['Name'] }
         left = player_enemy.nil? ? known_enemy['Record']['Kills'] : known_enemy['Record']['Kills'] - player_enemy['Record']['Kills']
         left = 0 if left < 0

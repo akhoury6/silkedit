@@ -34,6 +34,11 @@ silkedit journal listmissing
 silkedit journal killsonly
 silkedit journal complete
 
+# Limit any journal action to one or more groups of entries:
+# base, steelsoul or seaofsorrow. Without --group, every entry is used.
+silkedit journal listmissing --group seaofsorrow
+silkedit journal complete -g base -g seaofsorrow
+
 # Or load up a pre-defined savefile to any slot
 silkedit permaload -n act3complete
 ```
@@ -59,13 +64,27 @@ Available cheats:
 
 ```
 $ silkedit cheat -l
+ability_charge_weapon
+ability_dash
+ability_doublejump
+ability_drift
+ability_harpoon
+ability_needolin
+ability_needolin_down
+ability_needolin_up
+ability_silkspecial
+ability_superjump
+ability_teleport
+ability_walljump
 all_abilities
+all_bellshrines
 all_crest_unlocks
 all_crests
 all_eva_upgrades
 all_fasttravel
 all_fleas
 all_maps
+all_reelbugs
 all_spells
 all_tools
 complete_mushroom_quest
@@ -73,6 +92,7 @@ easy_dice_game_win
 easy_flea_games_win
 give_consumables
 give_farsight
+give_linecaster
 max_everything
 max_health
 max_liquids
@@ -81,6 +101,8 @@ max_shards
 max_silk
 max_tool_upgrades
 max_weapon
+overcharge_silk
+overcharge_tools
 quill_none
 quill_purple
 quill_red
@@ -88,6 +110,7 @@ quill_white
 refresh
 toggle_cloakless
 toggle_flea_reveal
+toggle_fly_mode
 toggle_map_reveal
 toggle_permadeath_mode
 unkill
@@ -98,126 +121,143 @@ Available Spawn Points
 
 Note: The act shown is the expected act in the game when you'd normally get there. In most cases, however, you can ignore it and spawn anywhere during any act. Notable exceptions are the flea games during Act 1/2, or fleatopia during act 3. These will cause glitches.
 
+Some spawn points have requirements, such as a bench that must already be unlocked. When they are not met, `zone` lists what is missing. Requirements that can be set safely are applied with `--force`; for example, the Pharloom Bay (Sea of Sorrow) spawn points expect the bay to have been opened by the courier quests, and `silkedit zone pharloombay --force` marks that as done.
+
 ```
 $ silkedit zone -l
 Shortcuts:
-     bonebottom        greymoor    blastedsteps             spa       fleatopia
-          druid     halfwayhome       pinstress       highhalls       fleagames
-         marrow         yarnaby     sinnersroad        terminus         surface
-          docks        bellhart       bilewater       architect     weavenest_a
-          sauna        bellhome    exhaustorgan         faypeak     weavenest_c
-      farfields           widow           ducts       fleacamp1           abyss
-     seamstress       shellwood         cogcore       fleacamp2
-   huntersmarch       alchemist       songclave       fleacamp3
+bonebottom          halfwayhome         sinnersroad         architect           weavenest_c
+druid               yarnaby             bilewater           faypeak             abyss
+marrow              bellhart            exhaustorgan        fleacamp1           pharloombay
+docks               bellhome            ducts               fleacamp2           scourersfort_east
+sauna               widow               cogcore             fleacamp3           scourersfort_west
+farfields           shellwood           songclave           fleatopia
+seamstress          alchemist           spa                 fleagames
+huntersmarch        blastedsteps        highhalls           surface
+greymoor            pinstress           terminus            weavenest_a
 
 Zones:
-Shortcut     Act Zone
-               3 abyss.bell_fixed
-               3 abyss.north
-abyss          3 abyss.south
-bellhome       2 bellhart.bellhome
-bellhart       1 bellhart.bench
-               1 bellhart.widow_bellshrine
-widow          1 bellhart.widow_spawn
-               2 bilewater.bilehaven
-               2 bilewater.east
-exhaustorgan   1 bilewater.exhaustorgan
-bilewater      1 bilewater.station
-pinstress      1 blastedsteps.pinstress
-               1 blastedsteps.south
-blastedsteps   1 blastedsteps.station
-surface        3 bordercaves.bench
-               2 choralchambers.center
-               2 choralchambers.northwest
-               2 choralchambers.southwest
-spa            2 choralchambers.spa
-cogcore        2 cogcore.bench
-               2 cogcore.dancers_spawn
-               2 cogcore.melodytowers_spawn
-               3 cradle.destroyed
-               2 cradle.lace_spawn
-terminus       1 cradle.terminus
-               3 deepdocks.bell_fixed
-               1 deepdocks.bellshrine
-               1 deepdocks.dash_spawn
-docks          1 deepdocks.forgedaughter
-               3 deepdocks.fromabyss
-sauna          2 deepdocks.sauna
-               1 deepdocks.upper
-               3 farfields.act3area
-               1 farfields.pilgrimsrest
-seamstress     1 farfields.seamstress
-               3 farfields.sprintmaster
-farfields      1 farfields.station
-               1 farfields.upperentrance
-weavenest_c    1 farfields.weavenest_cindril
-               2 fay.cave
-               2 fay.climb
-faypeak        2 fay.peak
-               2 fay.shakra
-               1 grandbellway.station
-fleacamp3      2 grandgate.fleacamp_3
-               3 grandgate.nyleth_spawn
-greymoor       1 greymoor.bellshrine
-fleacamp2      1 greymoor.fleacamp_2
-halfwayhome    1 greymoor.halfwayhome
-               1 greymoor.reaper_crest_spawn
-               1 greymoor.shakra
-               1 greymoor.yarnaby_spawn
-               2 highhalls.station
-huntersmarch   1 huntersmarch.trappedbench
-               2 karak.coraltower
-               2 karak.east
-               1 marrow.entrance
-fleacamp1      1 marrow.fleacamp_1
-               1 marrow.jail_pinchallenge
-marrow         1 marrow.station_bellshrine
-               2 memorium.default
-               1 memory.needolin
-bonebottom     1 mossgrove.bonebottom
-               1 mossgrove.chapel
-               3 mossgrove.chapel_inside
-druid          1 mossgrove.druid
-               1 mossgrove.gamestart_respawn
-               1 mossgrove.mosshome
-               3 mossgrove.shaman_crest_spawn
-               1 mossgrove.silkspear_spawn
-               1 mossgrove.wanderer_crest_spawn
-               3 putrifiedducts.fleafestival
-fleatopia      2 putrifiedducts.fleatopia
-               2 putrifiedducts.huntress
-ducts          2 putrifiedducts.station
-               1 shellwood.center
-               1 shellwood.clinggrip_respawn
-               2 shellwood.south
-shellwood      1 shellwood.station_bellshrine
-               1 shellwood.west
-               2 shellwood.witch_crest_spawn
-               1 sinnersroad.east
-               1 sinnersroad.east_permadeathmode
-sinnersroad    1 sinnersroad.west
-               1 slab.east
-               2 slab.firstsinner_spawn
-               1 slab.nw_inside
-               1 slab.nw_outside
-               1 slab.station
-               2 songclave.bellshrine
-songclave      2 songclave.bench
-architect      2 underworks.architect
-               2 underworks.harpoon_spawn
-               2 underworks.north_a
-               2 underworks.north_b
-               2 underworks.north_c
-               2 underworks.west
-               3 verdania.bench
-               1 weavenest.atla_bench
-               1 weavenest.atla_eva_spawn
-               2 whisperingvaults.keeper
-               2 whisperingvaults.south
-               2 whiteward.default
-               2 wispthicket.default
-alchemist      1 wormways.alchemist
-               2 wormways.sharpdart_spawn
+Shortcut          Act Zone
+                    3 abyss.bell_fixed
+                    3 abyss.north
+abyss               3 abyss.south
+bellhome            2 bellhart.bellhome
+bellhart            1 bellhart.bench
+                    1 bellhart.widow_bellshrine
+widow               1 bellhart.widow_spawn
+                    2 bilewater.bilehaven
+                    2 bilewater.east
+exhaustorgan        1 bilewater.exhaustorgan
+bilewater           1 bilewater.station
+pinstress           1 blastedsteps.pinstress
+                    1 blastedsteps.south
+blastedsteps        1 blastedsteps.station
+surface             3 bordercaves.bench
+                    2 choralchambers.center
+                    2 choralchambers.northwest
+                    2 choralchambers.southwest
+spa                 2 choralchambers.spa
+cogcore             2 cogcore.bench
+                    2 cogcore.dancers_spawn
+                    2 cogcore.melodytowers_spawn
+                    3 cradle.destroyed
+                    2 cradle.lace_spawn
+terminus            1 cradle.terminus
+                    3 deepdocks.bell_fixed
+                    1 deepdocks.bellshrine
+                    1 deepdocks.dash_spawn
+docks               1 deepdocks.forgedaughter
+                    3 deepdocks.fromabyss
+sauna               2 deepdocks.sauna
+                    1 deepdocks.upper
+                    3 farfields.act3area
+                    1 farfields.pilgrimsrest
+seamstress          1 farfields.seamstress
+                    2 farfields.soprano_spawn
+                    3 farfields.sprintmaster
+farfields           1 farfields.station
+                    1 farfields.upperentrance
+weavenest_c         1 farfields.weavenest_cindril
+                    2 fay.cave
+                    2 fay.climb
+faypeak             2 fay.peak
+                    2 fay.shakra
+                    1 grandbellway.station
+fleacamp3           2 grandgate.fleacamp_3
+                    3 grandgate.nyleth_spawn
+greymoor            1 greymoor.bellshrine
+fleacamp2           1 greymoor.fleacamp_2
+halfwayhome         1 greymoor.halfwayhome
+                    1 greymoor.reaper_crest_spawn
+                    1 greymoor.shakra
+yarnaby             1 greymoor.yarnaby_spawn
+highhalls           2 highhalls.station
+huntersmarch        1 huntersmarch.trappedbench
+                    2 karak.coraltower
+                    2 karak.east
+                    1 marrow.bellbeast_spawn
+                    1 marrow.entrance
+fleacamp1           1 marrow.fleacamp_1
+                    1 marrow.jail_pinchallenge
+marrow              1 marrow.station_bellshrine
+                    2 memorium.default
+                    1 memory.needolin
+                    1 memory.silkheart_1
+bonebottom          1 mossgrove.bonebottom
+                    1 mossgrove.chapel
+                    3 mossgrove.chapel_inside
+                    1 mossgrove.church_spawn
+druid               1 mossgrove.druid
+                    1 mossgrove.gamestart_respawn
+                    1 mossgrove.mosshome
+                    3 mossgrove.shaman_crest_spawn
+                    1 mossgrove.silkspear_spawn
+                    1 mossgrove.wanderer_crest_spawn
+                    2 pharloombay.dauntilus
+                    2 pharloombay.dauntilus_2
+                    2 pharloombay.drowneddepths_east
+                    2 pharloombay.drowneddepths_north
+                    2 pharloombay.drowneddepths_west
+                    2 pharloombay.manor
+scourersfort_east   2 pharloombay.scourersfort_east
+scourersfort_west   2 pharloombay.scourersfort_west
+                    2 pharloombay.submarine_manor
+pharloombay         2 pharloombay.town
+fleagames           3 putrifiedducts.fleafestival
+fleatopia           2 putrifiedducts.fleatopia
+                    2 putrifiedducts.huntress
+ducts               2 putrifiedducts.station
+                    1 shellwood.center
+                    1 shellwood.clinggrip_respawn
+                    2 shellwood.south
+shellwood           1 shellwood.station_bellshrine
+                    1 shellwood.west
+                    2 shellwood.witch_crest_spawn
+                    1 sinnersroad.east
+                    1 sinnersroad.east_permadeathmode
+sinnersroad         1 sinnersroad.west
+                    1 slab.east
+                    2 slab.firstsinner_spawn
+                    1 slab.nw_inside
+                    1 slab.nw_outside
+                    1 slab.station
+                    2 songclave.bellshrine
+songclave           2 songclave.bench
+architect           2 underworks.architect
+                    2 underworks.harpoon_spawn
+                    2 underworks.north_a
+                    2 underworks.north_b
+                    2 underworks.north_c
+                    2 underworks.west
+                    3 verdania.bench
+weavenest_a         1 weavenest.atla_bench
+                    1 weavenest.atla_eva_spawn
+                    2 whisperingvaults.keeper
+                    2 whisperingvaults.south
+                    2 whiteward.default
+                    2 wispthicket.default
+alchemist           1 wormways.alchemist
+                    2 wormways.sharpdart_spawn
 ```
 
 Provided Permasaves:

@@ -12,1413 +12,1845 @@ playerData:
         HasBeenSeen: true
       GameName: Mossgrub
       Position: 0
+      Group: base
     - Name: MossBone Fly
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Mossmir
       Position: 2
+      Group: base
     - Name: Bone Roller
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Mawling
       Position: 17
+      Group: base
     - Name: Mossbone Mother
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Moss Mother
       Position: 3
+      Group: base
     - Name: Bone Goomba
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Skull Scuttler
       Position: 5
+      Group: base
     - Name: Bone Goomba Large
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skull Brute
       Position: 7
+      Group: base
     - Name: Bone Flyer
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Beastfly
       Position: 10
+      Group: base
     - Name: Bone Circler
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Caranid
       Position: 12
+      Group: base
     - Name: Bone Crawler
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Kilik
       Position: 9
+      Group: base
     - Name: Pilgrim Moss Spitter
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Overgrown Pilgrim
       Position: 35
+      Group: base
     - Name: Pilgrim 01
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Pilgrim Pouncer
       Position: 26
+      Group: base
     - Name: Pilgrim 03
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Pilgrim Groveller
       Position: 25
+      Group: base
     - Name: Aspid Collector
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Aknid
       Position: 4
+      Group: base
     - Name: Bone Beast
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Bell Beast
       Position: 24
+      Group: base
     - Name: Pilgrim Fly
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Winged Pilgrim
       Position: 30
+      Group: base
     - Name: Dock Worker
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Smelt Shoveller
       Position: 40
+      Group: base
     - Name: Dock Flyer
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Flintstone Flyer
       Position: 41
+      Group: base
     - Name: Pilgrim StaffWielder
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pilgrim Guide
       Position: 34
+      Group: base
     - Name: Bone Hunter Throw
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Skarrgard
       Position: 57
+      Group: base
     - Name: Bone Hunter Tiny
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Skarrlid
       Position: 52
+      Group: base
     - Name: Bone Hunter Buzzer
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Skarrwing
       Position: 53
+      Group: base
     - Name: Bone Hunter
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skarr Stalker
       Position: 55
+      Group: base
     - Name: Bone Hunter Child
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Skarr Scout
       Position: 54
+      Group: base
     - Name: Bone Hunter Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Spear Skarr
       Position: 56
+      Group: base
     - Name: Bone Hopper
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Hardbone Hopper
       Position: 14
+      Group: base
     - Name: Tar Slug
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Lavalug
       Position: 38
+      Group: base
     - Name: Shield Dock Worker
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Smokerock Sifter
       Position: 43
+      Group: base
     - Name: Dock Bomber
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Flintflame Flyer
       Position: 42
+      Group: base
     - Name: Dock Charger
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Deep Diver
       Position: 44
+      Group: base
     - Name: Fields Goomba
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Fertid
       Position: 49
+      Group: base
     - Name: Bone Circler Vicious
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Vicious Caranid
       Position: 13
+      Group: base
     - Name: Lace
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Lace
-      Position: 233
+      Position: 261
+      Group: base
     - Name: Fields Flock Flyers
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Brushflit
       Position: 48
+      Group: base
     - Name: Fields Flyer
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Flapping Fertid
       Position: 50
+      Group: base
     - Name: Spine Floater
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Hoker
       Position: 19
+      Group: base
     - Name: Pilgrim 02
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Hulk
       Position: 28
+      Group: base
     - Name: Pilgrim 04
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pilgrim Hornfly
       Position: 27
+      Group: base
     - Name: Song Golem
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Fourth Chorus
       Position: 51
+      Group: base
     - Name: Pilgrim Bell Thrower
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Bellbearer
       Position: 29
+      Group: base
     - Name: Crow
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Craw
       Position: 71
+      Group: base
     - Name: Crowman
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Tallcraw
       Position: 72
+      Group: base
     - Name: Mite
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Mite
       Position: 61
+      Group: base
     - Name: Crowman Dagger
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Squatcraw
       Position: 73
+      Group: base
     - Name: Farmer Catcher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Dreg Catcher
       Position: 64
+      Group: base
     - Name: Farmer Centipede
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Silk Snipper
       Position: 65
+      Group: base
     - Name: Farmer Scissors
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Thread Raker
       Position: 66
+      Group: base
     - Name: Mitefly
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Fluttermite
       Position: 62
+      Group: base
     - Name: Rock Roller
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Flintbeetle
       Position: 20
+      Group: base
     - Name: Pond Skater
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pond Skipper
       Position: 97
+      Group: base
     - Name: Pilgrim Fisher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Pondcatcher
       Position: 98
+      Group: base
     - Name: Shellwood Gnat
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Shellwood Gnat
       Position: 99
+      Group: base
     - Name: Shellwood Wasp
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Wood Wasp
       Position: 100
+      Group: base
     - Name: Flower Drifter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Phacia
       Position: 105
+      Group: base
     - Name: Stick Insect Charger
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Splinterhorn
       Position: 102
+      Group: base
     - Name: Stick Insect
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Splinter
       Position: 101
+      Group: base
     - Name: Bloom Shooter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pollenica
       Position: 106
+      Group: base
     - Name: Bloom Puncher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Gahlia
       Position: 107
+      Group: base
     - Name: Stick Insect Flyer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Splinterbark
       Position: 103
+      Group: base
     - Name: Splinter Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Sister Splinter
       Position: 104
+      Group: base
     - Name: Rosary Pilgrim
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Covetous Pilgrim
       Position: 36
+      Group: base
     - Name: Pilgrim Bellthrower Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Winged Pilgrim Bellbearer
       Position: 32
+      Group: base
     - Name: Bell Goomba
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Furm
       Position: 110
+      Group: base
     - Name: Bell Fly
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Winged Furm
       Position: 111
+      Group: base
     - Name: Skull King
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Skull Tyrant
       Position: 8
+      Group: base
     - Name: Pilgrim 05
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Elder Pilgrim
       Position: 31
+      Group: base
     - Name: Crypt Worm
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Gromling
       Position: 22
+      Group: base
     - Name: Slab Fly Large
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Wardenfly
       Position: 192
+      Group: base
     - Name: Bone Flyer Giant
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Savage Beastfly
       Position: 11
+      Group: base
     - Name: Gnat Giant
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mitemother
       Position: 63
+      Group: base
     - Name: Roachfeeder Short
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Roachcatcher
       Position: 82
+      Group: base
     - Name: Dustroach
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Muckroach
       Position: 80
+      Group: base
     - Name: Spinner Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Widow
-      Position: 230
+      Position: 258
+      Group: base
     - Name: Coral Judge
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Judge
       Position: 117
+      Group: base
     - Name: Blade Spider
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Pharlid
       Position: 112
+      Group: base
     - Name: Pilgrim Hiker
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Hiker
       Position: 33
+      Group: base
     - Name: Coral Conch Shooter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Driznit
       Position: 120
+      Group: base
     - Name: Coral Conch Driller Giant
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Great Conchfly
       Position: 124
+      Group: base
     - Name: Roachfeeder Tall
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Roachfeeder
       Position: 83
+      Group: base
     - Name: Roachkeeper
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Roachkeeper
       Position: 84
+      Group: base
     - Name: Last Judge
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Last Judge
       Position: 118
+      Group: base
     - Name: Understore Poker
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Underpoke
       Position: 148
+      Group: base
     - Name: Understore Thrower
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Underloft
       Position: 149
+      Group: base
     - Name: Understore Small
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Underworker
       Position: 145
+      Group: base
     - Name: Citadel Bat
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Drapefly
       Position: 141
+      Group: base
     - Name: Pilgrim 03 Understore
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Underscrub
       Position: 146
+      Group: base
     - Name: Understore Heavy
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Undercrank
       Position: 150
+      Group: base
     - Name: Pilgrim Staff Understore
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Undersweep
       Position: 147
+      Group: base
     - Name: Mite Heavy
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Drapemite
       Position: 143
+      Group: base
     - Name: Song Pilgrim 01
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Envoy
       Position: 151
+      Group: base
     - Name: Song Reed
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Reed
       Position: 158
+      Group: base
     - Name: Pilgrim 01 Song
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Choir Pouncer
       Position: 152
+      Group: base
     - Name: Song Pilgrim 03
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Choristor
       Position: 157
+      Group: base
     - Name: Pilgrim 03 Song
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Choir Bellbearer
       Position: 154
+      Group: base
     - Name: Song Automaton Fly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Cogworker
       Position: 174
+      Group: base
     - Name: Pilgrim 02 Song
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Choir Hornhead
       Position: 153
+      Group: base
     - Name: Pilgrim 04 Song
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Choir Flyer
       Position: 155
+      Group: base
     - Name: Pilgrim Stomper Song
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Choir Elder
       Position: 156
+      Group: base
     - Name: Song Reed Grand
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Grand Reed
       Position: 159
+      Group: base
     - Name: Clockwork Dancer
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Cogwork Dancers
       Position: 180
+      Group: base
     - Name: Song Automaton 01
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Cogwork Choirbug
       Position: 176
+      Group: base
     - Name: Song Automaton Goomba
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Cogwork Crawler
       Position: 173
+      Group: base
     - Name: Song Automaton Fly Spike
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Cogwork Spine
       Position: 175
+      Group: base
     - Name: Song Automaton 02
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Cogwork Cleanser
       Position: 177
+      Group: base
     - Name: Song Automaton Shield
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Cogwork Defender
       Position: 178
+      Group: base
     - Name: Song Handmaiden
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Clawmaiden
       Position: 161
+      Group: base
     - Name: Scholar
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Vaultkeeper
       Position: 184
+      Group: base
     - Name: Scrollkeeper
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Scrollreader
       Position: 183
+      Group: base
     - Name: Lightbearer
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Lampbearer
       Position: 182
+      Group: base
     - Name: Song Automaton Ball
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Cogwork Clapper
       Position: 179
+      Group: base
     - Name: Vampire Gnat
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Moorwing
       Position: 67
+      Group: base
     - Name: Weaver Servitor
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Servitor Ignim
       Position: 197
+      Group: base
     - Name: Blade Spider Hang
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pharlid Diver
       Position: 113
+      Group: base
     - Name: Bone Thumper
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Marrowmaw
       Position: 18
+      Group: base
     - Name: Bone Goomba Bounce Fly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skullwing
       Position: 6
+      Group: base
     - Name: Song Threaded Husk
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Dreg Husk
       Position: 166
+      Group: base
     - Name: Song Creeper
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mortician
       Position: 169
+      Group: base
     - Name: Understore Automaton
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Cogwork Underfly
       Position: 171
+      Group: base
     - Name: Understore Automaton EX
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Cogwork Hauler
       Position: 172
+      Group: base
     - Name: Bone Spitter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Tarmite
       Position: 16
+      Group: base
     - Name: Slab Prisoner Leaper New
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Penitent
       Position: 187
+      Group: base
     - Name: Slab Fly Mid
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Guardfly
       Position: 191
+      Group: base
     - Name: Slab Fly Small
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Scabfly
       Position: 190
+      Group: base
     - Name: Understore Mite Giant
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Giant Drapemite
       Position: 144
+      Group: base
     - Name: Trobbio
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Trobbio
       Position: 185
+      Group: base
     - Name: Song Pilgrim Maestro
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Maestro
       Position: 164
+      Group: base
     - Name: Song Administrator
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Minister
       Position: 163
+      Group: base
     - Name: Song Heavy Sentry
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Choir Clapper
       Position: 160
+      Group: base
     - Name: Crystal Drifter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mnemonid
       Position: 195
+      Group: base
     - Name: Peaks Drifter
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Driftlin
       Position: 194
+      Group: base
     - Name: Weaver Servitor Large
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Servitor Boran
       Position: 198
+      Group: base
     - Name: Song Pilgrim 02
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Surgeon
       Position: 168
+      Group: base
     - Name: Bone Worm
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Grom
       Position: 23
+      Group: base
     - Name: Song Threaded Husk Spin
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Dregwheel
       Position: 167
+      Group: base
     - Name: Conductor Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: The Unravelled
       Position: 170
+      Group: base
     - Name: Wisp
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Wisp
       Position: 68
+      Group: base
     - Name: Farmer Wisp
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Burning Bug
       Position: 69
+      Group: base
     - Name: Wisp Pyre Effigy
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Father of the Flame
       Position: 70
+      Group: base
     - Name: Rhino
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Rhinogrund
       Position: 21
+      Group: base
     - Name: Citadel Bat Large
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Drapelord
       Position: 142
+      Group: base
     - Name: Coral Goomba Large
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Crustcrag
       Position: 126
+      Group: base
     - Name: Coral Conch Shooter Heavy
       Record:
         Kills: 14
         HasBeenSeen: true
       GameName: Driznarga
       Position: 121
+      Group: base
     - Name: MossBone Crawler Fat
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Massive Mossgrub
       Position: 1
+      Group: base
     - Name: Arborium Keeper
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Memoria
       Position: 162
+      Group: base
     - Name: Giant Flea
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Huge Flea
-      Position: 226
+      Position: 254
+      Group: base
     - Name: Slab Fly Small Fresh
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Freshfly
       Position: 189
+      Group: base
     - Name: Slab Fly Broodmother
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Broodmother
       Position: 193
+      Group: base
     - Name: Roachkeeper Chef Tiny
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Roachserver
       Position: 85
+      Group: base
     - Name: Roachkeeper Chef
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Disgraced Chef Lugoli
       Position: 86
+      Group: base
     - Name: Shakra
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Shakra
-      Position: 227
+      Position: 255
+      Group: base
     - Name: Coral Spike Goomba
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Coral Furm
       Position: 119
+      Group: base
     - Name: Coral Conch Stabber
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Pokenabbin
       Position: 122
+      Group: base
     - Name: Coral Conch Driller
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Conchfly
       Position: 123
+      Group: base
     - Name: Swamp Drifter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Mothleaf Lagnia
       Position: 88
+      Group: base
     - Name: Swamp Mosquito
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Swamp Squit
       Position: 90
+      Group: base
     - Name: Swamp Goomba
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Miremite
       Position: 89
+      Group: base
     - Name: Wraith
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Wraith
       Position: 87
+      Group: base
     - Name: Phantom
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Phantom
-      Position: 232
+      Position: 260
+      Group: base
     - Name: Swamp Muckman
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Stilkin
       Position: 92
+      Group: base
     - Name: Rosary Thief
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Snitchfly
       Position: 37
+      Group: base
     - Name: Bloat Roach
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Bloatroach
       Position: 81
+      Group: base
     - Name: Dustroach Pollywog
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Slubberlug
       Position: 79
+      Group: base
     - Name: Swamp Muckman Tall
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Stilkin Trapper
       Position: 93
+      Group: base
     - Name: Swamp Ductsucker
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Ductsucker
       Position: 96
+      Group: base
     - Name: Swamp Mosquito Skinny
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Spit Squit
       Position: 91
+      Group: base
     - Name: Swamp Barnacle
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Barnak
       Position: 95
+      Group: base
     - Name: Swamp Shaman
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Groal the Great
       Position: 94
+      Group: base
     - Name: First Weaver
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: First Sinner
-      Position: 231
+      Position: 259
+      Group: base
     - Name: Silk Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Grand Mother Silk
-      Position: 234
+      Position: 262
+      Group: base
     - Name: Dock Guard Thrower
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Forebrothers Signis & Gron
       Position: 45
+      Group: base
     - Name: Tar Slug Huge
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Lavalarga
       Position: 39
+      Group: base
     - Name: Song Knight
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Second Sentinel
       Position: 165
+      Group: base
     - Name: Zap Core Enemy
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Voltvyrm
       Position: 140
+      Group: base
     - Name: Shell Fossil Mimic
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Shardillard
       Position: 114
+      Group: base
     - Name: Giant Centipede
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Bell Eater
-      Position: 225
+      Position: 253
+      Group: base
     - Name: Black Thread Core
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Void Mass
-      Position: 219
+      Position: 247
+      Group: base
     - Name: Abyss Crawler
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Shadow Creeper
-      Position: 214
+      Position: 242
+      Group: base
     - Name: Gloomfly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Gloomsac
-      Position: 216
+      Position: 244
+      Group: base
     - Name: Gloom Beast
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Gargant Gloom
-      Position: 217
+      Position: 245
+      Group: base
     - Name: Abyss Crawler Large
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Shadow Charger
-      Position: 215
+      Position: 243
+      Group: base
     - Name: Void Tendrils
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Void Tendrils
-      Position: 218
+      Position: 246
+      Group: base
     - Name: Crystal Drifter Giant
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Mnemonord
       Position: 196
+      Group: base
     - Name: Pinstress Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Pinstress
-      Position: 229
+      Position: 257
+      Group: base
     - Name: Bone Hopper Giant
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Hardbone Elder
       Position: 15
+      Group: base
     - Name: Bone Hunter Chief
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Last Claw
       Position: 59
+      Group: base
     - Name: Hunter Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Skarrsinger Karmelita
       Position: 60
+      Group: base
     - Name: Song Scholar Acolyte
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Vaultborn
       Position: 181
+      Group: base
     - Name: Seth
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Shrine Guardian Seth
       Position: 108
+      Group: base
     - Name: Flower Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Nyleth
       Position: 109
+      Group: base
     - Name: Crowman Juror Tiny
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Craw Juror
       Position: 74
+      Group: base
     - Name: Crowman Juror
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Tallcraw Juror
       Position: 75
+      Group: base
     - Name: Crowman Dagger Juror
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Squatcraw Juror
       Position: 76
+      Group: base
     - Name: Crawfather
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Crawfather
       Position: 77
+      Group: base
     - Name: Garmond
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Lost Garmond
-      Position: 228
+      Position: 256
+      Group: base
     - Name: Bone Hunter Trapper
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Gurr the Outcast
       Position: 58
+      Group: base
     - Name: Roof Crab
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Craggler
       Position: 47
+      Group: base
     - Name: Lifeblood Fly
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Winged Lifeseed
-      Position: 199
+      Position: 222
+      Group: base
     - Name: Bone Worm BlueBlood
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Plasmid
-      Position: 200
+      Position: 223
+      Group: base
     - Name: Bone Worm BlueTurret
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Plasmidas
-      Position: 201
+      Position: 224
+      Group: base
     - Name: Blue Assistant
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Plasmified Zango
-      Position: 202
+      Position: 228
+      Group: base
     - Name: Tormented Trobbio
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Tormented Trobbio
       Position: 186
+      Group: base
     - Name: Hornet Dragonfly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pendra
-      Position: 205
+      Position: 233
+      Group: base
     - Name: Grass Goomba
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Leaf Roller
-      Position: 204
+      Position: 232
+      Group: base
     - Name: Lilypad Fly
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Leaf Glider
-      Position: 203
+      Position: 231
+      Group: base
     - Name: Grasshopper Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Escalion
-      Position: 212
+      Position: 240
+      Group: base
     - Name: Dragonfly Large
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pendragor
-      Position: 206
+      Position: 234
+      Group: base
     - Name: Lilypad Trap
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Nuphar
-      Position: 207
+      Position: 235
+      Group: base
     - Name: Grasshopper Child
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kindanir
-      Position: 210
+      Position: 238
+      Group: base
     - Name: Grasshopper Slasher
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Verdanir
-      Position: 211
+      Position: 239
+      Group: base
     - Name: Cloverstag
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Cloverstag
-      Position: 208
+      Position: 236
+      Group: base
     - Name: Cloverstag White
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Palestag
-      Position: 209
+      Position: 237
+      Group: base
     - Name: Clover Dancer
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Clover Dancers
-      Position: 213
+      Position: 241
+      Group: base
     - Name: Coral Swimmer Small
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Yuma
       Position: 130
+      Group: base
     - Name: Coral Warrior
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Karaka
       Position: 132
+      Group: base
     - Name: Coral Flyer Throw
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Yago
       Position: 134
+      Group: base
     - Name: Coral Swimmer Fat
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kai
       Position: 127
+      Group: base
     - Name: Coral Flyer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kakri
       Position: 133
+      Group: base
     - Name: Coral Goombas
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Crustcrawler
       Position: 125
+      Group: base
     - Name: Coral Hunter
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Alita
       Position: 136
+      Group: base
     - Name: Coral Big Jellyfish
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Yumama
       Position: 131
+      Group: base
     - Name: Coral Brawler
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Karak Gor
       Position: 135
+      Group: base
     - Name: Spike Swimmer
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Steelspine Kai
       Position: 129
+      Group: base
     - Name: Coral Bubble Brute
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Corrcrust Karaka
       Position: 137
+      Group: base
     - Name: Poke Swimmer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Spinebeak Kai
       Position: 128
+      Group: base
     - Name: Coral King
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Crust King Khann
       Position: 138
+      Group: base
     - Name: White Palace Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Wingmould
-      Position: 221
+      Position: 249
+      Group: base
     - Name: Centipede Trap
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Garpid
-      Position: 222
+      Position: 250
+      Group: base
     - Name: Spike Lazy Flyer
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Imoba
-      Position: 223
+      Position: 251
+      Group: base
     - Name: Surface Scuttler
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Skrill
-      Position: 224
+      Position: 252
+      Group: base
     - Name: Coral Warrior Grey
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Watcher at the Edge
       Position: 139
+      Group: base
     - Name: Small Crab
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Cragglite
       Position: 46
+      Group: base
     - Name: Maggots
       Record:
         Kills: 80
         HasBeenSeen: true
       GameName: Muckmaggot
       Position: 78
+      Group: base
     - Name: Sand Centipede
       Record:
         Kills: 40
         HasBeenSeen: true
       GameName: Sandcarver
       Position: 115
+      Group: base
     - Name: Coral Judge Child
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Squirrm
       Position: 116
+      Group: base
     - Name: Slab Prisoner Fly New
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Puny Penitent
       Position: 188
+      Group: base
     - Name: Abyss Mass
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Summoned Saviour
-      Position: 220
+      Position: 248
+      Group: steelsoul
     - Name: Lost Lace
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Lost Lace
-      Position: 235
+      Position: 263
+      Group: base
+    - Name: Prawn
+      Record:
+        Kills: 12
+        HasBeenSeen: true
+      GameName: Squib
+      Position: 199
+      Group: seaofsorrow
+    - Name: Squid
+      Record:
+        Kills: 10
+        HasBeenSeen: true
+      GameName: Kuttler
+      Position: 200
+      Group: seaofsorrow
+    - Name: Saltspore
+      Record:
+        Kills: 30
+        HasBeenSeen: true
+      GameName: Saltspore
+      Position: 201
+      Group: seaofsorrow
+    - Name: Gull Small
+      Record:
+        Kills: 25
+        HasBeenSeen: true
+      GameName: Groll
+      Position: 202
+      Group: seaofsorrow
+    - Name: Gull Mid
+      Record:
+        Kills: 10
+        HasBeenSeen: true
+      GameName: Heavy Groll
+      Position: 203
+      Group: seaofsorrow
+    - Name: Gull Boss
+      Record:
+        Kills: 1
+        HasBeenSeen: true
+      GameName: Abersham the Insatiable
+      Position: 204
+      Group: seaofsorrow
+    - Name: Clam Air
+      Record:
+        Kills: 8
+        HasBeenSeen: true
+      GameName: Gust Clam
+      Position: 205
+      Group: seaofsorrow
+    - Name: Clam Goomba
+      Record:
+        Kills: 8
+        HasBeenSeen: true
+      GameName: Clambeast
+      Position: 206
+      Group: seaofsorrow
+    - Name: Flying Reelbug
+      Record:
+        Kills: 40
+        HasBeenSeen: true
+      GameName: Flinnskipper
+      Position: 207
+      Group: seaofsorrow
+    - Name: Catcher
+      Record:
+        Kills: 12
+        HasBeenSeen: true
+      GameName: Hook Hermit
+      Position: 208
+      Group: seaofsorrow
+    - Name: Catcher Long
+      Record:
+        Kills: 10
+        HasBeenSeen: true
+      GameName: Harpoon Hermit
+      Position: 209
+      Group: seaofsorrow
+    - Name: Catcher Fly
+      Record:
+        Kills: 8
+        HasBeenSeen: true
+      GameName: Winged Hermit
+      Position: 210
+      Group: seaofsorrow
+    - Name: Pirate Hookshot
+      Record:
+        Kills: 32
+        HasBeenSeen: true
+      GameName: Scourer Hookswain
+      Position: 211
+      Group: seaofsorrow
+    - Name: Pirate Hookfly
+      Record:
+        Kills: 15
+        HasBeenSeen: true
+      GameName: Scourer Rigfly
+      Position: 212
+      Group: seaofsorrow
+    - Name: Pirate Fly
+      Record:
+        Kills: 32
+        HasBeenSeen: true
+      GameName: Scourer Cannoneer
+      Position: 213
+      Group: seaofsorrow
+    - Name: Pirate Cannonball
+      Record:
+        Kills: 12
+        HasBeenSeen: true
+      GameName: Scourer Breacher
+      Position: 214
+      Group: seaofsorrow
+    - Name: Pirate Crab
+      Record:
+        Kills: 12
+        HasBeenSeen: true
+      GameName: Scourer Pinchclaw
+      Position: 215
+      Group: seaofsorrow
+    - Name: Pirate Huge
+      Record:
+        Kills: 2
+        HasBeenSeen: true
+      GameName: Scourer Bosun
+      Position: 216
+      Group: seaofsorrow
+    - Name: Pirate Boss
+      Record:
+        Kills: 1
+        HasBeenSeen: true
+      GameName: Captain Blueblood
+      Position: 217
+      Group: seaofsorrow
+    - Name: Prawn Kelp
+      Record:
+        Kills: 10
+        HasBeenSeen: true
+      GameName: Greensquib
+      Position: 218
+      Group: seaofsorrow
+    - Name: Jelly Tiny
+      Record:
+        Kills: 40
+        HasBeenSeen: true
+      GameName: Laola
+      Position: 219
+      Group: seaofsorrow
+    - Name: Jelly Giant
+      Record:
+        Kills: 4
+        HasBeenSeen: true
+      GameName: Laomuu
+      Position: 220
+      Group: seaofsorrow
+    - Name: Pirate Boss Kelp
+      Record:
+        Kills: 1
+        HasBeenSeen: true
+      GameName: Dreadclaw
+      Position: 221
+      Group: seaofsorrow
+    - Name: Woodtock Small
+      Record:
+        Kills: 8
+        HasBeenSeen: true
+      GameName: Creeping Tokk
+      Position: 225
+      Group: seaofsorrow
+    - Name: Woodtock Large
+      Record:
+        Kills: 6
+        HasBeenSeen: true
+      GameName: Stalking Tokk
+      Position: 226
+      Group: seaofsorrow
+    - Name: Squid Blueblood
+      Record:
+        Kills: 8
+        HasBeenSeen: true
+      GameName: Plasmified Kuttler
+      Position: 227
+      Group: seaofsorrow
+    - Name: Blueblood Whale
+      Record:
+        Kills: 1
+        HasBeenSeen: true
+      GameName: Plasmalax
+      Position: 229
+      Group: seaofsorrow
+    - Name: Blueblood Angel
+      Record:
+        Kills: 1
+        HasBeenSeen: true
+      GameName: Plasmidia
+      Position: 230
+      Group: seaofsorrow
