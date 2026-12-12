@@ -37,6 +37,15 @@ module Silkedit::Cheat
       )
     end
 
+    # Lists the requirements of the given type ('soft_reqs' or 'hard_reqs') that the save does not meet
+    def zone_unmet_reqs(zone, req_type)
+      zonedata = Silkedit::Cheat::SilksongZoner.module_eval { @zonedata }
+      shortcuts = Silkedit::Cheat::SilksongZoner.module_eval { @shortcuts }
+      zone = shortcuts[zone] if shortcuts.key?(zone)
+      region, target = zone.split('.')
+      Silkedit::Cheat.unmet_reqs(@data, zonedata.dig(region, target, req_type))
+    end
+
     def save_current_zone(name, shortcut = nil, act_override = nil, overwrite: false)
       region, target = name.downcase.split('.')
       return :badname unless region && target

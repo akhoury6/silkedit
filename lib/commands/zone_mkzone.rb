@@ -32,6 +32,11 @@ Rbcli.command 'zone' do
       final_string
     end
 
+    display_unmet_reqs = lambda do |list|
+      show = ->(value) { value == :missing ? 'not present' : value.inspect }
+      list.map { |req| "    #{req[:path]}: needs #{show.call(req[:expected])}, save has #{show.call(req[:actual])}" }.join("\n")
+    end
+
     if args.empty? || params[:list]
       Rbcli.log.info 'Shortcuts:'
       Rbcli.log.info display_simple_list.call(c.list_shortcuts.keys, 5)
@@ -51,13 +56,15 @@ Rbcli.command 'zone' do
       Rbcli.log.warn "Could not zone to #{args.first}: Specified spawn point does not exist"
       Rbcli.log.info 'Did you mean one of these?'
       possible_zones = c.list_zones.select { |zone| zone[:slug].include?(args.first) || !zone[:shortcut].nil? && zone[:shortcut].include?(args.first) }
-      Rbcli.log.info display_detailed_zone_list.call(possible_zones, 5)
+      Rbcli.log.info display_detailed_zone_list.call(possible_zones)
     when :failed_act_check
       Rbcli.log.warn "Could not zone to #{args.first.colorize(:red)}: The player is in the wrong act. Use --(f)orce to override."
     when :failed_soft_reqs
       Rbcli.log.warn "Could not zone to #{args.first.colorize(:red)}: Soft requirements not met. Use --(f)orce to apply the required changes."
+      Rbcli.log.info display_unmet_reqs.call(c.zone_unmet_reqs(args.first, 'soft_reqs'))
     when :failed_hard_reqs
       Rbcli.log.error "Could not zone to #{args.first.colorize(:red)}: Hard requirements not met. Zoning here would cause in-game errors."
+      Rbcli.log.info display_unmet_reqs.call(c.zone_unmet_reqs(args.first, 'hard_reqs'))
     when :success
       s.direct_backup
       s.save_to_dat

@@ -10,7 +10,7 @@ _shortcuts:
   huntersmarch: huntersmarch.trappedbench
   greymoor: greymoor.bellshrine
   halfwayhome: greymoor.halfwayhome
-  yarnaby: greymoor.yarnaby
+  yarnaby: greymoor.yarnaby_spawn
   bellhart: bellhart.bench
   bellhome: bellhart.bellhome
   widow: bellhart.widow_spawn
@@ -25,7 +25,7 @@ _shortcuts:
   cogcore: cogcore.bench
   songclave: songclave.bench
   spa: choralchambers.spa
-  highhalls: highhalls.bench
+  highhalls: highhalls.station
   terminus: cradle.terminus
   architect: underworks.architect
   faypeak: fay.peak
@@ -33,11 +33,14 @@ _shortcuts:
   fleacamp2: greymoor.fleacamp_2
   fleacamp3: grandgate.fleacamp_3
   fleatopia: putrifiedducts.fleatopia
-  fleagames: putrifiedducts.fleagames
+  fleagames: putrifiedducts.fleafestival
   surface: bordercaves.bench
-  weavenest_a: weavenest_atla.bench
+  weavenest_a: weavenest.atla_bench
   weavenest_c: farfields.weavenest_cindril
   abyss: abyss.south
+  pharloombay: pharloombay.town
+  scourersfort_east: pharloombay.scourersfort_east
+  scourersfort_west: pharloombay.scourersfort_west
 abyss:
   bell_fixed:
     data:
@@ -90,7 +93,8 @@ bellhart:
         respawnType: 1
         hazardRespawnFacing: 1
     soft_reqs:
-      BelltownHouseUnlocked: true
+      playerData:
+        BelltownHouseUnlocked: true
     hard_reqs: {}
     min_act: 2
   bench:
@@ -1150,6 +1154,124 @@ mossgrove:
     soft_reqs: {}
     hard_reqs: {}
     min_act: 1
+pharloombay:
+  dauntilus:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Ship_01
+        mapZone: 14
+        extraRestZone: 25
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  dauntilus_2:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Ship_09
+        mapZone: 14
+        extraRestZone: 25
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  drowneddepths_east:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Cave_07
+        mapZone: 42
+        extraRestZone: 0
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 2
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  drowneddepths_north:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Cave_11
+        mapZone: 42
+        extraRestZone: 0
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  drowneddepths_west:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Cave_Sub
+        mapZone: 42
+        extraRestZone: 0
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  manor:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Mansion_Interior_top
+        mapZone: 44
+        extraRestZone: 28
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 2
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  scourersfort_east:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Fort_14
+        mapZone: 43
+        extraRestZone: 0
+        respawnMarkerName: RestBench (1)
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  scourersfort_west:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Fort_12
+        mapZone: 43
+        extraRestZone: 0
+        respawnMarkerName: RestBench (1)
+        respawnType: 1
+        hazardRespawnFacing: 2
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
+  town:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_01
+        mapZone: 14
+        extraRestZone: 0
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 2
 putrifiedducts:
   fleafestival:
     data:

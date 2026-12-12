@@ -82,6 +82,45 @@ module Silkedit::Cheat
     true
   end
 
+  # Lists every requirement that verify_hash would fail on, as
+  # { path: 'playerData.someKey', expected: <required value>, actual: <value in save, or :missing> }
+  def self.unmet_reqs(data, reqs, path = [])
+    return [] if reqs.nil?
+    reqs.each_key.flat_map do |k|
+      here = path + [k]
+      if reqs[k].is_a?(Hash) && data[k].is_a?(Hash)
+        unmet_reqs(data[k], reqs[k], here)
+      elsif reqs[k].is_a?(Array) && data[k].is_a?(Array)
+        if reqs[k].first.is_a?(Hash)
+          unmet_array_of_hashes(data[k], reqs[k], here)
+        else
+          missing = reqs[k].reject { |r| data[k].include?(r) }
+          missing.empty? ? [] : [{ path: here.join('.'), expected: missing, actual: :missing }]
+        end
+      elsif data[k] == reqs[k]
+        []
+      else
+        [{ path: here.join('.'), expected: reqs[k], actual: data.key?(k) ? data[k] : :missing }]
+      end
+    end
+  end
+
+  def self.unmet_array_of_hashes(data, reqs, path)
+    pkeys = []
+    [%w[Name], %w[SceneName ID]].each do |pkey_arr|
+      pkeys = pkey_arr if pkey_arr.all? { |k| data.first.key?(k) || reqs.first.key?(k) }
+    end
+    reqs.flat_map do |r|
+      here = path + ["[#{pkeys.map { |k| r[k] }.join(' / ')}]"]
+      idx = data.find_index { |d| d.is_a?(Hash) && pkeys.all? { |k| d.key?(k) && d[k] == r[k] } }
+      if idx
+        self.unmet_reqs(data[idx], r, here)
+      else
+        [{ path: here.join('.'), expected: r.reject { |k, _v| pkeys.include?(k) }, actual: :missing }]
+      end
+    end
+  end
+
   def self.verify_array_of_hashes(data, reqs)
     # First determine the primary key(s) for the object
     pkeys = []

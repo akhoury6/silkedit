@@ -34,21 +34,6 @@ cheats:
               Amount: 0
               IsSeenMask: 4
               AmountWhileHidden: 0
-  max_liquids:
-    data:
-      playerData:
-        ToolLiquids:
-          savedData:
-          - Name: Flea Brew
-            Data:
-              RefillsLeft: 30
-              SeenEmptyState: false
-              UsedExtra: false
-          - Name: Lifeblood Syringe
-            Data:
-              RefillsLeft: 20
-              SeenEmptyState: false
-              UsedExtra: false
   all_abilities:
     data:
       playerData:
@@ -1103,6 +1088,21 @@ cheats:
             Value: 3
             Mutator: 0
 reference:
+  max_liquids:
+    data:
+      playerData:
+        ToolLiquids:
+          savedData:
+          - Name: Flea Brew
+            Data:
+              RefillsLeft: 30
+              SeenEmptyState: false
+              UsedExtra: false
+          - Name: Lifeblood Syringe
+            Data:
+              RefillsLeft: 20
+              SeenEmptyState: false
+              UsedExtra: false
   all_crests:
     data:
       playerData:

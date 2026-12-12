@@ -25,6 +25,7 @@ module Silkedit::Cheat
       @data['playerData']['IsSilkSpoolBroken'] = false
       @data['playerData'].delete('HeroCorpseMarkerGuid')
       @data['playerData'].delete('HeroCorpseScene')
+      :success
     end
 
     def refresh
@@ -39,13 +40,13 @@ module Silkedit::Cheat
         max_silk
         max_weapon
         max_tool_upgrades
-        max_liquids
         all_abilities
         all_crests
         all_crest_unlocks
         all_eva_upgrades
         all_spells
         all_tools
+        max_liquids
         give_consumables
         max_rosaries
         max_shards
@@ -62,6 +63,23 @@ module Silkedit::Cheat
       Rbcli.log.info 'Applying cheat max_shards', 'CHEATS'
       @data['playerData']['ShellShards'] = 400 + (@data['playerData']['ToolPouchUpgrades'] || 0) * 100
       :success
+    end
+
+    def max_liquids
+      Rbcli.log.info 'Applying cheat max_liquids', 'CHEATS'
+      cheatdata = Silkedit::Cheat::SilksongCheats.module_eval { @cheatdata }
+      # Only refill liquids whose tool has been obtained, so the cheat never grants new ones
+      owned_tools = (@data.dig('playerData', 'Tools', 'savedData') || [])
+        .select { |tool| tool.dig('Data', 'IsUnlocked') }
+        .map { |tool| tool['Name'] }
+      liquids = cheatdata['reference']['max_liquids']['data']['playerData']['ToolLiquids']['savedData']
+        .select { |liquid| owned_tools.include?(liquid['Name']) }
+      return :success if liquids.empty?
+      Silkedit::Cheat.merge_cheat(
+        @data,
+        { 'data' => { 'playerData' => { 'ToolLiquids' => { 'savedData' => liquids } } } },
+        should_merge_arrays: true
+      )
     end
 
     def all_crests
@@ -108,7 +126,7 @@ module Silkedit::Cheat
     def toggle_flea_reveal
       flea_keys = @data['playerData'].keys.select { |k| k.start_with?('hasPinFlea') }
       is_enabled = flea_keys.all? { |k| @data['playerData'][k] }
-      flea_keys.each { |k| @data[k] = !is_enabled }
+      flea_keys.each { |k| @data['playerData'][k] = !is_enabled }
       Rbcli.log.info "Flea locations are #{is_enabled ? 'hidden' : 'revealed'} on map", 'CHEATS'
       :success
     end
