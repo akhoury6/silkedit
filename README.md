@@ -157,6 +157,7 @@ faypeak        2 fay.peak
                2 fay.shakra
                1 grandbellway.station
 fleacamp3      2 grandgate.fleacamp_3
+               3 grandgate.nyleth_spawn
 greymoor       1 greymoor.bellshrine
 fleacamp2      1 greymoor.fleacamp_2
 halfwayhome    1 greymoor.halfwayhome
@@ -188,7 +189,6 @@ fleatopia      2 putrifiedducts.fleatopia
 ducts          2 putrifiedducts.station
                1 shellwood.center
                1 shellwood.clinggrip_respawn
-               3 shellwood.nyleth_spawn
                2 shellwood.south
 shellwood      1 shellwood.station_bellshrine
                1 shellwood.west

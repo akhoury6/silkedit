@@ -1051,7 +1051,7 @@ cheats:
             ID: cradle_pipe_trapdoor
             Value: true
             Mutator: 0
-  unlock_all_bellshrines:
+  all_bellshrines:
     data:
       playerData:
         bellShrineBoneForest: true

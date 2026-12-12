@@ -747,6 +747,19 @@ grandgate:
         CaravanTroupeLocation: 2
     hard_reqs: {}
     min_act: 2
+  nyleth_spawn:
+    data:
+      playerData:
+        atBench: false
+        respawnScene: Shellwood_11b
+        mapZone: 4
+        extraRestZone: 0
+        respawnMarkerName: Death Respawn Marker
+        respawnType: 1
+        hazardRespawnFacing: 1
+    soft_reqs: {}
+    hard_reqs: {}
+    min_act: 3
 greymoor:
   bellshrine:
     data:
@@ -1259,6 +1272,25 @@ pharloombay:
     soft_reqs: {}
     hard_reqs: {}
     min_act: 2
+  submarine_manor:
+    data:
+      playerData:
+        atBench: true
+        respawnScene: Bay_Submersible
+        mapZone: 44
+        extraRestZone: 0
+        respawnMarkerName: RestBench
+        respawnType: 1
+        hazardRespawnFacing: 0
+        BaySubmersibleLocation: 9
+        BaySubEnteredFromScene: Bay_Mansion
+    soft_reqs:
+      playerData:
+        BaySubmersibleDidFirstTravel: true
+    hard_reqs:
+      playerData:
+        UnlockedBaySubmersible: true
+    min_act: 2
   town:
     data:
       playerData:
@@ -1374,19 +1406,6 @@ shellwood:
     soft_reqs: {}
     hard_reqs: {}
     min_act: 1
-  nyleth_spawn:
-    data:
-      playerData:
-        atBench: false
-        respawnScene: Shellwood_11b
-        mapZone: 4
-        extraRestZone: 0
-        respawnMarkerName: Death Respawn Marker
-        respawnType: 1
-        hazardRespawnFacing: 1
-    soft_reqs: {}
-    hard_reqs: {}
-    min_act: 3
   south:
     data:
       playerData:
