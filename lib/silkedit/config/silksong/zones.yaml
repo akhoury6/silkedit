@@ -40,7 +40,7 @@ _shortcuts:
   abyss: abyss.south
   pharloombay: pharloombay.town
   scourersfort_east: pharloombay.scourersfort_east
-  scourersfort_west: pharloombay.scourersfort_west
+  scourersfort_meego: pharloombay.scourersfort_meego
 abyss:
   bell_fixed:
     data:
@@ -588,7 +588,7 @@ farfields:
         hazardRespawnFacing: 0
     soft_reqs: {}
     hard_reqs: {}
-    min_act: 2
+    min_act: 3
   sprintmaster:
     data:
       playerData:
@@ -851,7 +851,7 @@ greymoor:
         hazardRespawnFacing: 0
     soft_reqs: {}
     hard_reqs: {}
-    min_act: 1
+    min_act: 2
 highhalls:
   station:
     data:
@@ -934,6 +934,8 @@ marrow:
         respawnType: 1
         hazardRespawnFacing: 2
     soft_reqs:
+      playerData:
+        hasActivatedBellBench: true
       sceneData:
         persistentBools:
           serializedList:
@@ -1085,7 +1087,7 @@ mossgrove:
         extraRestZone: 0
         respawnMarkerName: Death Respawn Marker Church
         respawnType: 0
-        hazardRespawnFacing: 2
+        hazardRespawnFacing: 0
     soft_reqs: {}
     hard_reqs: {}
     min_act: 1
@@ -1180,33 +1182,7 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   dauntilus_2:
@@ -1221,33 +1197,7 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   drowneddepths_east:
@@ -1262,33 +1212,7 @@ pharloombay:
         hazardRespawnFacing: 2
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   drowneddepths_north:
@@ -1303,33 +1227,7 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   drowneddepths_west:
@@ -1344,33 +1242,7 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   manor:
@@ -1385,33 +1257,7 @@ pharloombay:
         hazardRespawnFacing: 2
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   scourersfort_east:
@@ -1426,36 +1272,10 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
-  scourersfort_west:
+  scourersfort_meego:
     data:
       playerData:
         atBench: true
@@ -1467,33 +1287,7 @@ pharloombay:
         hazardRespawnFacing: 2
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
   submarine_manor:
@@ -1511,33 +1305,7 @@ pharloombay:
     soft_reqs:
       playerData:
         BaySubmersibleDidFirstTravel: true
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs:
       playerData:
         UnlockedBaySubmersible: true
@@ -1554,33 +1322,7 @@ pharloombay:
         hazardRespawnFacing: 0
     soft_reqs:
       playerData:
-        BelltownCouriersOpenedBay: true
-        bay04_brokeReturnWall: true
         bayIntroSequenceCompleted: true
-        visitedBayTown: true
-        QuestCompletionData:
-          savedData:
-          - Name: Courier Bay Access Pre
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
-          - Name: Courier Bay Access Pt2
-            Data:
-              HasBeenSeen: true
-              IsAccepted: true
-              CompletedCount: 0
-              IsCompleted: true
-              WasEverCompleted: true
     hard_reqs: {}
     min_act: 2
 putrifiedducts:

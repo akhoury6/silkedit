@@ -1,6 +1,6 @@
 Rbcli.command 'zone' do
   description 'Zones the character to a different respawn point'
-  usage '<zone> (--(f)orce)'
+  usage '<zone> (--(f)orce) | info <zone>'
   parameter :list, 'Display the full list of zones to select from', type: :bool, default: false
   parameter :force, 'Force select a spawn point even when requirements are not met. Changes may be made to your savegave.', type: :bool, default: false
   action do |opts, params, args, config, env|
@@ -49,6 +49,56 @@ Rbcli.command 'zone' do
     end
 
     Rbcli.exit(0) if args.empty? || params[:list]
+
+    if args.first == 'info'
+      if args[1].nil?
+        Rbcli.log.error 'Must provide a zone: silkedit zone info <zone>'
+        Rbcli.exit(1)
+      end
+      info = c.zone_info(args[1])
+      if info.nil?
+        Rbcli.log.warn "No information for #{args[1]}: Specified spawn point does not exist"
+        Rbcli.exit(1)
+      end
+
+      flatten_reqs = lambda do |reqs, path = []|
+        reqs.flat_map do |k, v|
+          if v.is_a?(Hash)
+            flatten_reqs.call(v, path + [k])
+          elsif v.is_a?(Array) && v.first.is_a?(Hash)
+            v.flat_map do |item|
+              id = %w[Name SceneName ID].map { |pk| item[pk] }.compact.join(' / ')
+              flatten_reqs.call(item.reject { |pk, _| %w[Name SceneName ID].include?(pk) }, path + [k, "[#{id}]"])
+            end
+          else
+            [[(path + [k]).join('.'), v]]
+          end
+        end
+      end
+      display_reqs = lambda do |reqs, unmet|
+        next '    none' if reqs.empty?
+        unmet_paths = unmet.map { |req| req[:path] }
+        flatten_reqs.call(reqs).map do |path, value|
+          met = unmet_paths.none? { |u| path == u || path.start_with?("#{u}.") }
+          "    #{path}: #{value.inspect} (#{met ? 'met'.colorize(:green) : 'not met'.colorize(:red)})"
+        end.join("\n")
+      end
+
+      Rbcli.log.info "Zone:        #{info[:slug]}"
+      Rbcli.log.info "Shortcut:    #{info[:shortcut] || '-'}"
+      Rbcli.log.info "Type:        #{info[:type] || '-'}"
+      Rbcli.log.info "Description: #{info[:description] || '-'}"
+      Rbcli.log.info "Acts:        #{info[:acts].nil? ? "#{info[:min_act]} onward" : info[:acts].join(', ')}"
+      Rbcli.log.info "DLC:         #{info[:dlc] || '-'}"
+      Rbcli.log.info "List:        #{info[:source] == :new ? 'new (zones_new.yaml)' : 'current (zones.yaml)'}"
+      Rbcli.log.info 'Spawn data:'
+      Rbcli.log.info flatten_reqs.call(info[:data]).map { |path, value| "    #{path}: #{value.inspect}" }.join("\n")
+      Rbcli.log.info 'Soft requirements:'
+      Rbcli.log.info display_reqs.call(info[:soft_reqs], info[:unmet_soft_reqs])
+      Rbcli.log.info 'Hard requirements:'
+      Rbcli.log.info display_reqs.call(info[:hard_reqs], info[:unmet_hard_reqs])
+      Rbcli.exit(0)
+    end
 
     status = c.zone_to(args.first, force_soft_reqs: params[:force], enforce_min_act: !params[:force])
     case status

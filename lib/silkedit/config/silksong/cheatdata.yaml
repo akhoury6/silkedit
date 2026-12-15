@@ -1,12 +1,12 @@
 ---
 cheats:
-  max_health:
+  all_health_masks:
     data:
       playerData:
         health: 10
         maxHealth: 25
         maxHealthBase: 10
-  max_silk:
+  all_silk_spools:
     data:
       playerData:
         silk: 18
@@ -18,11 +18,11 @@ cheats:
     data:
       playerData:
         geo: 999999
-  max_weapon:
+  all_weapon_upgrades:
     data:
       playerData:
         nailUpgrades: 4
-  max_tool_upgrades:
+  all_toolkits_and_pouches:
     data:
       playerData:
         ToolPouchUpgrades: 4
@@ -55,6 +55,8 @@ cheats:
         HasSeenNeedolinDown: true
         HasSeenHarpoon: true
         UnlockedFastTravelTeleport: true
+        CrestUpgraderOfferedFinal: true
+        HasBoundCrestUpgrader: true
         Collectables:
           savedData:
           - Name: Dresses
@@ -112,18 +114,17 @@ cheats:
           savedData:
           - Name: Defend1
             Data:
+              EquippedTool: ''
               IsUnlocked: false
           - Name: Explore1
             Data:
+              EquippedTool: ''
               IsUnlocked: false
         HasSeenEvaHeal: true
         MetCrestUpgrader: true
-        MetCrestUpgraderAct3: true
         CrestPreUpgradeTalked: true
-        CrestPreUpgradeAdditional: true
         CrestPurposeQueued: true
         CrestTalkedPurpose: true
-        CrestUpgraderTalkedSnare: true
         CrestUpgraderOfferedFinal: true
         HasBoundCrestUpgrader: true
   all_fasttravel:
@@ -1423,6 +1424,11 @@ cheats:
       playerData:
         hasSuperJump: true
         HasSeenSuperJump: true
+  ability_sylphsong:
+    data:
+      playerData:
+        CrestUpgraderOfferedFinal: true
+        HasBoundCrestUpgrader: true
   ability_teleport:
     data:
       playerData:
@@ -1577,7 +1583,7 @@ cheats:
           savedData:
           - Name: Quill
             Data:
-              Amount: 1
+              Amount: 0
               IsSeenMask: 16
               AmountWhileHidden: 0
       sceneData:
@@ -1696,6 +1702,62 @@ cheats:
             ID: Bellshrine Sequence
             Value: 3
             Mutator: 0
+  bellhome_unpainted:
+    data:
+      playerData:
+        BelltownHouseColour: 0
+        BelltownHousePaintComplete: false
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_red:
+    data:
+      playerData:
+        BelltownHouseColour: 1
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_white:
+    data:
+      playerData:
+        BelltownHouseColour: 2
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_black:
+    data:
+      playerData:
+        BelltownHouseColour: 3
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_yellow:
+    data:
+      playerData:
+        BelltownHouseColour: 4
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_blue:
+    data:
+      playerData:
+        BelltownHouseColour: 5
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
+  bellhome_chrome:
+    data:
+      playerData:
+        BelltownHouseColour: 6
+        BelltownHousePaintComplete: true
+    hard_reqs:
+      playerData:
+        BelltownHouseUnlocked: true
 reference:
   max_liquids:
     data:
@@ -1790,26 +1852,28 @@ reference:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
+            - EquippedTool: ''
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
-            - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             DisplayNewIndicator: false
         - Name: Wanderer
           Data:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
+            - EquippedTool: ''
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1817,22 +1881,20 @@ reference:
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
-            - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             DisplayNewIndicator: false
         - Name: Warrior
           Data:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1862,11 +1924,11 @@ reference:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1881,7 +1943,9 @@ reference:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
+            - EquippedTool: ''
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1889,9 +1953,7 @@ reference:
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
-            - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             DisplayNewIndicator: false
         - Name: Hunter_v3
           Data:
@@ -1932,7 +1994,9 @@ reference:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
+            - EquippedTool: ''
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1940,18 +2004,18 @@ reference:
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
-            - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             DisplayNewIndicator: false
         - Name: Seafarer_v2
           Data:
             IsUnlocked: true
             Slots:
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
+            - EquippedTool: ''
+              IsUnlocked: true
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
@@ -1959,11 +2023,9 @@ reference:
             - EquippedTool: ''
               IsUnlocked: false
             - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             - EquippedTool: ''
-              IsUnlocked: false
-            - EquippedTool: ''
-              IsUnlocked: false
+              IsUnlocked: true
             DisplayNewIndicator: false
       UnlockedExtraBlueSlot: true
       UnlockedExtraYellowSlot: true
@@ -1977,10 +2039,39 @@ reference:
           Data:
             EquippedTool: ''
             IsUnlocked: false
+  curse:
+    playerData:
+      completedMemory_witch: true
+      WoodWitchOfferedCurse: true
+      WoodWitchGaveMandrake: true
+      gainedCurse: true
+      CurrentCrestID: Cursed
+      ToolEquips:
+        savedData:
+        - Name: Cursed
+          Data:
+            IsUnlocked: false
+            Slots: []
+            DisplayNewIndicator: false
+      QuestCompletionData:
+        savedData:
+        - Name: Wood Witch Curse
+          Data:
+            HasBeenSeen: false
+            IsAccepted: true
+            CompletedCount: 0
+            IsCompleted: true
+            WasEverCompleted: true
+      Collectables:
+        savedData:
+        - Name: Wood Witch Item
+          Data:
+            Amount: 0
+            IsSeenMask: 1
+            AmountWhileHidden: 0
   cloakless:
     playerData:
       geo: 0
-      IsSilkSpoolBroken: true
       slab_cloak_battle_encountered: false
       slab_cloak_battle_completed: false
       CurrentCrestID: Cloakless
@@ -1994,3 +2085,35 @@ reference:
             IsUnlocked: false
             Slots: []
             DisplayNewIndicator: false
+  # Tools that carry a use count, refilled by the max_tool_uses cheat
+  max_tool_uses:
+    amount: 100
+    tools:
+    - Straight Pin
+    - Tri Pin
+    - Harpoon
+    - Curve Claws
+    - Curve Claws Upgraded
+    - Sting Shard
+    - Flintstone
+    - Pimpilo
+    - Dustpilo
+    - Tack
+    - Screw Attack
+    - Conch Drill
+    - Silk Snare
+    - Cogwork Flier
+    - Cogwork Saw
+    - Rosary Cannon
+    - Lightning Rod
+    - Shakra Ring
+    - WebShot Weaver
+    - WebShot Forge
+    - WebShot Architect
+    - Flea Brew
+    - Lifeblood Syringe
+    # Tools holding a single charge, restored rather than stocked
+    single_charge_amount: 1
+    single_charge_tools:
+    - Fractured Mask
+    - Reserve Bind

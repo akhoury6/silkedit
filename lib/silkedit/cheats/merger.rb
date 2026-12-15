@@ -33,7 +33,7 @@ module Silkedit::Cheat
         if cheat[k][0].is_a?(Hash)
           data[k] = merge_arrays_by_hash_keys(data[k], cheat[k])
         else
-          data[k].merge!(cheat[k])
+          data[k].concat(cheat[k])
           data[k].uniq!
         end
       else
@@ -108,7 +108,7 @@ module Silkedit::Cheat
   def self.unmet_array_of_hashes(data, reqs, path)
     pkeys = []
     [%w[Name], %w[SceneName ID]].each do |pkey_arr|
-      pkeys = pkey_arr if pkey_arr.all? { |k| data.first.key?(k) || reqs.first.key?(k) }
+      pkeys = pkey_arr if pkey_arr.all? { |k| data.first&.key?(k) || reqs.first.key?(k) }
     end
     reqs.flat_map do |r|
       here = path + ["[#{pkeys.map { |k| r[k] }.join(' / ')}]"]
@@ -125,7 +125,7 @@ module Silkedit::Cheat
     # First determine the primary key(s) for the object
     pkeys = []
     [%w[Name], %w[SceneName ID]].each do |pkey_arr|
-      pkeys = pkey_arr if pkey_arr.all? { |k| data.first.key?(k) || reqs.first.key?(k) }
+      pkeys = pkey_arr if pkey_arr.all? { |k| data.first&.key?(k) || reqs.first.key?(k) }
     end
     reqs.each do |r|
       idx = data.find_index { |d| d.is_a?(Hash) && pkeys.all? { |k| d.key?(k) && d[k] == r[k] } }
@@ -135,9 +135,9 @@ module Silkedit::Cheat
   end
 
   def self.get_game_act(data)
-    if %w[act3MapUpdated act3_wokeup].any? { |c| data['playerData'][c] }
+    if %w[act3MapUpdated act3_wokeUp].any? { |c| data['playerData'][c] }
       3
-    elsif %w[act2started visitedCitadel defeatedLastJudge].any? { |c| data['playerData'][c] }
+    elsif %w[act2Started visitedCitadel defeatedLastJudge].any? { |c| data['playerData'][c] }
       2
     else
       1

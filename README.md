@@ -10,11 +10,11 @@ Basic usage:
 
 ```bash
 # Either supply the savegame number directly...
-silkedit -s 1 cheat max_health max_silk quill_purple
+silkedit -s 1 cheat all_health_masks all_silk_spools quill_purple
 
 # ...or keep it in an environment variable
 export SILKEDIT_SAVENUM=1
-silkedit cheat max_health max_silk quill_purple
+silkedit cheat all_health_masks all_silk_spools quill_purple
 
 # Un-kill your character, even in Silk Soul Mode
 silkedit cheat unkill
@@ -27,20 +27,31 @@ silkedit zone -l
 silkedit zone terminus
 
 # Analyze or edit your enemy kill records
-# If you have a terminal emulator compatible with `imgcat`
-# (such as iterm2), images of the enemies will also be displayed.
-silkedit journal listall
-silkedit journal listmissing
-silkedit journal killsonly
-silkedit journal complete
+# If you have a terminal emulator compatible with `imgcat` (such as iterm2),
+# an image of each enemy is also shown. Add --no-images to turn that off.
+silkedit journal info
+silkedit journal info 116
+silkedit journal info 115 116 117
+silkedit journal info squirrm
+silkedit journal list
+silkedit journal list incomplete
+silkedit journal list unseen
+silkedit journal update kills
+silkedit journal update complete
+
+# Show one line per enemy, without location or image
+silkedit journal list incomplete --simple
+
+# Keep the table, without the images
+silkedit journal list incomplete --no-images
 
 # Limit any journal action to one or more groups of entries:
 # base, steelsoul or seaofsorrow. Without --group, every entry is used.
-silkedit journal listmissing --group seaofsorrow
-silkedit journal complete -g base -g seaofsorrow
+silkedit journal list incomplete --group seaofsorrow
+silkedit journal update complete -g base -g seaofsorrow
 
 # Or load up a pre-defined savefile to any slot
-silkedit permaload -n act3complete
+silkedit permaload -n v1.0_silksoul_mode_act3complete
 ```
 
 All available commands:
@@ -74,6 +85,7 @@ ability_needolin_down
 ability_needolin_up
 ability_silkspecial
 ability_superjump
+ability_sylphsong
 ability_teleport
 ability_walljump
 all_abilities
@@ -87,6 +99,14 @@ all_maps
 all_reelbugs
 all_spells
 all_tools
+bellhome_black
+bellhome_blue
+bellhome_chrome
+bellhome_red
+bellhome_unpainted
+bellhome_white
+bellhome_yellow
+capture
 complete_mushroom_quest
 easy_dice_game_win
 easy_flea_games_win
@@ -94,13 +114,14 @@ give_consumables
 give_farsight
 give_linecaster
 max_everything
-max_health
+all_health_masks
 max_liquids
 max_rosaries
 max_shards
-max_silk
-max_tool_upgrades
-max_weapon
+max_tool_uses
+all_silk_spools
+all_toolkits_and_pouches
+all_weapon_upgrades
 overcharge_silk
 overcharge_tools
 quill_none
@@ -109,6 +130,7 @@ quill_red
 quill_white
 refresh
 toggle_cloakless
+toggle_curse
 toggle_flea_reveal
 toggle_fly_mode
 toggle_map_reveal
@@ -130,7 +152,7 @@ bonebottom          halfwayhome         sinnersroad         architect           
 druid               yarnaby             bilewater           faypeak             abyss
 marrow              bellhart            exhaustorgan        fleacamp1           pharloombay
 docks               bellhome            ducts               fleacamp2           scourersfort_east
-sauna               widow               cogcore             fleacamp3           scourersfort_west
+sauna               widow               cogcore             fleacamp3           scourersfort_meego
 farfields           shellwood           songclave           fleatopia
 seamstress          alchemist           spa                 fleagames
 huntersmarch        blastedsteps        highhalls           surface
@@ -220,7 +242,7 @@ druid               1 mossgrove.druid
                     2 pharloombay.drowneddepths_west
                     2 pharloombay.manor
 scourersfort_east   2 pharloombay.scourersfort_east
-scourersfort_west   2 pharloombay.scourersfort_west
+scourersfort_meego  2 pharloombay.scourersfort_meego
                     2 pharloombay.submarine_manor
 pharloombay         2 pharloombay.town
 fleagames           3 putrifiedducts.fleafestival
@@ -264,33 +286,59 @@ Provided Permasaves:
 
 ```
 $ silkedit permaload -l
-standard_mode_complete
-silksoul_mode_complete
-act3complete
-act2complete
-act1complete
-act1speedrun
-act2_pre_lace_and_witch
-cursed_mother_kill
-act3start
+v1.0_standard_mode_complete
+v1.0_silksoul_mode_complete
+v1.0_silksoul_mode_act3complete
+v1.0_silksoul_mode_act2complete
+v1.0_silksoul_mode_act1complete
+v1.0_standard_mode_act1speedrun
+v1.0_silksoul_mode_act2_pre_lace_and_witch
+v1.0_silksoul_mode_cursed_mother_kill
+v1.0_silksoul_mode_act3start
+v1.0_standard_mode_newgame
+v1.0_standard_mode_newgame_prehacked
+dlc1_standard_mode_act1complete
+```
+
+Example journal list (without images). Entries are shown as a table, with each one's status (Complete, Incomplete or Unencountered) above its counts. The location text starts with the content the enemy belongs to (Base Game or Sea of Sorrow), which comes from each enemy's `Dlc` field in `enemylist.yaml`. With `--simple`, or in terminals narrower than 80 columns, each entry is shown on one line instead.
+
+```
+$ silkedit journal list incomplete
+────────────────────────────────────────────────────────────────────────────────────────────────────
+15. Hardbone Elder                                                                          Respawns
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Unencountered │ Base Game | Hardbone Elders can be found in the northeast Far Fields during Act 3,
+Needed     10 │ accessible from eastern Hunter's March with the Silk Soar.
+Kills       0 │
+Left       10 │
+────────────────────────────────────────────────────────────────────────────────────────────────────
+36. Covetous Pilgrim                                                                Does not respawn
+────────────────────────────────────────────────────────────────────────────────────────────────────
+Incomplete    │ Base Game | A total of three Covetous Pilgrims can be found throughout Pharloom, and
+Needed      2 │ none of them respawn once killed. One can be found in Shellgrave before the start of
+Kills       1 │ Act 3. Another appears at Shakra's former camp in Bilewater once Groal the Great is
+Left        1 │ defeated. The last only appears in Act 3 at Bonegrave in Bone Bottom.
+────────────────────────────────────────────────────────────────────────────────────────────────────
+(...)
 ```
 
 Example journal update (without images):
 
-It asks for confirmation for any mob which has less than 10 required kills, as many of those have only a fixed number in game and not everyone may want to update them.
+Before it starts, it asks once whether to also update enemies that do not respawn, meaning raise their kills or add them to the journal (all of them, none of them, or prompting at each one), such as bosses and enemies found only in arenas, since those exist in a fixed number in the game and not everyone may want to update them. Each enemy in `lib/silkedit/config/silksong/enemylist.yaml` has a `Respawning` field that decides this.
 
 ```
-$ silkedit journal complete
+$ silkedit journal update complete
+6 enemies that do not respawn, such as bosses, are incomplete. Update these as well? y = all, n = none, p = prompt for each (y/n/p): n
 (...)
-  Great Conchfly              Seen? Y Kills:    1 Needed:    2 Left:    1
-    Set Great Conchfly kills from 1 to 2? (y/n): n
-* Roachfeeder                 Seen? Y Kills:   20 Needed:   20 Left:    0
+  Great Conchfly              Seen?  Y  Respawns?  N  Kills:    1 Needed:    2 Left:    1
+    Does not respawn. Skipping.
+* Roachfeeder                 Seen?  Y  Respawns?  Y  Kills:   20 Needed:   20 Left:    0
     Already Completed.
-* Roachkeeper                 Seen? Y Kills:   10 Needed:   10 Left:    0
+* Roachkeeper                 Seen?  Y  Respawns?  Y  Kills:   10 Needed:   10 Left:    0
     Already Completed.
-  Last Judge                  Seen? N Kills:    0 Needed:    1 Left:    1
+  Last Judge                  Seen?  N  Respawns?  N  Kills:    0 Needed:    1 Left:    1
     Added to journal.
-  Underpoke                   Seen? N Kills:    0 Needed:   25 Left:   25
+  Underpoke                   Seen?  N  Respawns?  Y  Kills:    0 Needed:   25 Left:   25
 (...)
 ```
 
@@ -326,6 +374,14 @@ rbenv install "$(rbenv install -l | grep -v - | tail -1)"
 
 If you already have ruby on your system, just run:
 
+
+## Attribution
+
+The enemy location descriptions shown by `silkedit journal` are taken from the [Hollow Knight Wiki](https://hollowknight.wiki), whose text is available under the [Creative Commons Attribution-ShareAlike 3.0](https://creativecommons.org/licenses/by-sa/3.0/) license. Each description is the text of the "Location" section of that enemy's wiki page (or pages), with wiki markup removed; a few are condensed from that section's tables or map captions, and those over 750 characters are reworded to fit. Some of this text has been modified or summarized by AI, so it may differ from the wiki's wording. They are stored in `lib/silkedit/config/silksong/enemylist.yaml` and remain under that license.
+
+The enemy images are also sourced from the [Hollow Knight Wiki](https://hollowknight.wiki). They depict artwork from Hollow Knight: Silksong, which is the property of Team Cherry.
+
+Silkedit is an unofficial tool and is not affiliated with or endorsed by Team Cherry or the Hollow Knight Wiki.
 
 ## Development
 

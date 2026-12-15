@@ -10,6 +10,9 @@ module Silkedit::Cheat
         }.merge(data)
       end
     end.flatten
+    # The replacement zone list (region.type.location), built up alongside the current one until it is complete
+    @newzonefile = File.join(Silkedit::LIBDIR, 'config', 'silksong', 'zones_new.yaml')
+    @newzonedata = File.exist?(@newzonefile) ? YAML.safe_load_file(@newzonefile, symbolize_names: false) : { 'shortcuts' => {}, 'zonedata' => {} }
 
     def list_zones
       zonelist = Silkedit::Cheat::SilksongZoner.module_eval { @zonelist }
@@ -44,6 +47,45 @@ module Silkedit::Cheat
       zone = shortcuts[zone] if shortcuts.key?(zone)
       region, target = zone.split('.')
       Silkedit::Cheat.unmet_reqs(@data, zonedata.dig(region, target, req_type))
+    end
+
+    # Describes a zone and how the loaded save stands against its requirements.
+    # Looks in the new three-part list first, then in the current list. Returns nil when the zone is in neither.
+    def zone_info(zone)
+      newdata = Silkedit::Cheat::SilksongZoner.module_eval { @newzonedata }
+      zonedata = Silkedit::Cheat::SilksongZoner.module_eval { @zonedata }
+      shortcuts = Silkedit::Cheat::SilksongZoner.module_eval { @shortcuts }
+
+      slug = newdata['shortcuts'][zone] || zone
+      region, type, location = slug.split('.')
+      entry = location.nil? ? nil : newdata['zonedata'].dig(region, type, location)
+      source = :new
+      if entry.nil?
+        slug = shortcuts[zone] || zone
+        region, location = slug.split('.')
+        type = nil
+        entry = location.nil? ? nil : zonedata.dig(region, location)
+        source = :current
+      end
+      return nil unless entry.is_a?(Hash) && entry.key?('data')
+
+      {
+        slug: slug,
+        shortcut: (source == :new ? newdata['shortcuts'] : shortcuts).key(slug),
+        source: source,
+        region: region,
+        type: type,
+        location: location,
+        description: entry['description'],
+        min_act: entry['min_act'],
+        acts: entry['acts'],
+        dlc: entry['dlc'],
+        data: entry['data'],
+        soft_reqs: entry['soft_reqs'] || {},
+        hard_reqs: entry['hard_reqs'] || {},
+        unmet_soft_reqs: Silkedit::Cheat.unmet_reqs(@data, entry['soft_reqs']),
+        unmet_hard_reqs: Silkedit::Cheat.unmet_reqs(@data, entry['hard_reqs'])
+      }
     end
 
     def save_current_zone(name, shortcut = nil, act_override = nil, overwrite: false)

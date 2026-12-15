@@ -11,1846 +11,2610 @@ playerData:
         Kills: 25
         HasBeenSeen: true
       GameName: Mossgrub
+      Location: "Mossgrubs are found primarily in the Moss Grotto, but can also be seen in the western portion of Weavenest Atla and the Moss Grotto section of the Memorium. They can be summoned by Moss Mothers in the Ruined Chapel and the western portion of Weavenest Atla."
+      Respawning: true
       Position: 0
       Group: base
+      Dlc: base_game
     - Name: MossBone Fly
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Mossmir
+      Location: "Mossmirs are found primarily in the Moss Grotto, but can also be seen in the western portion of Weavenest Atla and in the Moss Grotto section of the Memorium. In Act 3, two Mossmirs spawn alongside a Void Mass in Weavenest Atla."
+      Respawning: true
       Position: 2
       Group: base
+      Dlc: base_game
     - Name: Bone Roller
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Mawling
+      Location: "Mawlings can first be found in the eastern section of Moss Grotto, but they also appear in the western portion of Weavenest Atla, as well as the lower section of the Memorium."
+      Respawning: true
       Position: 17
       Group: base
+      Dlc: base_game
     - Name: Mossbone Mother
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Moss Mother
+      Location: "The Moss Mother is located in the Ruined Chapel. A pair of Moss Mothers can be found in a western section of Weavenest Atla. In Act 3, a black-threaded Moss Mother can be found in the lower Moss Grotto."
+      Respawning: false
       Position: 3
       Group: base
+      Dlc: base_game
     - Name: Bone Goomba
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Skull Scuttler
+      Location: "Skull Scuttlers are found primarily in the Marrow, and a few appear in the Deep Docks. They can also be seen in the Memorium's Marrow section. A Skull Scuttler above the gauntlet arena in the Marrow can be permanently removed by dropping a platform on it."
+      Respawning: true
       Position: 5
       Group: base
+      Dlc: base_game
     - Name: Bone Goomba Large
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skull Brute
+      Location: "Skull Brutes can be found primarily in the Marrow, but they also appear in the Deep Docks and the Memorium."
+      Respawning: true
       Position: 7
       Group: base
+      Dlc: base_game
     - Name: Bone Flyer
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Beastfly
+      Location: "Beastflies can be found primarily in the Marrow, but they also appear in the Far Fields, Memorium, Deep Docks, and the Chapel of the Beast within Hunter's March, where they can also be summoned by a Savage Beastfly. After clearing the gauntlet in the Marrow, a Beastfly appears upon revisiting the arena."
+      Respawning: true
       Position: 10
       Group: base
+      Dlc: base_game
     - Name: Bone Circler
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Caranid
+      Location: "Caranids can mainly be found throughout the Marrow, the Deep Docks, and Far Fields. They also appear in Bone Bottom and the Memorium. Once the Savage Beastfly in Chapel of the Beast is defeated, one Caranid starts to spawn in the corridor below the arena. After Forebrothers Signis & Gron are defeated, three Caranids appear in the southeastern area of the Deep Docks, in the room where Forebrother Gron could previously be encountered. Two Caranids near the Deep Docks Weaver Burial Spire start to spawn only after the Drifter's Cloak is acquired, and one in the room below appears only once the Cling Grip is acquired. Two Caranids can be found harassing Tipp in the upper portion of Bone Bottom during the My Missing Courier wish."
+      Respawning: true
       Position: 12
       Group: base
+      Dlc: base_game
     - Name: Bone Crawler
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Kilik
+      Location: "Kiliks can be found primarily in the Marrow, but they also appear in the Memorium and in the Chapel of the Beast within Hunter's March, where they can also be summoned by a Savage Beastfly."
+      Respawning: true
       Position: 9
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Moss Spitter
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Overgrown Pilgrim
+      Location: "Overgrown Pilgrims can be found primarily in Mosshome, though one can be found in a secret room in the eastern Wormways and another near the entrance to this location in Bonegrave."
+      Respawning: true
       Position: 35
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 01
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Pilgrim Pouncer
+      Location: "Found mainly in Mosshome and the Marrow, and also in the southeastern Far Fields, the middle of Greymoor, and the Blasted Steps. One can appear in Bonegrave as one of its enemy spawn variants, and one is part of the Chapel of the Wanderer gauntlet. In the Marrow, once Swift Step is acquired, two are in the room where Shakra was previously encountered, and one spawns in the northern gauntlet. A unique one, haunted Pebb, is in the easternmost room of the Marrow and does not respawn. In the Blasted Steps, a lifeless one awakens shortly after the nearby Judge, unless the Judge was awakened by parrying a Tool attack without taking damage. In Act 3, two are in Shellwood attacking Pinmaster Plinney."
+      Respawning: true
       Position: 26
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 03
       Record:
         Kills: 35
         HasBeenSeen: true
       GameName: Pilgrim Groveller
+      Location: "Found mainly in Bone Bottom, and also in the Marrow, the southeastern Far Fields, central Greymoor, the Blasted Steps, and Shellwood. In lower Mosshome, one near the statue of the Citadel symbol crawls around once the passage below the statue is opened, and one on the upper floor comes down to the table once the Bell Beast is defeated. In Bonegrave, once the Wanderer Crest is claimed, one appears in only one of the area's enemy spawn variants. One is part of the Chapel of the Wanderer gauntlet. In the Marrow, once Swift Step is acquired, one is in the room where Shakra was previously encountered, and two more spawn in the northern gauntlet. In Act 3, two appear in Shellwood in the gauntlet to rescue Pinmaster Plinney."
+      Respawning: true
       Position: 25
       Group: base
+      Dlc: base_game
     - Name: Aspid Collector
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Aknid
+      Location: "Aknids can mainly be found in Bone Bottom, but they also appear in Shellwood and the Wormways. A few Aknids can be found holding Mossberries and do not respawn after dropping the berries. If the Aknid holding a Mossberry above the Bone Bottom settlement is not defeated before the start of Act 3, it moves one room to the east. One Aknid appears on the left side of the room where the Weaver Burial Spire is located once the Silkspear is acquired from the spire."
+      Respawning: true
       Position: 4
       Group: base
+      Dlc: base_game
     - Name: Bone Beast
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Bell Beast
+      Location: "The Bell Beast is initially found trapped in Silk at the Marrow's Bellway station. Once defeated, she becomes a friendly mount and is always found at the last Bellway station that Hornet travelled to."
+      Respawning: false
       Position: 24
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Fly
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Winged Pilgrim
+      Location: "Winged Pilgrims can be found in many lower areas of Pharloom: in the Marrow, in Far Fields to the east of the Seamstress, outside the Chapel of the Wanderer in Bone Bottom, and in the vertical shaft rooms of Shellwood and Wormways. They can also be found inside the Chapel of the Wanderer's arena. During Act 3, one will spawn in Lumble the Lucky's room in Blasted Steps alongside a Pilgrim Hiker and an Elder Pilgrim before Hero's Call. Another will spawn with a Void Mass and disappear once the mass is killed. Winged Pilgrims can also be seen fighting Shakra at the Shellwood and Greymoor entrances to Bellhart."
+      Respawning: true
       Position: 30
       Group: base
+      Dlc: base_game
     - Name: Dock Worker
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Smelt Shoveller
+      Location: "Smelt Shovellers can be found in the Deep Docks and near its entrance from the Marrow."
+      Respawning: true
       Position: 40
       Group: base
+      Dlc: base_game
     - Name: Dock Flyer
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Flintstone Flyer
+      Location: "Flintstone Flyers can be found exclusively in the Deep Docks, including the entrance to it from the Marrow. They can also be summoned by Forebrother Signis."
+      Respawning: true
       Position: 41
       Group: base
+      Dlc: base_game
     - Name: Pilgrim StaffWielder
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pilgrim Guide
+      Location: "Two consistently respawning Pilgrim Guides can be found in the middle of Greymoor, east of Halfway Home. After defeating Shellwood's Covetous Pilgrim, a Pilgrim Guide can be found in the room it previously occupied, alongside a Pilgrim Bellbearer. A non-respawning Pilgrim Guide can also be found in the Marrow's jail, but only before Loddie's minigame is set up. In Bonegrave, one Pilgrim Guide can spawn as an enemy variant upon revisiting the area. Inside the Chapel of the Wanderer, one is encountered as part of the gauntlet. During Act 3, a Pilgrim Guide can be found in Shellwood attacking Pinmaster Plinney."
+      Respawning: true
       Position: 34
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Throw
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Skarrgard
+      Location: "There are a total of four Skarrgards that can be found, and once defeated, they do not respawn: The first can be found guarding the passage between the Marrow and Hunter's March. The second guards a storeroom at the top of Hunter's March, and takes part in the enemy gauntlet alongside a Spear Skarr. The third appears in the Halfway Home's cellar, as part of the gauntlet. The fourth, black-threaded Skarrgard can be found in Act 3, in a hidden room past Skarrsinger Karmelita's chamber in the Far Fields."
+      Respawning: false
       Position: 57
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Tiny
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Skarrlid
+      Location: "Skarrlids can be found primarily in Hunter's March, with two encountered as part of the enemy gauntlet. They also appear in the upper Deep Docks and during the gauntlet in the Halfway Home's cellar."
+      Respawning: true
       Position: 52
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Buzzer
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Skarrwing
+      Location: "Skarrwings can be found primarily in Hunter's March, but they also appear in the upper Deep Docks and as part of the gauntlet in Halfway Home's cellar. After clearing the gauntlet in the eastern part of Hunter's March, a Skarrwing appears alongside a Skarr Scout upon revisiting the arena before Act 3."
+      Respawning: true
       Position: 53
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skarr Stalker
+      Location: "Skarr Stalkers are primarily found in Hunter's March and the Far Fields, but they also appear in the upper Deep Docks and as part of the gauntlet in Halfway Home's cellar. In Hunter's March, clearing the central gauntlet allows one Skarr Stalker to spawn as a random encounter on subsequent visits before Act 3. In the Deep Docks, a Skarr Stalker near the Weaver Burial Spire starts to spawn only after the Drifter's Cloak is acquired."
+      Respawning: true
       Position: 55
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Child
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Skarr Scout
+      Location: "Found mainly in Hunter's March and the Far Fields, and also in the upper Deep Docks and the gauntlet in Halfway Home's cellar. In Hunter's March, clearing the central gauntlet lets two spawn as a random encounter on later visits before Act 3, and clearing the eastern gauntlet does the same for one alongside a Skarrwing. In the Deep Docks, those near the Weaver Burial Spire only spawn after the Drifter's Cloak is acquired, and one in the room below only after Cling Grip. In the Far Fields, the room with targets usually holds two, but one stops spawning after Hornet defeats the Cogwork Dancers, acquires the Clawline, or visits Songclave."
+      Respawning: true
       Position: 54
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Spear Skarr
+      Location: "Spear Skarr can be found in Hunter's March, the Far Fields, the upper Deep Docks, the Marrow, and Halfway Home's cellar as part of the gauntlet. In Hunter's March, clearing the central gauntlet allows one Spear Skarr to spawn as a random encounter on subsequent visits before Act 3. In the northern part of Hunter's March, one Spear Skarr appears as part of the gauntlet alongside a Skarrgard. A second gauntlet featuring two Spear Skarr can occur in the same arena if the first one is cleared before the Mottled Skarr is killed and Curveclaw has not been purchased. In the Far Fields, a Spear Skarr starts to spawn in the room containing targets after Hornet defeats the Cogwork Dancers, acquires the Clawline, or visits Songclave."
+      Respawning: true
       Position: 56
       Group: base
+      Dlc: base_game
     - Name: Bone Hopper
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Hardbone Hopper
+      Location: "Four Hardbone Hoppers can be found in the northeast Deep Docks, and one of them, on the far right side of the room, disappears once Cling Grip has been acquired. In Act 3, a few more can be found in the northern Far Fields, in the areas north and east of Pilgrim's Rest that are accessible from Hunter's March with the Silk Soar; they are also accompanied by three Hardbone Elders."
+      Respawning: true
       Position: 14
       Group: base
+      Dlc: base_game
     - Name: Tar Slug
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Lavalug
+      Location: "Lavalugs can be found in the lower parts of the Deep Docks."
+      Respawning: true
       Position: 38
       Group: base
+      Dlc: base_game
     - Name: Shield Dock Worker
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Smokerock Sifter
+      Location: "Smokerock Sifters can be found throughout the Deep Docks. They can also be summoned by Forebrother Signis. In the room with two respawning Smokerock Sifters, one of them will only spawn once Widow is defeated."
+      Respawning: true
       Position: 43
       Group: base
+      Dlc: base_game
     - Name: Dock Bomber
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Flintflame Flyer
+      Location: "Flintflame Flyers can be found in the southeast Deep Docks, in the area unlocked using a Simple Key."
+      Respawning: true
       Position: 42
       Group: base
+      Dlc: base_game
     - Name: Dock Charger
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Deep Diver
+      Location: "Deep Divers can be found in the southeast Deep Docks, in the area unlocked using a Simple Key."
+      Respawning: true
       Position: 44
       Group: base
+      Dlc: base_game
     - Name: Fields Goomba
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Fertid
+      Location: "Fertids can be found in the Far Fields and the eastern Deep Docks. The Fertid below the entrance to the Skull Cave stops spawning once Hornet defeats the cave's enemy gauntlet and rests at a bench. During the The Hidden Hunter wish, two more are temporarily replaced by a trail of items leading to Gurr the Outcast and return once the boss is defeated. In Steel Soul Mode, the Fertid to the left of the Skull Cave no longer appears if Sula happens to set up camp at its location during the A Vassal Lost wish."
+      Respawning: true
       Position: 49
       Group: base
+      Dlc: base_game
     - Name: Bone Circler Vicious
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Vicious Caranid
+      Location: "Vicious Caranids can be found primarily in Far Fields, but they also appear in the Deep Docks, the Memorium, and the Chapel of the Beast within Hunter's March, where they can also be summoned by a Savage Beastfly. Once the Savage Beastfly is defeated, one Vicious Caranid starts to spawn in the corridor below its arena. After Forebrothers Signis & Gron are defeated, three Vicious Caranids appear in the southeast area of the Deep Docks."
+      Respawning: true
       Position: 13
       Group: base
+      Dlc: base_game
     - Name: Lace
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Lace
+      Location: "Lace can be met in several locations throughout Pharloom: Deep Docks, Blasted Steps, Sinner's Road, Choral Chambers, the Cradle, and the Abyss."
+      Respawning: false
       Position: 261
       Group: base
+      Dlc: base_game
     - Name: Fields Flock Flyers
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Brushflit
+      Location: "Brushflits can be found in the Far Fields. Their number and location in the room change upon re-entering."
+      Respawning: true
       Position: 48
       Group: base
+      Dlc: base_game
     - Name: Fields Flyer
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Flapping Fertid
+      Location: "Flapping Fertids are found primarily in the Far Fields, though one also appears in the eastern Deep Docks."
+      Respawning: true
       Position: 50
       Group: base
+      Dlc: base_game
     - Name: Spine Floater
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Hoker
+      Location: "Hokers can be found in the eastern Far Fields, in rooms to the right of the Seamstress' house. The Hoker below the Skull Cave starts to spawn only after the start of Act 2."
+      Respawning: true
       Position: 19
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 02
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Hulk
+      Location: "Pilgrim Hulks can be found primarily in the Far Fields. A unique Pilgrim Hulk, the Weary Pilgrim, can be found at the entrance to Pilgrim's Rest. Eventually, she succumbs to the Haunting and becomes hostile. She does not respawn upon death and disappears once Act 3 starts. One Pilgrim Hulk appears as part of the gauntlet in the Deep Docks, and two more appear in the Chapel of the Wanderer gauntlet. During Act 3, two Pilgrim Hulks can be found in Shellwood attacking Pinmaster Plinney."
+      Respawning: true
       Position: 28
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 04
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pilgrim Hornfly
+      Location: "1 Pilgrim Hornfly can be found consistently in south-eastern Far Fields, with another being found in a secret room in the eastern parts of the Wormways. In Bonegrave, 1-2 Pilgrim Hornflies can appear as one of the possible enemy spawn variants upon revisiting the area. Inside the Chapel of the Wanderer, 2 Pilgrim Hornflies appear as part of the gauntlet. During Act 3, one Pilgrim Hornfly appears in the west of Shellwood. They also spawn fighting Shakra near the Bellhart exits to Shellwood and Greymoor."
+      Respawning: true
       Position: 27
       Group: base
+      Dlc: base_game
     - Name: Song Golem
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Fourth Chorus
+      Location: "Fourth Chorus can be found in a large central area of the Far Fields. It is initially inactive, but after Hornet returns with the Drifter's Cloak, it reactivates and begins its battle."
+      Respawning: false
       Position: 51
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Bell Thrower
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Bellbearer
+      Location: "Two Pilgrim Bellbearers can be found primarily in the middle of Greymoor, in the cave east of Halfway Home in Act 1-2. One Pilgrim Bellbearer can be found in the Blasted Steps. They can also be found alongside a Pilgrim Guide in a room in Shellwood, provided that the Covetous Pilgrim previously residing there has been defeated. During Act 3, Pilgrim Bellbearers can be found in Shellwood attacking Plinney, and in Bonegrave outside the Chapel of the Wanderer depending on the RNG layout."
+      Respawning: true
       Position: 29
       Group: base
+      Dlc: base_game
     - Name: Crow
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Craw
+      Location: "Craws can be found exclusively in Greymoor, and are much more common the further east Hornet is. They are especially plentiful near Craw Lake. In Act 3, Craws are replaced by Craw Jurors until Crawfather has been defeated. After his defeat, regular Craws appear again in their former locations."
+      Respawning: true
       Position: 71
       Group: base
+      Dlc: base_game
     - Name: Crowman
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Tallcraw
+      Location: "Tallcraws are exclusively found in eastern Greymoor near Craw Lake."
+      Respawning: true
       Position: 72
       Group: base
+      Dlc: base_game
     - Name: Mite
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Mite
+      Location: "Mites can be found in Greymoor and Sinner's Road. Four of them are located in the cellar of Halfway Home, an area that becomes inaccessible after completing the enemy gauntlet that takes place there."
+      Respawning: true
       Position: 61
       Group: base
+      Dlc: base_game
     - Name: Crowman Dagger
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Squatcraw
+      Location: "Squatcraws are exclusively found in eastern Greymoor near Craw Lake."
+      Respawning: true
       Position: 73
       Group: base
+      Dlc: base_game
     - Name: Farmer Catcher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Dreg Catcher
+      Location: "Dreg Catchers can be found in western Greymoor. Two are encountered as part of the enemy gauntlet in the Chapel of the Reaper, and another two appear during the gauntlet inside the tower west of Halfway Home. In Act 3, three more are fought during the gauntlet that takes place in the same tower. Additionally, two Dreg Catchers in the room west of the Bellway station disappear under certain conditions: the first stops spawning after a Wardenfly captures cursed Hornet and is killed by roots, while the second will no longer appear if the platform they occupy is destroyed by Moorwing during the boss fight."
+      Respawning: true
       Position: 64
       Group: base
+      Dlc: base_game
     - Name: Farmer Centipede
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Silk Snipper
+      Location: "Silk Snippers can be found in the western towers of Greymoor."
+      Respawning: true
       Position: 65
       Group: base
+      Dlc: base_game
     - Name: Farmer Scissors
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Thread Raker
+      Location: "One Thread Raker can be found in the room outside Greymoor Bellway station, holding its Rake up towards the falling dregs. Another Thread Raker can be found patrolling the elevated hall between the two Windmills. A non-respawning Thread Raker can be found once in the small battle arena inside the base of the right windmill. In Act 3, two more non-respawning Thread Rakers can be found there."
+      Respawning: true
       Position: 66
       Group: base
+      Dlc: base_game
     - Name: Mitefly
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Fluttermite
+      Location: "Fluttermites can be found in Greymoor. Three of them are located in the cellar of Halfway Home, an area that becomes inaccessible after completing the enemy gauntlet that takes place there."
+      Respawning: true
       Position: 62
       Group: base
+      Dlc: base_game
     - Name: Rock Roller
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Flintbeetle
+      Location: "Three Flintbeetles appear in the Marrow after starting the Volatile Flintbeetles Wish. They can be found partially burrowed in walls, emerging and become aggressive when attacked. Two of the Flintbeetles have set spawns but the third can spawn appear in two places, depending on if the shortcut after the Bell Beast fight has been opened."
+      Respawning: false
       Position: 20
       Group: base
+      Dlc: base_game
     - Name: Pond Skater
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Pond Skipper
+      Location: "Pond Skippers can be found primarily in Shellwood, where they randomly appear on any body of water. They can also be found in a section of the Memorium, where they do the same."
+      Respawning: true
       Position: 97
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Fisher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Pondcatcher
+      Location: "Pondcatchers can be found in lower Shellwood."
+      Respawning: true
       Position: 98
       Group: base
+      Dlc: base_game
     - Name: Shellwood Gnat
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Shellwood Gnat
+      Location: "Shellwood Gnats can be found primarily in Shellwood, but they can also be found in the Memorium."
+      Respawning: true
       Position: 99
       Group: base
+      Dlc: base_game
     - Name: Shellwood Wasp
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Wood Wasp
+      Location: "Wood Wasps can be found in Shellwood, often surrounding their hives or intact Pollip Heart flowers."
+      Respawning: true
       Position: 100
       Group: base
+      Dlc: base_game
     - Name: Flower Drifter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Phacia
+      Location: "Phacias can be found in Shellwood, the Memorium, and the Grand Gate. Three are encountered during the enemy gauntlet in the eastern side of Shellwood."
+      Respawning: true
       Position: 105
       Group: base
+      Dlc: base_game
     - Name: Stick Insect Charger
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Splinterhorn
+      Location: "Splinterhorns can be found in Shellwood. Two are encountered during the enemy gauntlet in the eastern part of the area."
+      Respawning: true
       Position: 102
       Group: base
+      Dlc: base_game
     - Name: Stick Insect
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Splinter
+      Location: "Splinters can be found in Shellwood. Two are encountered during the enemy gauntlet in the eastern part of the area."
+      Respawning: true
       Position: 101
       Group: base
+      Dlc: base_game
     - Name: Bloom Shooter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pollenica
+      Location: "Pollenicas can be found in Shellwood, the Memorium, and the Grand Gate."
+      Respawning: true
       Position: 106
       Group: base
+      Dlc: base_game
     - Name: Bloom Puncher
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Gahlia
+      Location: "Gahlias can be found in Shellwood and the Memorium."
+      Respawning: true
       Position: 107
       Group: base
+      Dlc: base_game
     - Name: Stick Insect Flyer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Splinterbark
+      Location: "Splinterbarks can be found in Shellwood and can also be summoned by Sister Splinter during her fight."
+      Respawning: true
       Position: 103
       Group: base
+      Dlc: base_game
     - Name: Splinter Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Sister Splinter
+      Location: "Sister Splinter is located in the north part of Shellwood."
+      Respawning: false
       Position: 104
       Group: base
+      Dlc: base_game
     - Name: Rosary Pilgrim
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Covetous Pilgrim
+      Location: "A total of three Covetous Pilgrims can be found throughout Pharloom, and none of them respawn once killed. One can be found in Shellgrave before the start of Act 3. Another appears at Shakra's former camp in Bilewater once Groal the Great is defeated. The last only appears in Act 3 at Bonegrave in Bone Bottom."
+      Respawning: false
       Position: 36
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Bellthrower Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Winged Pilgrim Bellbearer
+      Location: "Winged Pilgrim Bellbearers can mainly be found in the western areas of Pharloom, appearing twice in the vertical corridor west of the Shellwood Bellway, twice in a vertical area in the Wormways, and again in the Blasted Steps. During Act 3, a Winged Pilgrim Bellbearer can be found in Greymoor in the tunnel east of Halfway Home."
+      Respawning: true
       Position: 32
       Group: base
+      Dlc: base_game
     - Name: Bell Goomba
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Furm
+      Location: "Furms can be found in bellvein tunnels above and below Bellhart, and near Yarnaby's bellhome in Greymoor. In Bellhart, Furm spawn locations can change upon re-entering the room, and new Furms can appear in different spots once the existing ones are killed or burrow back into the bells."
+      Respawning: true
       Position: 110
       Group: base
+      Dlc: base_game
     - Name: Bell Fly
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Winged Furm
+      Location: "Winged Furms can be found in the bellvein tunnels above and below Bellhart."
+      Respawning: true
       Position: 111
       Group: base
+      Dlc: base_game
     - Name: Skull King
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Skull Tyrant
+      Location: "The first Skull Tyrant can be found in an alcove in the Marrow, accessible from the lower portion of the area. After the first is defeated, another Skull Tyrant can appear in Bone Bottom after certain conditions have been met."
+      Respawning: false
       Position: 8
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 05
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Elder Pilgrim
+      Location: "Elder Pilgrims have a 1/3 chance of spawning on the left side of the entrance to Chapel of the Wanderer in Bone Bottom during Acts 1 and 2, and a 2/3 chance during Act 3. After acquiring Cling Grip, a unique non-respawning Elder Pilgrim can be found in a small room near the top of the Marrow. In Act 3, they can always be found in Lumble the Lucky's room at the Blasted Steps, up until the Lost Garmond fight. There is also a chance for one of them to be fighting Shakra outside the Shellwood exit of Bellhart, or outside the Greymoor exit."
+      Respawning: true
       Position: 31
       Group: base
+      Dlc: base_game
     - Name: Crypt Worm
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Gromling
+      Location: "Found throughout the Wormways. In Act 3 most are mutated by Plasmium into Plasmids, and only a few remain in the northeastern section. Many spawn in groups in which only one can attack at a time; ungrouped ones are always active. The one in Weavenest Karn has a 50% chance of not spawning when Hornet enters the room, and if it does, a 50% chance of disappearing each time it is killed or burrows, until she re-enters. Two near the pilgrim's corpse in the northeastern Wormways ambush Hornet together and then disappear until she re-enters the room; a nearby group of two spawn locations becomes active only after that ambush."
+      Respawning: true
       Position: 22
       Group: base
+      Dlc: base_game
     - Name: Slab Fly Large
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Wardenfly
+      Location: "Wardenflies can be found primarily in the Slab's upper areas. In Acts 1 and 2, they appear in certain parts of Deep Docks, Greymoor, and Bilewater if Cling Grip has been acquired and the Bell Beast has been defeated (and the SEARCH: Silent Halls objective has been completed, in the case of the Greymoor location)."
+      Respawning: true
       Position: 192
       Group: base
+      Dlc: base_game
     - Name: Bone Flyer Giant
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Savage Beastfly
+      Location: "The first Savage Beastfly can be found at the eastern end of Hunter's March in the Chapel of the Beast. After the Savage Beastfly Wish is promised, the second Savage Beastfly can be found in Far Fields in the same arena as Fourth Chorus."
+      Respawning: false
       Position: 11
       Group: base
+      Dlc: base_game
     - Name: Gnat Giant
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mitemother
+      Location: "Mitemothers can be found in Greymoor, in a room southwest of the Bellway station."
+      Respawning: true
       Position: 63
       Group: base
+      Dlc: base_game
     - Name: Roachfeeder Short
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Roachcatcher
+      Location: "Roachcatchers can be found primarily in Sinner's Road. They also appear in Greymoor. The rightmost one in Sinner's Road only spawns when Hornet is spotted by the nearby Roachfeeder."
+      Respawning: true
       Position: 82
       Group: base
+      Dlc: base_game
     - Name: Dustroach
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Muckroach
+      Location: "Muckroaches can be found in Sinner's Road."
+      Respawning: true
       Position: 80
       Group: base
+      Dlc: base_game
     - Name: Spinner Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Widow
+      Location: "Widow can be found in Bellhart above the town after entering and traversing the bellveins. The entrance to the upper bellveins is found in the upper right corner of Shellwood, though an additional route – just to the right of Shellwood's rightmost bench – can be unlocked after reaching the tunnel above Widow's arena."
+      Respawning: false
       Position: 258
       Group: base
+      Dlc: base_game
     - Name: Coral Judge
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Judge
+      Location: "Judges can be found in the Blasted Steps."
+      Respawning: true
       Position: 117
       Group: base
+      Dlc: base_game
     - Name: Blade Spider
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Pharlid
+      Location: "Pharlids are most numerous in the Blasted Steps. They can also be found in many out-of-the-way portions of other areas, including the caves of Verdania, parts of Wisp Thicket, the entrance to Sands of Karak, the eastern Underworks, the outside section of the Whispering Vaults, underneath Pale Lake in the Putrified Ducts and Border Caves above the Cradle."
+      Respawning: true
       Position: 112
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Hiker
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pilgrim Hiker
+      Location: "Pilgrim Hikers can be found in the Blasted Steps. In Act 3, one can be found in Lumble the Lucky's room until the Hero's Call wish is promised. Pilgrim Hiker outside Last Judge's arena spawns alongside a Void Mass and disappears when the mass is killed."
+      Respawning: true
       Position: 33
       Group: base
+      Dlc: base_game
     - Name: Coral Conch Shooter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Driznit
+      Location: "Driznits can be found primarily in the Blasted Steps and Sands of Karak. They can also be found in the Memorium."
+      Respawning: true
       Position: 120
       Group: base
+      Dlc: base_game
     - Name: Coral Conch Driller Giant
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Great Conchfly
+      Location: "The Great Conchflies can be found below the Blasted Steps Bellway, west of the central tall room, the entrance marked by a blue banner displaying crossed pins. Raging Conchfly can be found in the northwest area of the Sands of Karak, blocking the path to the Coral Tower."
+      Respawning: false
       Position: 124
       Group: base
+      Dlc: base_game
     - Name: Roachfeeder Tall
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Roachfeeder
+      Location: "Roachfeeders can be found in Sinner's Road."
+      Respawning: true
       Position: 83
       Group: base
+      Dlc: base_game
     - Name: Roachkeeper
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Roachkeeper
+      Location: "Roachkeepers can be found in the northern sections of Sinner's Road. The Roachkeeper at the east end of the top hallway can be permanently killed by Garmond and Zaza. The Roachkeeper in the northeast drops a Simple Key when killed."
+      Respawning: true
       Position: 84
       Group: base
+      Dlc: base_game
     - Name: Last Judge
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Last Judge
+      Location: "The Last Judge is located in the north east of the Blasted Steps. All five Bellshrines must be activated before the Last Judge can be fought."
+      Respawning: false
       Position: 118
       Group: base
+      Dlc: base_game
     - Name: Understore Poker
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Underpoke
+      Location: "Underpokes can be found primarily in the Underworks, with one encountered as part of the enemy gauntlet in the northwest of the area, two in the gauntlet in the middle of the area, and another during the gauntlet in the Cauldron. In Act 3, a black-threaded Underpoke is fought during the gauntlet in the ruined Cogwork Core, and another spawns alongside a Void Mass in the Cauldron."
+      Respawning: true
       Position: 148
       Group: base
+      Dlc: base_game
     - Name: Understore Thrower
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Underloft
+      Location: "Underlofts can be found primarily in the Underworks, with one encountered as part of the enemy gauntlet in the northwest of the area, three in the gauntlet in the middle of the area, and another during the gauntlet in the Cauldron. In Act 3, a black-threaded Underloft is fought during the gauntlet in the ruined Cogwork Core, and another spawns alongside a Void Mass in the Cauldron."
+      Respawning: true
       Position: 149
       Group: base
+      Dlc: base_game
     - Name: Understore Small
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Underworker
+      Location: "Underworkers can be found primarily in the Underworks, with one encountered as part of the enemy gauntlet in the middle of the area. At the beginning of Act 3, a black-threaded Underworker can be fought during the gauntlet in the ruined Cogwork Core."
+      Respawning: true
       Position: 145
       Group: base
+      Dlc: base_game
     - Name: Citadel Bat
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Drapefly
+      Location: "Drapeflies can be found only in and around the Citadel, primarily in the ventilation tunnels of the Underworks, Grand Gate, Whiteward, and High Halls. They can also be seen roosting in places with plenty of curtains, such as the ceilings of rooms in the Slab, Exhaust Organ, Choral Chambers, and Whispering Vaults. Lastly, they can be found in the eastern part of the Memorium, on the bridge leading to the Putrified Ducts. Aside from the initial visit or during the The Lost Merchant wish, these enemies have a random chance to spawn upon re-entering the room; however, resting at a bench is not required to reset them."
+      Respawning: true
       Position: 141
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 03 Understore
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Underscrub
+      Location: "Underscrubs can be found throughout the Underworks, with one fought as part of the enemy gauntlet in the middle of the area, and another during the gauntlet in the Cauldron."
+      Respawning: true
       Position: 146
       Group: base
+      Dlc: base_game
     - Name: Understore Heavy
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Undercrank
+      Location: "Undercranks can be found primarily in the Underworks, with one encountered as part of the enemy gauntlet in the northwest of the area, two in the gauntlet in the middle of the area, and another during the gauntlet in the Cauldron. One Undercrank drops from the ceiling when a Craftmetal deposit in the lower part of the Cauldron is struck, but never appears again once the deposit is broken. A black-threaded Undercrank is fought during the gauntlet in the ruined Cogwork Core at the beginning of Act 3."
+      Respawning: false
       Position: 150
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Staff Understore
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Undersweep
+      Location: "Undersweeps can be found throughout the Underworks, with one fought as part of the enemy gauntlet in the middle of the area, and another during the gauntlet in the Cauldron."
+      Respawning: true
       Position: 147
       Group: base
+      Dlc: base_game
     - Name: Mite Heavy
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Drapemite
+      Location: "Drapemites can be found only in and around the Citadel, primarily among rags and sheets in crawlspaces and shafts of the Slab, the Grand Gate, the Underworks, the Choral Chambers, the Cogwork Core, and the High Halls. They are found in great numbers in the Whispering Vaults."
+      Respawning: true
       Position: 143
       Group: base
+      Dlc: base_game
     - Name: Song Pilgrim 01
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Envoy
+      Location: "Envoys can be mainly found throughout the Choral Chambers, but one appears at the start of the Forum gauntlet in the High Halls. The Envoy directly west of the Grand Bellway will only spawn once First Shrine is activated."
+      Respawning: true
       Position: 151
       Group: base
+      Dlc: base_game
     - Name: Song Reed
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Reed
+      Location: "Reeds can be found in the Choral Chambers, on the bridge connecting it to the Slab, and in the Whispering Vaults. They also appear during the Forum gauntlet in the High Halls. During Act 3, several Reeds spawn alongside Void Masses, disappearing once the respective mass is destroyed."
+      Respawning: true
       Position: 158
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 01 Song
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Choir Pouncer
+      Location: "Choir Pouncers are primariy found throughout the Choral Chambers. They also appear during enemy gauntlet at the entrance to Whispering Vaults, accessible from Cogwork Core."
+      Respawning: true
       Position: 152
       Group: base
+      Dlc: base_game
     - Name: Song Pilgrim 03
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Choristor
+      Location: "Choristors can be found in the Choral Chambers, on the bridge connecting it to the Slab, and in the Whispering Vaults. They also appear during the enemy gauntlet in the Forum."
+      Respawning: true
       Position: 157
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 03 Song
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Choir Bellbearer
+      Location: "Choir Bellbearers can be found in Choral Chambers and Whispering Vaults. They also appear during the Forum gauntlet in High Halls. During Act 3, one Bellbearer will spawn alongside a Void Mass, disappearing once the mass is destroyed."
+      Respawning: true
       Position: 154
       Group: base
+      Dlc: base_game
     - Name: Song Automaton Fly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Cogworker
+      Location: "Cogworkers can be found in the Choral Chambers and the Cogwork Core. Two of them appear to repair a Cogwork Clapper after it is defeated in the lower eastern Cogwork Core, completing their work and departing only when Hornet rests at a bench outside the area. This cycle repeats every time the Cogwork Clapper is destroyed, unless the repair is disrupted by knocking its partially reconstructed shell into the pit of active cogs, or until Act 3 begins."
+      Respawning: true
       Position: 174
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 02 Song
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Choir Hornhead
+      Location: "Choir Hornheads can be found in the Choral Chambers. They also appear during enemy gauntlet at the entrance to Whispering Vaults, accessible from Cogwork Core. Once Second Sentinel is activated, it can be found fighting a group of enemies including a unique Hornhead with 55/ HP."
+      Respawning: true
       Position: 153
       Group: base
+      Dlc: base_game
     - Name: Pilgrim 04 Song
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Choir Flyer
+      Location: "Choir Flyers can be found throughout the Choral Chambers. They also appear during enemy gauntlet at the entrance to Whispering Vaults, accessible from Cogwork Core."
+      Respawning: true
       Position: 155
       Group: base
+      Dlc: base_game
     - Name: Pilgrim Stomper Song
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Choir Elder
+      Location: "Choir Elders can be found in the Choral Chambers. One Choir Elder appears during the enemy gauntlet at the entrance to the Whispering Vaults, accessible from the Cogwork Core."
+      Respawning: true
       Position: 156
       Group: base
+      Dlc: base_game
     - Name: Song Reed Grand
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Grand Reed
+      Location: "Grand Reeds can be found in the upper hallway of the Choral Chambers connecting it to the Cogwork Core."
+      Respawning: true
       Position: 159
       Group: base
+      Dlc: base_game
     - Name: Clockwork Dancer
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Cogwork Dancers
+      Location: "The Cogwork Dancers are found at the centre of the Cogwork Core, accessible from the upper halls of the Choral Chambers."
+      Respawning: false
       Position: 180
       Group: base
+      Dlc: base_game
     - Name: Song Automaton 01
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Cogwork Choirbug
+      Location: "Cogwork Choirbugs can be found throughout the Cogwork Core, and three of them are fought during the southwestern enemy gauntlet. After the fight, up to two of them can spawn each time Hornet returns to the arena."
+      Respawning: true
       Position: 176
       Group: base
+      Dlc: base_game
     - Name: Song Automaton Goomba
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Cogwork Crawler
+      Location: "Cogwork Crawlers can be found throughout the Cogwork Core."
+      Respawning: true
       Position: 173
       Group: base
+      Dlc: base_game
     - Name: Song Automaton Fly Spike
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Cogwork Spine
+      Location: "Cogwork Spines can be found in the Cogwork Core, and three of them are fought as part of the enemy gauntlet in the southwest of the area."
+      Respawning: true
       Position: 175
       Group: base
+      Dlc: base_game
     - Name: Song Automaton 02
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Cogwork Cleanser
+      Location: "Cogwork Cleansers can be found in the Cogwork Core, and one of them is fought as part of the enemy gauntlet in the southwest of the area. After the fight, up to two of them can spawn upon each return to the arena."
+      Respawning: true
       Position: 177
       Group: base
+      Dlc: base_game
     - Name: Song Automaton Shield
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Cogwork Defender
+      Location: "Cogwork Defenders can be found in the Cogwork Core, and two of them are fought as part of the enemy gauntlet in the southwest of the area. After the fight, one of them can spawn upon each return to the arena."
+      Respawning: true
       Position: 178
       Group: base
+      Dlc: base_game
     - Name: Song Handmaiden
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Clawmaiden
+      Location: "Clawmaidens can be found in the Choral Chambers and High Halls, and during the the Forum gauntlet, randomly descending from the ceilings. Once the thread in their control room is cut, or by entering Act 3, they will stop appearing completely."
+      Respawning: true
       Position: 161
       Group: base
+      Dlc: base_game
     - Name: Scholar
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Vaultkeeper
+      Location: "Vaultkeepers can be found in the Whispering Vaults. One is fought in the enemy gauntlet at the entrance to the area, and two more can be encountered in the optional gauntlet that reuses this arena. The Vaultkeeper in the north-eastern room only starts to spawn once Hornet approaches the Silkeater cocoon hidden behind a breakable wall there."
+      Respawning: true
       Position: 184
       Group: base
+      Dlc: base_game
     - Name: Scrollkeeper
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Scrollreader
+      Location: "Scrollreaders can be found in the Whispering Vaults."
+      Respawning: true
       Position: 183
       Group: base
+      Dlc: base_game
     - Name: Lightbearer
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Lampbearer
+      Location: "Lampbearers can be found in the Whispering Vaults."
+      Respawning: true
       Position: 182
       Group: base
+      Dlc: base_game
     - Name: Song Automaton Ball
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Cogwork Clapper
+      Location: "Found in the Cogwork Core. One is in the southeasternmost room. Once Hornet defeats it and rests at a bench, two Cogworkers appear to repair it, and they finish only when she rests at a bench again after visiting them; if she alerts them, she must re-enter the room to reset them. It is repaired every time it is destroyed, unless the repair is disrupted by knocking its partly rebuilt shell into the pit of active cogs, or until Act 3 begins. With Silk Soar, two more can be found by ascending through the ceiling of the same room, one of which drops a Pristine Core."
+      Respawning: false
       Position: 179
       Group: base
+      Dlc: base_game
     - Name: Vampire Gnat
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Moorwing
+      Location: "Moorwing can be first fought at the west edge of Greymoor, where it guards the entrance to Bellhart. Moorwing will disappear from the arena and cannot be fought there once the cutscene has been triggered by entering Haunted Bellhart for the first time. If skipped this way, it can be found and fought west of the Greymoor Bellway instead."
+      Respawning: false
       Position: 67
       Group: base
+      Dlc: base_game
     - Name: Weaver Servitor
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Servitor Ignim
+      Location: "Functional Servitors Ignim can be found in Weavenest Atla, Weavenest Cindril, and Weavenest Murglin. A unique Servitor Ignim can be encountered in Weavenest Atla after using the lift for the first time: it runs away to the left exit and never respawns. Broken Servitors Ignim can be found in Weavenest Absolom, the Weaver chambers on Mount Fay, Weavenest Cindril, Weavenest Karn, and Weavenest Murglin."
+      Respawning: true
       Position: 197
       Group: base
+      Dlc: base_game
     - Name: Blade Spider Hang
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pharlid Diver
+      Location: "Pharlid Divers can be found in the outside section of the Whispering Vaults, the eastern Underworks, Weavenest Atla, Verdania, Wisp Thicket, Putrified Ducts, and the Border Caves above the Cradle."
+      Respawning: true
       Position: 113
       Group: base
+      Dlc: base_game
     - Name: Bone Thumper
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Marrowmaw
+      Location: "One Marrowmaw can be found in Moss Grotto behind two hidden entrances directly east of Hornet's starting area, and does not respawn once defeated. In Act 3, it dies, but another Marrowmaw appears near the entrance to Weavenest Atla. Marrowmaws can more commonly be found in the western section of Weavenest Atla. Another one appears in the Memorium, east of the area's bench."
+      Respawning: true
       Position: 18
       Group: base
+      Dlc: base_game
     - Name: Bone Goomba Bounce Fly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Skullwing
+      Location: "Skullwings can be found primarily in a part of the Marrow connected to Weavenest Atla, specifically in the area where the Mask Shard is obtained. Some Skullwings also serve as targets for the Clawline or Needle bounce during the escape sequence after visiting the Abyss for the first time."
+      Respawning: true
       Position: 6
       Group: base
+      Dlc: base_game
     - Name: Song Threaded Husk
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Dreg Husk
+      Location: "One Dreg Husk can be found in the Whiteward to the west of the lift after picking up the Choral Commandment there, and another appears where the Surgeon's Key is found, either after picking up the key or re-entering the room. Three Dreg Husks appear during the fight with the Unravelled, and up to two spawn in each wave of the infinitely respawning enemies in the arena once the boss is defeated."
+      Respawning: true
       Position: 166
       Group: base
+      Dlc: base_game
     - Name: Song Creeper
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mortician
+      Location: "Three Morticians can be found in the Whiteward's crematorium, and two of them are fought as part of the enemy gauntlet during the Balm for the Wounded wish."
+      Respawning: true
       Position: 169
       Group: base
+      Dlc: base_game
     - Name: Understore Automaton
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Cogwork Underfly
+      Location: "Cogwork Underflies can be found in the Underworks, specifically in the Cauldron."
+      Respawning: true
       Position: 171
       Group: base
+      Dlc: base_game
     - Name: Understore Automaton EX
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Cogwork Hauler
+      Location: "Cogwork Haulers can be found in the Underworks, near the Cauldron. In the room where there are regularly 8 Cogwork Haulers, three more can appear as an ambush after freeing a Flea that is stuck there."
+      Respawning: true
       Position: 172
       Group: base
+      Dlc: base_game
     - Name: Bone Spitter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Tarmite
+      Location: "Tarmites can be found in the Far Fields, initially inside the Skull Cave. Upon the cave's completion, one Tarmite will spawn inside the cave, and two more will spawn outside. They are also summoned by the Savage Beastfly encountered in the Far Fields."
+      Respawning: true
       Position: 16
       Group: base
+      Dlc: base_game
     - Name: Slab Prisoner Leaper New
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Penitent
+      Location: "Penitents can be found in the Slab."
+      Respawning: true
       Position: 187
       Group: base
+      Dlc: base_game
     - Name: Slab Fly Mid
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Guardfly
+      Location: "Guardflies can be found exclusively in the Slab."
+      Respawning: true
       Position: 191
       Group: base
+      Dlc: base_game
     - Name: Slab Fly Small
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Scabfly
+      Location: "Scabflies can be found in the Slab. Six are encountered as part of the eastern enemy gauntlet, and another six appear during the northwestern gauntlet (or four, if Hornet triggers the alternative variation by reaching the arena via the Choral Chambers entrance instead of being captured). Outside the gauntlets, Scabflies spawn exclusively perched on Penitents. One of these Penitents is already dead, but the other is alive and can be killed, which prevents its Scabfly from respawning until Hornet rests at a bench."
+      Respawning: true
       Position: 190
       Group: base
+      Dlc: base_game
     - Name: Understore Mite Giant
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Giant Drapemite
+      Location: "Five Giant Drapemites can be found in the Citadel. One is located in the Whiteward, behind a breakable grate inside a vent leading to the Underworks. Another hides next to a stash of Rosaries in the Whispering Vaults. Two more reside in the High Halls, within the waterworks below the room where the Cogfly tool is crafted. The last one is inside the Rosary Bank, which requires a Simple Key to unlock."
+      Respawning: true
       Position: 144
       Group: base
+      Dlc: base_game
     - Name: Trobbio
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Trobbio
+      Location: "Trobbio can be found at the Stage between the Choral Chambers and the Whispering Vaults."
+      Respawning: false
       Position: 185
       Group: base
+      Dlc: base_game
     - Name: Song Pilgrim Maestro
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Maestro
+      Location: "Maestros can be found in the High Halls, and three of them are fought as part of the enemy gauntlet in the Forum."
+      Respawning: true
       Position: 164
       Group: base
+      Dlc: base_game
     - Name: Song Administrator
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Minister
+      Location: "Ministers can be found throughout the High Halls, and four of them are fought as part of the enemy gauntlet in the Forum. Upon returning to the arena in Act 3, one black-threaded Minister can be found there alongside a Choir Clapper, and does not respawn after being defeated."
+      Respawning: true
       Position: 163
       Group: base
+      Dlc: base_game
     - Name: Song Heavy Sentry
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Choir Clapper
+      Location: "Choir Clappers can be found exclusively in the Forum of the High Halls, where three of them are fought as part of the enemy gauntlet. In Act 3, one black-threaded Choir Clapper can be found there alongside a Minister, and does not respawn after being defeated."
+      Respawning: false
       Position: 160
       Group: base
+      Dlc: base_game
     - Name: Crystal Drifter
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Mnemonid
+      Location: "Mnemonids can be found in the central sections of Mount Fay."
+      Respawning: true
       Position: 195
       Group: base
+      Dlc: base_game
     - Name: Peaks Drifter
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Driftlin
+      Location: "Driftlins can be found throughout Mount Fay. Two Driftlins in the northeastern part of Mount Fay disappear once Pinstress arrives there, and return only once she leaves."
+      Respawning: true
       Position: 194
       Group: base
+      Dlc: base_game
     - Name: Weaver Servitor Large
       Record:
         Kills: 5
         HasBeenSeen: true
       GameName: Servitor Boran
+      Location: "Servitors Boran can be found in Mount Fay, in the Weaver-made passages through the mountain."
+      Respawning: true
       Position: 198
       Group: base
+      Dlc: base_game
     - Name: Song Pilgrim 02
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Surgeon
+      Location: "Surgeons can be found in the Whiteward, specifically in a room unlocked during the Balm for the Wounded wish. Three of them are fought alongside two Morticians as part of an enemy gauntlet. In Act 3, two Surgeons can be found there. They respawn upon leaving and re-entering the room, making them one of the rare enemies that drop rosaries but don't require resting at a bench to respawn."
+      Respawning: true
       Position: 168
       Group: base
+      Dlc: base_game
     - Name: Bone Worm
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Grom
+      Location: "Groms can be found throughout the Wormways. In Act 3, the majority of them are killed by Plasmium, while several mutate into Plasmidases. Only a few remain in the northeastern section of the area and in Weavenest Karn."
+      Respawning: true
       Position: 23
       Group: base
+      Dlc: base_game
     - Name: Song Threaded Husk Spin
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Dregwheel
+      Location: "Five Dregwheels appear during the fight with the Unravelled, and up to two spawn in each wave of the infinitely respawning enemies in the arena once the boss is defeated."
+      Respawning: true
       Position: 167
       Group: base
+      Dlc: base_game
     - Name: Conductor Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: The Unravelled
+      Location: "The Unravelled can be found in a locked room in the southwest of the Whiteward that requires the Surgeon's Key to access."
+      Respawning: false
       Position: 170
       Group: base
+      Dlc: base_game
     - Name: Wisp
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Wisp
+      Location: "Wisps can be exclusively found in the Wisp Thicket. They only spawn from a Wisp Lantern, a Burning Bug, or the Father of the Flame, with Burning Bugs always being accompanied by two Wisps before being initiated. Their journal entry counter increases when a Wisp Lantern is destroyed."
+      Respawning: true
       Position: 68
       Group: base
+      Dlc: base_game
     - Name: Farmer Wisp
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Burning Bug
+      Location: "Five Burning Bugs can be found throughout the Wisp Thicket. After defeating Father of the Flame, they permanently disappear after their self-immolation is triggered."
+      Respawning: true
       Position: 69
       Group: base
+      Dlc: base_game
     - Name: Wisp Pyre Effigy
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Father of the Flame
+      Location: "Father of the Flame can be found in the westernmost room of Wisp Thicket."
+      Respawning: false
       Position: 70
       Group: base
+      Dlc: base_game
     - Name: Rhino
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Rhinogrund
+      Location: "It is only possible to encounter three live Rhinogrunds per save. The first Rhinogrund can be found east of Pilgrim's Rest in Far Fields, trapped on the opposite side of a gate, repeatedly ramming the door to escape. To access it, a platforming challenge via a hidden path in the lower-right corner of the region's Bellway station must be completed. The second Rhinogrund can be found in Act 2 in the second layer of the Memorium, located in The Citadel. The third one can be found in Act 3 in the tunnel area that connects Deep Docks and Far Fields."
+      Respawning: false
       Position: 21
       Group: base
+      Dlc: base_game
     - Name: Citadel Bat Large
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Drapelord
+      Location: "Drapelords can be found in the eastern part of the Memorium, on the bridge leading to the Putrified Ducts during and after the The Lost Merchant wish has been promised. Outside of this wish, these enemies have a random chance to spawn upon re-entering the room; however, resting at a bench is not required to reset them. One also spawns every time the room is entered and the flock is triggered in the open area above the Whispering Vaults in Act 3."
+      Respawning: true
       Position: 142
       Group: base
+      Dlc: base_game
     - Name: Coral Goomba Large
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Crustcrag
+      Location: "Crustcrags can be found in the Sands of Karak section of the Memorium."
+      Respawning: true
       Position: 126
       Group: base
+      Dlc: base_game
     - Name: Coral Conch Shooter Heavy
       Record:
         Kills: 14
         HasBeenSeen: true
       GameName: Driznarga
+      Location: "Driznargas can be found primarily in the Sands of Karak, but one also appears in the Memorium, and another spawns alongside a Void Mass during Act 3 in the Blasted Steps, disappearing once the mass is destroyed."
+      Respawning: true
       Position: 121
       Group: base
+      Dlc: base_game
     - Name: MossBone Crawler Fat
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Massive Mossgrub
+      Location: "Massive Mossgrubs can be found in the Moss Grotto section of the Memorium."
+      Respawning: true
       Position: 1
       Group: base
+      Dlc: base_game
     - Name: Arborium Keeper
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Memoria
+      Location: "Memoriae can be found in the Memorium. Initially, a gauntlet of two can be encountered in a hidden room, guarding the Voltvessels. In Act 3, an additional black-threaded Memoria appears just outside the Ventrica room."
+      Respawning: false
       Position: 162
       Group: base
+      Dlc: base_game
     - Name: Giant Flea
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Huge Flea
+      Location: "The Huge Flea can initially be found in the Memorium, trapped inside a cage much too small for it. Once the cage is broken, it will fight Hornet until defeated but not killed, and fly away. After being rescued, Huge Flea joins the Flea Caravan and travels with them at the Marrow, Greymoor, Blasted Steps or Fleatopia, depending on the amount of Fleas found. It can be seen flying or sleeping among the other fleas of the caravan."
+      Respawning: false
       Position: 254
       Group: base
+      Dlc: base_game
     - Name: Slab Fly Small Fresh
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Freshfly
+      Location: "Freshflies can be found in the Slab during the Broodmother fight, which requires accepting The Wailing Mother Wish."
+      Respawning: false
       Position: 189
       Group: base
+      Dlc: base_game
     - Name: Slab Fly Broodmother
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Broodmother
+      Location: "Broodmother can be found in a cave in the Slab after accepting the The Wailing Mother Wish in Songclave."
+      Respawning: false
       Position: 193
       Group: base
+      Dlc: base_game
     - Name: Roachkeeper Chef Tiny
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Roachserver
+      Location: "Two Roachservers appear in Disgraced Chef Lugoli's arena in Sinner's Road, and must be defeated before the boss arrives."
+      Respawning: false
       Position: 85
       Group: base
+      Dlc: base_game
     - Name: Roachkeeper Chef
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Disgraced Chef Lugoli
+      Location: "Lugoli is located towards the eastern end of Sinner's Road; reaching their arena requires Faydown Cloak."
+      Respawning: false
       Position: 86
       Group: base
+      Dlc: base_game
     - Name: Shakra
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Shakra
+      Location: "Shakra can be found in various locations across Pharloom: the Marrow, Bone Bottom, the Deep Docks, Hunter's March, the Far Fields, Greymoor, Bellhart, Shellwood, the Wormways, the Blasted Steps, Sinner's Road, Bilewater, Sands of Karak, Mount Fay, and the High Halls."
+      Respawning: false
       Position: 255
       Group: base
+      Dlc: base_game
     - Name: Coral Spike Goomba
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Coral Furm
+      Location: "Coral Furms can be found in Sands of Karak."
+      Respawning: true
       Position: 119
       Group: base
+      Dlc: base_game
     - Name: Coral Conch Stabber
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Pokenabbin
+      Location: "Pokenabbins can be found in Sands of Karak."
+      Respawning: true
       Position: 122
       Group: base
+      Dlc: base_game
     - Name: Coral Conch Driller
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Conchfly
+      Location: "Conchflies can be found primarily in the Coral Tower, but two can also be encountered next to a bench in Sands of Karak, and they can be summoned by the Raging Conchfly."
+      Respawning: true
       Position: 123
       Group: base
+      Dlc: base_game
     - Name: Swamp Drifter
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Mothleaf Lagnia
+      Location: "Mothleaf Lagnia can be found in the upper area of Bilewater."
+      Respawning: true
       Position: 88
       Group: base
+      Dlc: base_game
     - Name: Swamp Mosquito
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Swamp Squit
+      Location: "Swamp Squits can be found throughout Bilewater, with each room having several predetermined locations that a Swamp Squit can choose to spawn at. Only a certain number of Swamp Squits can exist in the room at a time."
+      Respawning: true
       Position: 90
       Group: base
+      Dlc: base_game
     - Name: Swamp Goomba
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Miremite
+      Location: "Miremites can be found throughout Bilewater."
+      Respawning: true
       Position: 89
       Group: base
+      Dlc: base_game
     - Name: Wraith
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Wraith
+      Location: "Wraiths can be found in the Mist. Each room in the Mist contains locations where Wraiths can spawn, but the location where a Wraith spawns is decided at random. The number of Wraiths spawned per room is increased as Hornet progresses through the Mist, starting with 2 in the second room Hornet enters, 3 in the third, 4 in the room after the crossing, and 5 from then onwards. This number is reset if Hornet fails the maze and returns to the entrance."
+      Respawning: true
       Position: 87
       Group: base
+      Dlc: base_game
     - Name: Phantom
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Phantom
+      Location: "Phantom can be found in the Exhaust Organ in Bilewater, accessed through the Mist either from Sinner's Road to the west or from Bilewater to the east."
+      Respawning: false
       Position: 260
       Group: base
+      Dlc: base_game
     - Name: Swamp Muckman
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Stilkin
+      Location: "Stilkin can be found throughout Bilewater. They can also be encountered in Groal the Great's arena as part of the pre-fight gauntlet and as minions summoned by the boss."
+      Respawning: true
       Position: 92
       Group: base
+      Dlc: base_game
     - Name: Rosary Thief
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Snitchfly
+      Location: "Two Snitchflies can be found in Bilewater, scavenging corpses near a Flea. After the Flea is rescued, one Snitchfly continues to respawn in this room. Two Snitchflies can be found in the lower part of the Slab after obtaining Key of Apostate. Another two can be found in the room directly to the west of Grand Bellway, in the Choral Chambers. Only appear after defeating the Cogwork Dancers or obtaining the Clawline, replacing a Choristor that could previously be found in the room. During Act 3, they can be found scavenging the wrecked ruins of Bone Bottom and Pilgrim's Rest."
+      Respawning: true
       Position: 37
       Group: base
+      Dlc: base_game
     - Name: Bloat Roach
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Bloatroach
+      Location: "Bloatroaches can be found in Bilewater."
+      Respawning: true
       Position: 81
       Group: base
+      Dlc: base_game
     - Name: Dustroach Pollywog
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Slubberlug
+      Location: "Slubberlugs are found in Bilewater, in the large dead-end tunnel midway up the map on the right."
+      Respawning: true
       Position: 79
       Group: base
+      Dlc: base_game
     - Name: Swamp Muckman Tall
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Stilkin Trapper
+      Location: "Stilkin Trappers can initially be encountered in Groal the Great's arena as part of the pre-fight gauntlet and as minions summoned by the boss. After Groal the Great is defeated, they start to spawn in northern Bilewater."
+      Respawning: true
       Position: 93
       Group: base
+      Dlc: base_game
     - Name: Swamp Ductsucker
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Ductsucker
+      Location: "Ductsuckers can be found in the Putrified Ducts."
+      Respawning: true
       Position: 96
       Group: base
+      Dlc: base_game
     - Name: Swamp Mosquito Skinny
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Spit Squit
+      Location: "Spit Squits can be found in the Putrified Ducts."
+      Respawning: true
       Position: 91
       Group: base
+      Dlc: base_game
     - Name: Swamp Barnacle
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Barnak
+      Location: "Barnaks can be found in the Putrified Ducts."
+      Respawning: true
       Position: 95
       Group: base
+      Dlc: base_game
     - Name: Swamp Shaman
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Groal the Great
+      Location: "Groal the Great is located in Bilehaven, in the upper area of Bilewater."
+      Respawning: false
       Position: 94
       Group: base
+      Dlc: base_game
     - Name: First Weaver
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: First Sinner
+      Location: "First Sinner can be found in the lower area of the Slab accessible after obtaining the Key of Apostate, behind a locked door that can be opened with Key of Heretic."
+      Respawning: false
       Position: 259
       Group: base
+      Dlc: base_game
     - Name: Silk Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Grand Mother Silk
+      Location: "Grand Mother Silk is located at the top of the Cradle, which is unlocked after defeating Lace in her second encounter."
+      Respawning: false
       Position: 262
       Group: base
+      Dlc: base_game
     - Name: Dock Guard Thrower
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Forebrothers Signis & Gron
+      Location: "Forebrothers Signis & Gron can be found in the southern region of Deep Docks. The route to them is barred by a locked door that can only be opened by hanging on the nearby Clawline hook. Hornet must then navigate lower Deep Docks, dodging around Gron's attacks before finally reaching their arena. Their defeat grants access to the Deep Docks sauna below, and eventual access to the Diving Bell at the very bottom."
+      Respawning: false
       Position: 45
       Group: base
+      Dlc: base_game
     - Name: Tar Slug Huge
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Lavalarga
+      Location: "Lavalargas can be found in the lowest part of the Deep Docks, in the room leading up to the diving bell."
+      Respawning: true
       Position: 39
       Group: base
+      Dlc: base_game
     - Name: Song Knight
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Second Sentinel
+      Location: "Hornet can find Second Sentinel in many locations across the Citadel. It is initially found towards the western centre of the Cogwork Core before travelling around Choral Chambers and High Halls. Second Sentinel's boss fight is located in the southeast of High Halls and is accessible through the Final Audience Wish. === Battle ==="
+      Respawning: false
       Position: 165
       Group: base
+      Dlc: base_game
     - Name: Zap Core Enemy
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Voltvyrm
+      Location: "Voltvyrm is found at the end of Voltnest in the northern part of Sands of Karak."
+      Respawning: false
       Position: 140
       Group: base
+      Dlc: base_game
     - Name: Shell Fossil Mimic
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Shardillard
+      Location: "Six Shardillards can be found throughout Pharloom, and none respawn once killed. Deep Docks: Hanging under a floating platform in the long room beneath the Weaver Burial Spire. Only appears after Hornet first enters the Blasted Steps. Greymoor: In the secret tunnel beneath the entrance to Styx's room. Sands of Karak: In a cave hidden behind a breakable cluster of spiked coral nuts. The Marrow: At the top of the Marrow, attached to the top left wall. Only appears after Hornet beats Lace in the Cradle. The Marrow: At the end of the long room to the right of the Bellshrine, above a magnetite platform. Only appears after the start of Act 2. Far Fields: Hanging under a floating platform. Only appears after Hornet obtains the Faydown Cloak."
+      Respawning: false
       Position: 114
       Group: base
+      Dlc: base_game
     - Name: Giant Centipede
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Bell Eater
+      Location: "The Bell Eater can be found in any Bellway Station after the beginning of Act 3. When calling the Bell Beast, the Bell Eater instead pops its head out of the ground before returning to the Bellways. Hornet then has the option to enter the Bellways to fight the Bell Eater. Once the Bell Eater has been called, the entrance to its arena will be locked to that station. Attempting to summon it at another station will cause the ground to rumble, but neither it nor the entrance will appear. Therefore, it is optimal to summon it at a station with a bench nearby to save time on a return trip if Hornet dies during the fight."
+      Respawning: false
       Position: 253
       Group: base
+      Dlc: base_game
     - Name: Black Thread Core
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Void Mass
+      Location: "A total of 47 Void Masses can be found throughout Pharloom in Act 3. In Steel Soul Mode, Styx's nest is destroyed, preventing two Void Masses from spawning there and reducing the total to 45. Void Masses do not respawn once destroyed, except those on Styx's nest: if only one of the two is destroyed, it respawns once Hornet re-enters the room. 1 can be found in Bilewater, Bone Bottom, the Cogwork Core, the Grand Gate, and Weavenest Atla. 2 can be found in the High Halls and Hunter's March. 3 can be found in the Blasted Steps, the Deep Docks, the Far Fields, Sinner's Road, the Underworks, and the Whispering Vaults. 4 can be found in the Marrow. 5 can be found in Greymoor and Shellwood. 6 can be found in the Choral Chambers."
+      Respawning: false
       Position: 247
       Group: base
+      Dlc: base_game
     - Name: Abyss Crawler
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Shadow Creeper
+      Location: "Shadow Creepers can be found in the Abyss."
+      Respawning: true
       Position: 242
       Group: base
+      Dlc: base_game
     - Name: Gloomfly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Gloomsac
+      Location: "Gloomsacs can be found exclusively in the Abyss. They can also be summoned by Gargant Glooms."
+      Respawning: true
       Position: 244
       Group: base
+      Dlc: base_game
     - Name: Gloom Beast
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Gargant Gloom
+      Location: "Gargant Glooms can be found in the Abyss."
+      Respawning: true
       Position: 245
       Group: base
+      Dlc: base_game
     - Name: Abyss Crawler Large
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Shadow Charger
+      Location: "A total of three Shadow Chargers can be found scattered throughout the Abyss, typically in tight corridors."
+      Respawning: true
       Position: 243
       Group: base
+      Dlc: base_game
     - Name: Void Tendrils
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Void Tendrils
+      Location: "Void Tendrils are found in the lowest points of the Abyss. Their Hunter's Journal entry can be found in Weavenest Absolom, in the lower eastern section of the Abyss."
+      Respawning: true
       Position: 246
       Group: base
+      Dlc: base_game
     - Name: Crystal Drifter Giant
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Mnemonord
+      Location: "Mnemonords can be found in the Brightvein sub-area of Mount Fay during Act 3."
+      Respawning: true
       Position: 196
       Group: base
+      Dlc: base_game
     - Name: Pinstress Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Pinstress
+      Location: "Pinstress can be found west of the Great Conchflies boss area in the Blasted Steps. From the boss area, travel west. Her floating home can be found near the western edge of a large outdoor area. During Fatal Resolve, she can be found in Mount Fay, in the same area as the bench halfway up the mountain."
+      Respawning: false
       Position: 257
       Group: base
+      Dlc: base_game
     - Name: Bone Hopper Giant
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Hardbone Elder
+      Location: "Hardbone Elders can be found in the northeast Far Fields during Act 3, accessible from eastern Hunter's March with the Silk Soar."
+      Respawning: true
       Position: 15
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Chief
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Last Claw
+      Location: "Two Last Claws can be found in Skarrsinger Karmelita's arena, acting as her last line of defence."
+      Respawning: false
       Position: 59
       Group: base
+      Dlc: base_game
     - Name: Hunter Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Skarrsinger Karmelita
+      Location: "Skarrsinger Karmelita can be found in the northeastern Far Fields. The path to her begins at her statue in Hunter's March via a hidden passage that requires the Silk Soar to enter."
+      Respawning: false
       Position: 60
       Group: base
+      Dlc: base_game
     - Name: Song Scholar Acolyte
       Record:
         Kills: 20
         HasBeenSeen: true
       GameName: Vaultborn
+      Location: "Found in the Whispering Vaults, released by a switch in a hidden room west of Vaultkeeper Cardinius's chambers. If that is not done by Act 3, a cave-in destroys the room and releases them anyway. Their numbers and positions change on each entry, except in the room where they were held, which always has exactly three. Three further rooms to the east hold 4-5, 6-8, and 2-3. Eight can be fought in the optional gauntlet at the entrance to the Whispering Vaults, available once the previous gauntlet is cleared; 1-3 are there on re-entering the arena."
+      Respawning: true
       Position: 181
       Group: base
+      Dlc: base_game
     - Name: Seth
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Shrine Guardian Seth
+      Location: "Seth is fought in a hidden area outside of the Shellwood Shrine in Grand Gate, accessed through a breakable wall in the lift shaft. After Nyleth is defeated and Hornet obtains either another Old Heart or the Everbloom, he becomes a wandering NPC and visits Greymoor, Shellwood, Grand Gate (skippable after meeting him in Shellwood if the Ecstasy of the End wish has already been completed and the Everbloom is obtained), and lastly Fleatopia (once Ecstasy of the End is completed). Seth also visits Pharloom Bay after defeating Captain Blueblood in the Sea of Sorrow DLC."
+      Respawning: false
       Position: 108
       Group: base
+      Dlc: base_game
     - Name: Flower Queen
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Nyleth
+      Location: "Nyleth is found in a section behind a breakable wall on the left of the lift shaft of the Grand Gate. To access her, Hornet must defeat Shrine Guardian Seth."
+      Respawning: false
       Position: 109
       Group: base
+      Dlc: base_game
     - Name: Crowman Juror Tiny
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Craw Juror
+      Location: "Before defeating Crawfather, Craw Jurors replace existing Craws in Craw Lake and adjacent rooms in Greymoor in Act 3. They also spawn during the Court of Craws fight. After Crawfather's defeat, Craw Jurors no longer appear."
+      Respawning: true
       Position: 74
       Group: base
+      Dlc: base_game
     - Name: Crowman Juror
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Tallcraw Juror
+      Location: "Tallcraw Jurors can be found exclusively in Greymoor during the Court of Craws fight in the Craw Lake building."
+      Respawning: false
       Position: 75
       Group: base
+      Dlc: base_game
     - Name: Crowman Dagger Juror
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Squatcraw Juror
+      Location: "Squatcraw Jurors can be found exclusively in Greymoor during the Court of Craws fight in the Craw Lake building."
+      Respawning: false
       Position: 76
       Group: base
+      Dlc: base_game
     - Name: Crawfather
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Crawfather
+      Location: "Crawfather can be found in Greymoor, in the basement of the large building in Craw Lake. Once Hornet obtains the Craw Summons and presents it to the door inside the building, she can head down into the Craw Court."
+      Respawning: false
       Position: 77
       Group: base
+      Dlc: base_game
     - Name: Garmond
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Lost Garmond
+      Location: "Lost Garmond can be found in the Blasted Steps, in a room west of the Bellway. He can only be fought during the Hero's Call Wish."
+      Respawning: false
       Position: 256
       Group: base
+      Dlc: base_game
     - Name: Bone Hunter Trapper
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Gurr the Outcast
+      Location: "Gurr the Outcast can be found in Far Fields after promising the The Hidden Hunter Wish. Hornet can track him down by using the Track action on a small bundle of leaves and spikes, which causes a ghostly path to appear for a short time."
+      Respawning: false
       Position: 58
       Group: base
+      Dlc: base_game
     - Name: Roof Crab
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Craggler
+      Location: "The Craggler can be found in the Wormways, in the long passage connecting the area to Bone Bottom. Once defeated, it does not respawn and is eventually replaced by Cragglites."
+      Respawning: false
       Position: 47
       Group: base
+      Dlc: base_game
     - Name: Lifeblood Fly
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Winged Lifeseed
+      Location: "Winged Lifeseeds are released when a Plasmium Cocoon is broken. One can be found in the Wormways, below Alchemist Zylotol's room, after completing the Alchemist's Assistant wish and resting at a bench outside the Wormways. In Act 3, two more can be found: one southwest of the Wormways, and one to the left of the Chapel of the Wanderer in Bonegrave."
+      Respawning: true
       Position: 222
       Group: base
+      Dlc: base_game
     - Name: Bone Worm BlueBlood
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Plasmid
+      Location: "Plasmids can be found in the Wormways during Act 3."
+      Respawning: true
       Position: 223
       Group: base
+      Dlc: base_game
     - Name: Bone Worm BlueTurret
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Plasmidas
+      Location: "Plasmidases can be found in the Wormways during Act 3."
+      Respawning: true
       Position: 224
       Group: base
+      Dlc: base_game
     - Name: Blue Assistant
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Plasmified Zango
+      Location: "Plasmified Zango can be found in a secret room within the western Wormways during Act 3."
+      Respawning: false
       Position: 228
       Group: base
+      Dlc: base_game
     - Name: Tormented Trobbio
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Tormented Trobbio
+      Location: "Tormented Trobbio is located in the Stage, after promising the Pain, Anguish and Misery Wish."
+      Respawning: false
       Position: 186
       Group: base
+      Dlc: base_game
     - Name: Hornet Dragonfly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pendra
+      Location: "Pendras can be found in Lost Verdania."
+      Respawning: true
       Position: 233
       Group: base
+      Dlc: base_game
     - Name: Grass Goomba
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Leaf Roller
+      Location: "Leaf Rollers can be found in Lost Verdania."
+      Respawning: true
       Position: 232
       Group: base
+      Dlc: base_game
     - Name: Lilypad Fly
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Leaf Glider
+      Location: "Leaf Gliders can be found in Lost Verdania."
+      Respawning: true
       Position: 231
       Group: base
+      Dlc: base_game
     - Name: Grasshopper Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Escalion
+      Location: "Escalions can be found exclusively in Lost Verdania."
+      Respawning: true
       Position: 240
       Group: base
+      Dlc: base_game
     - Name: Dragonfly Large
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Pendragor
+      Location: "Pendragors can be found in Lost Verdania."
+      Respawning: true
       Position: 234
       Group: base
+      Dlc: base_game
     - Name: Lilypad Trap
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Nuphar
+      Location: "Nuphars can be found in Lost Verdania."
+      Respawning: true
       Position: 235
       Group: base
+      Dlc: base_game
     - Name: Grasshopper Child
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kindanir
+      Location: "Kindanirs can be found exclusively in Lost Verdania."
+      Respawning: true
       Position: 238
       Group: base
+      Dlc: base_game
     - Name: Grasshopper Slasher
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Verdanir
+      Location: "Verdanirs can be found exclusively in Lost Verdania."
+      Respawning: true
       Position: 239
       Group: base
+      Dlc: base_game
     - Name: Cloverstag
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Cloverstag
+      Location: "Cloverstags can be found in Lost Verdania."
+      Respawning: true
       Position: 236
       Group: base
+      Dlc: base_game
     - Name: Cloverstag White
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Palestag
+      Location: "Palestag can be found in Lost Verdania by following a trail of her pale, glowing feathers."
+      Respawning: false
       Position: 237
       Group: base
+      Dlc: base_game
     - Name: Clover Dancer
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Clover Dancers
+      Location: "The Clover Dancers are encountered at the very top of Lost Verdania, after collecting 12 memory orbs throughout the map."
+      Respawning: false
       Position: 241
       Group: base
+      Dlc: base_game
     - Name: Coral Swimmer Small
       Record:
         Kills: 16
         HasBeenSeen: true
       GameName: Yuma
+      Location: "Yumas can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 130
       Group: base
+      Dlc: base_game
     - Name: Coral Warrior
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Karaka
+      Location: "Karakas can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 132
       Group: base
+      Dlc: base_game
     - Name: Coral Flyer Throw
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Yago
+      Location: "Yagos can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 134
       Group: base
+      Dlc: base_game
     - Name: Coral Swimmer Fat
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kai
+      Location: "Kais can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 127
       Group: base
+      Dlc: base_game
     - Name: Coral Flyer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kakri
+      Location: "Kakris can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 133
       Group: base
+      Dlc: base_game
     - Name: Coral Goombas
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Crustcrawler
+      Location: "Crustcrawlers can be found in Crust King Khann's memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 125
       Group: base
+      Dlc: base_game
     - Name: Coral Hunter
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Alita
+      Location: "Alitas can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 136
       Group: base
+      Dlc: base_game
     - Name: Coral Big Jellyfish
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Yumama
+      Location: "Yumamas can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 131
       Group: base
+      Dlc: base_game
     - Name: Coral Brawler
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Karak Gor
+      Location: "Karak Gors can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 135
       Group: base
+      Dlc: base_game
     - Name: Spike Swimmer
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Steelspine Kai
+      Location: "Steelspine Kais can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 129
       Group: base
+      Dlc: base_game
     - Name: Coral Bubble Brute
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Corrcrust Karaka
+      Location: "Corrcrust Karakas can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 137
       Group: base
+      Dlc: base_game
     - Name: Poke Swimmer
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Spinebeak Kai
+      Location: "Spinebeak Kais can only be found in Crust King Khann's Memory of the Coral Tower during Act 3."
+      Respawning: false
       Position: 128
       Group: base
+      Dlc: base_game
     - Name: Coral King
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Crust King Khann
+      Location: "Crust King Khann can be found atop Coral Tower after using the Elegy of the Deep on his dormant body in the northwest Sands of Karak."
+      Respawning: false
       Position: 138
       Group: base
+      Dlc: base_game
     - Name: White Palace Fly
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Wingmould
+      Location: "Wingmoulds can only be found in certain sections of the Red Memory after obtaining 3 Old Hearts and returning to the Snail Shamans."
+      Respawning: false
       Position: 249
       Group: base
+      Dlc: base_game
     - Name: Centipede Trap
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Garpid
+      Location: "Garpids can be found in the Border Caves."
+      Respawning: true
       Position: 250
       Group: base
+      Dlc: base_game
     - Name: Spike Lazy Flyer
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Imoba
+      Location: "Imobas can be found in the upper part of the Border Caves."
+      Respawning: true
       Position: 251
       Group: base
+      Dlc: base_game
     - Name: Surface Scuttler
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Skrill
+      Location: "Skrills can be found on the surface above Pharloom."
+      Respawning: true
       Position: 252
       Group: base
+      Dlc: base_game
     - Name: Coral Warrior Grey
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Watcher at the Edge
+      Location: "Located in a hidden zone inside of Sands of Karak requiring Silk Soar to reach. They stand vigil like a statue. Using the Needolin wakes them and begins the fight."
+      Respawning: false
       Position: 139
       Group: base
+      Dlc: base_game
     - Name: Small Crab
       Record:
         Kills: 3
         HasBeenSeen: true
       GameName: Cragglite
+      Location: "Three Cragglites appear in the Wormways in the same room as the Craggler after it has been defeated, the SEARCH: Silent Halls objective has been completed, and Hornet has rested at a bench outside of the Wormways, Bone Bottom, or the Marrow."
+      Respawning: true
       Position: 46
       Group: base
+      Dlc: base_game
     - Name: Maggots
       Record:
         Kills: 80
         HasBeenSeen: true
       GameName: Muckmaggot
+      Location: "Muckmaggots appear as an environmental hazard in the waters of Sinner's Road, Bilewater, Wisp Thicket, and Putrified Ducts."
+      Respawning: true
       Position: 78
       Group: base
+      Dlc: base_game
     - Name: Sand Centipede
       Record:
         Kills: 40
         HasBeenSeen: true
       GameName: Sandcarver
+      Location: "Sandcarvers can be found in sand pits in the Blasted Steps and the Sands of Karak."
+      Respawning: true
       Position: 115
       Group: base
+      Dlc: base_game
     - Name: Coral Judge Child
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Squirrm
+      Location: "Squirrms can be found within a secret room in Blasted Steps."
+      Respawning: true
       Position: 116
       Group: base
+      Dlc: base_game
     - Name: Slab Prisoner Fly New
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Puny Penitent
+      Location: "Puny Penitents can be found exclusively in the Slab."
+      Respawning: true
       Position: 188
       Group: base
+      Dlc: base_game
     - Name: Abyss Mass
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Summoned Saviour
+      Location: "Summoned Saviour can be found behind a broken wall southwest of Bonegrave in Bone Bottom. It only appears at the conclusion of the A Vassal Lost wish."
+      Respawning: false
       Position: 248
       Group: steelsoul
+      Dlc: base_game
     - Name: Lost Lace
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Lost Lace
+      Location: "Lost Lace is located in the Abyss, under the vast sea of Void that lies at its base. The Everbloom is required to access it, and Hornet cannot be Cursed."
+      Respawning: false
       Position: 263
       Group: base
+      Dlc: base_game
     - Name: Prawn
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Squib
+      Respawning: true
       Position: 199
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Squid
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Kuttler
+      Respawning: true
       Position: 200
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Saltspore
       Record:
         Kills: 30
         HasBeenSeen: true
       GameName: Saltspore
+      Respawning: true
       Position: 201
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Gull Small
       Record:
         Kills: 25
         HasBeenSeen: true
       GameName: Groll
+      Respawning: true
       Position: 202
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Gull Mid
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Heavy Groll
+      Respawning: true
       Position: 203
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Gull Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Abersham the Insatiable
+      Respawning: false
       Position: 204
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Clam Air
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Gust Clam
+      Respawning: true
       Position: 205
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Clam Goomba
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Clambeast
+      Respawning: true
       Position: 206
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Flying Reelbug
       Record:
         Kills: 40
         HasBeenSeen: true
       GameName: Flinnskipper
+      Respawning: true
       Position: 207
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Catcher
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Hook Hermit
+      Respawning: true
       Position: 208
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Catcher Long
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Harpoon Hermit
+      Respawning: true
       Position: 209
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Catcher Fly
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Winged Hermit
+      Respawning: true
       Position: 210
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Hookshot
       Record:
         Kills: 32
         HasBeenSeen: true
       GameName: Scourer Hookswain
+      Respawning: true
       Position: 211
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Hookfly
       Record:
         Kills: 15
         HasBeenSeen: true
       GameName: Scourer Rigfly
+      Respawning: true
       Position: 212
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Fly
       Record:
         Kills: 32
         HasBeenSeen: true
       GameName: Scourer Cannoneer
+      Respawning: true
       Position: 213
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Cannonball
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Scourer Breacher
+      Respawning: true
       Position: 214
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Crab
       Record:
         Kills: 12
         HasBeenSeen: true
       GameName: Scourer Pinchclaw
+      Respawning: true
       Position: 215
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Huge
       Record:
         Kills: 2
         HasBeenSeen: true
       GameName: Scourer Bosun
+      Respawning: true
       Position: 216
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Boss
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Captain Blueblood
+      Respawning: false
       Position: 217
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Prawn Kelp
       Record:
         Kills: 10
         HasBeenSeen: true
       GameName: Greensquib
+      Respawning: true
       Position: 218
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Jelly Tiny
       Record:
         Kills: 40
         HasBeenSeen: true
       GameName: Laola
+      Respawning: true
       Position: 219
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Jelly Giant
       Record:
         Kills: 4
         HasBeenSeen: true
       GameName: Laomuu
+      Respawning: true
       Position: 220
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Pirate Boss Kelp
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Dreadclaw
+      Respawning: false
       Position: 221
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Woodtock Small
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Creeping Tokk
+      Respawning: true
       Position: 225
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Woodtock Large
       Record:
         Kills: 6
         HasBeenSeen: true
       GameName: Stalking Tokk
+      Respawning: true
       Position: 226
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Squid Blueblood
       Record:
         Kills: 8
         HasBeenSeen: true
       GameName: Plasmified Kuttler
+      Respawning: true
       Position: 227
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Blueblood Whale
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Plasmalax
+      Respawning: false
       Position: 229
       Group: seaofsorrow
+      Dlc: sea_of_sorrow
     - Name: Blueblood Angel
       Record:
         Kills: 1
         HasBeenSeen: true
       GameName: Plasmidia
+      Respawning: false
       Position: 230
       Group: seaofsorrow
+      Dlc: sea_of_sorrow

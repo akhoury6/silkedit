@@ -1,0 +1,3283 @@
+---
+shortcuts:
+  bonebottom: mossgrove.bench.bonebottom
+  fleacamp1: marrow.bench.fleacamp_1
+  druid: mossgrove.bench.druid
+  marrow: marrow.bellbench.station
+  docks: deepdocks.bench.forgedaughter
+  farfields: farfields.tollbench.station
+  seamstress: farfields.bench.seamstress
+  greymoor: greymoor.bellbench.east
+  halfwayhome: greymoor.bench.halfwayhome
+  bellhart: bellhart.bench.town
+  fleacamp2: greymoor.bench.fleacamp_2
+  widow: bellhart.spawn.widow
+  huntersmarch: huntersmarch.bench.trapped
+  shellwood: shellwood.bellbench.station
+  weavenest_a: weavenest.bench.atla
+  sinnersroad: sinnersroad.tollbench.west
+  bilewater: bilewater.tollbench.station
+  exhaustorgan: bilewater.bench.exhaustorgan
+  pinstress: blastedsteps.bench.pinstress
+  blastedsteps: blastedsteps.tollbench.station
+  alchemist: wormways.bench.alchemist
+  weavenest_c: farfields.bench.weavenest_cindril
+  terminus: cradle.bench.terminus
+  spa: choralchambers.bench.spa
+  songclave: choralchambers.bench.songclave
+  cogworkcore: cogworkcore.bench.core
+  architect: underworks.bench.architect
+  mountfay: mountfay.tollbench.southwest
+  faypeak: mountfay.bench.peak
+  fleacamp3: blastedsteps.bench.fleacamp_3
+  sauna: deepdocks.bench.sauna
+  highhalls: highhalls.bench.ventrica
+  ducts: putrifiedducts.tollbench.station
+  fleatopia: putrifiedducts.bench.fleatopia
+  pharloombay: pharloombay.bench.town
+  scourersfort_meego: pharloombay.bench.07_scourers_fort_meego
+  scourersfort_east: pharloombay.bench.07_scourers_fort_east
+  bellhome: bellhart.bench.bellhome
+  yarnaby: greymoor.spawn.yarnaby
+zonedata:
+  mossgrove:
+    spawn:
+      gamestart:
+        description: Starting point of a new game.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Tut_01
+            mapZone: 13
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker Init
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      church:
+        description: Respawn point by the church in Bone Bottom, set on arriving in
+          town before resting at a bench.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bonetown
+            mapZone: 18
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker Church
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      silkspear:
+        description: Respawn point set on gaining the Silkspear skill in Mosshome.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Mosstown_02
+            mapZone: 19
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      wanderercrest:
+        description: Respawn point set on waking from the Wanderer crest memory, in
+          the Wanderer chapel in Moss Grotto.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Chapel_Wanderer
+            mapZone: 12
+            extraRestZone: 3
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            completedMemory_wanderer: true
+            chapelClosed_wanderer: false
+        acts:
+        - 1
+        dlc: base_game
+      wandererchapel:
+        description: Respawn point at the entrance and exit of the Wanderer crest
+          chapel in Moss Grotto.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bonegrave
+            mapZone: 12
+            extraRestZone: 3
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      skulltyrant:
+        description: Respawn point in Bone Bottom, set after killing the Skull Tyrant
+          when it attacks the town.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bonetown
+            mapZone: 12
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      chapel:
+        description: Bench at the chapel, on the way to Bone Bottom.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Tut_03
+            mapZone: 18
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      bonebottom:
+        description: Bench in Bone Bottom.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bonetown
+            mapZone: 12
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      druid:
+        description: Bench at the Moss Druid's home in Mosshome.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Mosstown_02c
+            mapZone: 19
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  marrow:
+    tollbench:
+      entrance:
+        description: Toll bench at the entrance to The Marrow.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_01c
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bone_01c
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      fleacamp_1:
+        description: Bench at the flea caravan's first camp, in The Marrow. Only present
+          while the caravan is still camped here.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_10
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CaravanTroupeLocation: 0
+        acts:
+        - 1
+        dlc: base_game
+      shakra:
+        description: Bench in The Marrow, near where Shakra is first met. A regular
+          bench that stays after she moves on.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_04
+            mapZone: 19
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      jail:
+        description: Bench at the bone jail in The Marrow, where Grindle is held.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_12
+            mapZone: 2
+            extraRestZone: 10
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      bellbeast:
+        description: Respawn point set on waking from the first silk heart memory,
+          after defeating the Bell Beast.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bone_05
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: Silk Heart Memory Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            defeatedBellBeast: true
+        acts:
+        - 1
+        dlc: base_game
+    bellbench:
+      station:
+        description: Bench at The Marrow's bellshrine, near the Bell Beast fast travel
+          station. Usable once the bellshrine has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineBoneForest: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Bellshrine
+                ID: Bellshrine Sequence
+                Value: 3
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  deepdocks:
+    tollbench:
+      upper:
+        description: Toll bench in the upper Deep Docks, at the entrance from The
+          Marrow.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dock_01
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Dock_01
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      forgedaughter:
+        description: Bench in the Forge Daughter's forge in the Deep Docks.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Forge
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      sauna:
+        description: Bench at the sauna in the Deep Docks.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dock_10
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      dash:
+        description: Respawn point set on gaining the dash ability (Swift Step).
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bone_East_05
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bellbench:
+      east:
+        description: Bench at the bellshrine in the east of the Deep Docks, on the
+          way to the Far Fields. Usable once the bellshrine has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine_05
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineWilds: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Bellshrine_05
+                ID: Bellshrine Sequence
+                Value: 3
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  farfields:
+    tollbench:
+      west:
+        description: Toll bench at the upper entrance to the Far Fields, reached from
+          the Deep Docks.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_East_15
+            mapZone: 16
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bone_East_15
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      station:
+        description: Toll bench at the Far Fields Bell Beast fast travel station.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_03
+            mapZone: 16
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bellway_03
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      pilgrimsrest:
+        description: Bench inside Pilgrim's Rest in the Far Fields.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_East_10_Room
+            mapZone: 30
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      seamstress:
+        description: Bench at the Seamstress's home in the Far Fields.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_East_Umbrella
+            mapZone: 16
+            extraRestZone: 2
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      weavenest_cindril:
+        description: Bench inside Weavenest Cindril in the Far Fields.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_East_Weavehome
+            mapZone: 16
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  greymoor:
+    bench:
+      shakra:
+        description: Bench beside Shakra in Greymoor. Only present until she leaves
+          the area.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Greymoor_02
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            MapperLeftGreymoor: false
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      halfwayhome:
+        description: Bench inside the Halfway Home in Greymoor.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Halfway_01
+            mapZone: 31
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      fleacamp_2:
+        description: Bench at the flea caravan's second camp, in Greymoor. Only present
+          while the caravan is camped here.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Greymoor_08
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CaravanTroupeLocation: 1
+        acts:
+        - 1
+        dlc: base_game
+    bellbench:
+      east:
+        description: Bench at the bellshrine in the east of Greymoor. Usable once
+          the bellshrine has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine_02
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineGreymoor: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Bellshrine_02
+                ID: Bellshrine Sequence
+                Value: 3
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      threadstorm:
+        description: Respawn point set on gaining the Thread Storm skill in Greymoor.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Greymoor_22
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      reapercrest:
+        description: Respawn point set on waking from the Reaper crest memory in Greymoor.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Greymoor_20c
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            completedMemory_reaper: true
+            chapelClosed_reaper: false
+        acts:
+        - 1
+        dlc: base_game
+      reaperchapel:
+        description: Respawn point at the entrance and exit of the Reaper crest chapel
+          in Greymoor.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Greymoor_20b
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      fleacamp_2:
+        description: Respawn point set on arriving in Greymoor with the flea caravan,
+          at its second camp.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Greymoor_08
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      yarnaby:
+        description: Respawn point in the Wisp Thicket where Hornet wakes after Yarnaby,
+          the Bellhart doctor, cures the Witch's curse.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Wisp_03
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      yarnaby_inside:
+        description: Respawn point in the room of Yarnaby, the Bellhart doctor, set
+          for a moment while she cures the Witch's curse, before Hornet wakes outside.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Belltown_Room_doctor
+            mapZone: 3
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  bellhart:
+    bench:
+      town:
+        description: Bench in the middle of Bellhart, once the town has been saved
+          (after the Widow is defeated).
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Belltown
+            mapZone: 10
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            spinnerDefeated: true
+        acts:
+        - 1
+        dlc: base_game
+      town_haunted:
+        description: Bench in the middle of Bellhart, while the town is still haunted
+          (before the Widow is defeated).
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Belltown
+            mapZone: 10
+            extraRestZone: 21
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            spinnerDefeated: false
+        acts:
+        - 1
+        dlc: base_game
+      bellhome:
+        description: Bench inside the Bellhome, Hornet's house in Bellhart. Only present
+          once the house has been given to her.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Belltown_Room_Spare
+            mapZone: 10
+            extraRestZone: 16
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            BelltownHouseUnlocked: true
+            BelltownHouseState: 2
+        acts:
+        - 2
+        dlc: base_game
+    bellbench:
+      widow:
+        description: Bench at the bellshrine in Bellhart, where the Widow was fought.
+          Usable once the bellshrine has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Belltown_Shrine
+            mapZone: 10
+            extraRestZone: 9
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineBellhart: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Belltown_Shrine
+                ID: Bellshrine Sequence Bellhart
+                Value: 3
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            spinnerDefeated: true
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      widow:
+        description: Respawn point at the Widow's arena in the Bellhart bellshrine.
+          Taken from the old zone list, not read from a save in this playthrough.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Belltown_Shrine
+            mapZone: 10
+            extraRestZone: 9
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  shellwood:
+    tollbench:
+      center:
+        description: Toll bench in Shellwood. Usable once the toll has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Shellwood_01b
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Shellwood_01b
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      west:
+        description: Toll bench in the west of Shellwood. Usable once the toll has
+          been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Shellwood_08c
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Shellwood_08c
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      clinggrip:
+        description: Respawn point set on gaining the Cling Grip wall jump in Shellwood.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Shellwood_10
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      witchchapel:
+        description: Respawn point at the entrance and exit of the Chapel of the Witch
+          in Shellwood.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Shellwood_25b
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    bellbench:
+      station:
+        description: Bench at the bellshrine in Shellwood, near the Bell Beast fast
+          travel station. Usable once the bellshrine has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine_03
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineShellwood: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Bellshrine_03
+                ID: Bellshrine Sequence
+                Value: 3
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      south:
+        description: Bench in Shellwood, which the old list places in the south.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Mosstown_03
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  memory:
+    spawn:
+      needolin:
+        description: Respawn point inside the Needolin memory, entered after defeating
+          the Widow in Bellhart.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Needolin
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      silkheart_2:
+        description: Respawn point inside the Silk Heart memory that follows the boss
+          of the Whiteward.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Silk_Heart_WardBoss
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      firstsinner:
+        description: Respawn point inside the First Sinner's memory, entered from
+          her arena in the Slab.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_First_Sinner
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      silkheart_3:
+        description: Respawn point inside the Silk Heart memory that follows the fight
+          with Lace at the top of the Cradle.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Silk_Heart_LaceTower
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  huntersmarch:
+    bench:
+      trapped:
+        description: Trapped bench in Hunter's March. Safe to rest at once its trap
+          has been defused.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Ant_17
+            mapZone: 11
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            antBenchTrapDefused: true
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      beastcrest:
+        description: Respawn point set on waking from the Beast crest memory in Hunter's
+          March.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Ant_19
+            mapZone: 11
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            completedMemory_beast: true
+            chapelClosed_beast: false
+        acts:
+        - 1
+        dlc: base_game
+      beastchapel:
+        description: Respawn point at the entrance and exit of the Beast crest chapel
+          in Hunter's March.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Ant_20
+            mapZone: 11
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  sinnersroad:
+    bench:
+      east:
+        description: Bench in the east of Sinner's Road. Usable once the ambush fought
+          there has been won.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dust_11
+            mapZone: 9
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            silkFarmBattle1_complete: true
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    tollbench:
+      west:
+        description: Toll bench in the west of Sinner's Road. It starts out broken;
+          usable once it has been repaired and the toll paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dust_10
+            mapZone: 9
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+            FixedDustBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Dust_10
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  blastedsteps:
+    tollbench:
+      south:
+        description: Toll bench in the south of the Blasted Steps. Usable once the
+          toll has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Coral_02
+            mapZone: 32
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Coral_02
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      station:
+        description: Toll bench at the Bell Beast fast travel station in the upper
+          Blasted Steps. Usable once the toll has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_08
+            mapZone: 32
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+            activatedStepsUpperBellbench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bellway_08
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      pinstress:
+        description: Bench inside the Pinstress's home in the Blasted Steps.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Pinstress
+            mapZone: 32
+            extraRestZone: 1
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      fleacamp_3:
+        description: Bench at the flea caravan's third camp, in the Last Judge's arena
+          at the Grand Gate, at the top of the Blasted Steps. Present only while the
+          caravan is camped there.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Coral_Judge_Arena
+            mapZone: 32
+            extraRestZone: 4
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CaravanTroupeLocation: 2
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      fleacamp_3:
+        description: Respawn point set on arriving with the flea caravan at its third
+          camp, in the Last Judge's arena at the Grand Gate.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Coral_Judge_Arena
+            mapZone: 32
+            extraRestZone: 4
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  weavenest:
+    bench:
+      atla:
+        description: Bench in Weavenest Atla. Reached by its lift, which runs once
+          the lift has been powered and woken.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Weave_07
+            mapZone: 17
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            wokeLiftWeaver: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Weave_12
+                ID: weaver_lift_power_chamber
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      eva:
+        description: Respawn point at Eva in Weavenest Atla, set on first speaking
+          to her. Reached by the powered lift and through four breakable shrine tubes.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Weave_10
+            mapZone: 17
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          playerData:
+            wokeLiftWeaver: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Weave_12
+                ID: weaver_lift_power_chamber
+                Value: true
+                Mutator: 0
+              - SceneName: Weave_02
+                ID: crest_shrine_break_tube
+                Value: true
+                Mutator: 0
+              - SceneName: Weave_10
+                ID: crest_shrine_break_tube
+                Value: true
+                Mutator: 0
+              - SceneName: Weave_10
+                ID: crest_shrine_break_tube (1)
+                Value: true
+                Mutator: 0
+              - SceneName: Weave_10
+                ID: crest_shrine_break_tube (2)
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  slab:
+    spawn:
+      cagebroken:
+        description: Respawn point just outside the cell in The Slab, set on breaking
+          out of the cage after being captured.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Slab_03
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: Cage Broken Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      firstsinner:
+        description: Respawn point set on the way in to the First Sinner's arena in
+          the Slab. Use this one while the First Sinner is undefeated; once she is
+          defeated, use slab.spawn.runerage instead.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Slab_10c
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Slab_05
+                ID: Slab Lock (2)
+                Value: true
+                Mutator: 0
+              - SceneName: Slab_03
+                ID: Slab Lock (4)
+                Value: true
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            defeatedFirstWeaver: false
+        acts:
+        - 2
+        dlc: base_game
+      runerage:
+        description: Respawn point in the First Sinner's arena in the Slab, set on
+          returning from her memory with the Rune Rage skill. Use this one once the
+          First Sinner is defeated; before that, use slab.spawn.firstsinner instead.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Slab_10b
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Slab_05
+                ID: Slab Lock (2)
+                Value: true
+                Mutator: 0
+              - SceneName: Slab_03
+                ID: Slab Lock (4)
+                Value: true
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            defeatedFirstWeaver: true
+        acts:
+        - 2
+        dlc: base_game
+    bench:
+      grindle:
+        description: Bench in the safe room in The Slab where Grindle is met, the
+          first bench reached after breaking out of the cell.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Slab_20
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      nw_outside:
+        description: Bench in the north-west of The Slab, the one outside the locked
+          cells.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Slab_16
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      nw_inside:
+        description: Second bench in the north-west of The Slab, in the room where
+          the cloak is won back.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Slab_16
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      station:
+        description: Bench in The Slab near the Bell Beast fast travel station.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Slab_06
+            mapZone: 7
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  bilewater:
+    tollbench:
+      station:
+        description: Toll bench at the Bell Beast fast travel station in Bilewater.
+          Usable once the toll has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_Shadow
+            mapZone: 36
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bellway_Shadow
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    bench:
+      exhaustorgan:
+        description: Bench at the Exhaust Organ, past the Mist. It starts out covered
+          in webs; usable once the webs have been cleared.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Organ_01
+            mapZone: 6
+            extraRestZone: 6
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Organ_01
+                ID: Organ Webbed Bench
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      east:
+        description: Bench in the east of Bilewater, hidden behind a breakable wall.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Shadow_08
+            mapZone: 36
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Shadow_08
+                ID: Breakable Wall
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      bilehaven:
+        description: Bench at Bilehaven in Bilewater, in the boss's arena. It rises
+          out of the muck in the middle of the room once the boss is defeated.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Shadow_18
+            mapZone: 36
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            DefeatedSwampShaman: true
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      phantom:
+        description: Respawn point at the Exhaust Organ, set after defeating Phantom
+          and gaining the Cross Stitch parry.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Organ_01
+            mapZone: 6
+            extraRestZone: 6
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  choralchambers:
+    bench:
+      grandbellwaystation:
+        description: Bench at the Grand Bellway, the Bell Beast fast travel station
+          at the Citadel.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_City
+            mapZone: 6
+            extraRestZone: 17
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+      southwest:
+        description: Bench in the southwest of the Choral Chambers, at the top of
+          the climb out of the Underworks.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_07b
+            mapZone: 6
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      spa:
+        description: Bench at the spa in the Choral Chambers.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Song_10
+            mapZone: 6
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      northwest:
+        description: Bench in the northwest of the Choral Chambers, at the foot of
+          the High Halls.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Hang_01
+            mapZone: 6
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      center:
+        description: Bench in the centre of the Choral Chambers.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Song_18
+            mapZone: 6
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      songclave:
+        description: Bench in Songclave, the settlement in the Choral Chambers.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Song_Enclave
+            mapZone: 6
+            extraRestZone: 11
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            visitedEnclave: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    bellbench:
+      songclave:
+        description: Bench at the bellshrine in Songclave. Usable once the bellshrine
+          has been rung.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine_Enclave
+            mapZone: 6
+            extraRestZone: 12
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bellShrineEnclave: true
+          sceneData:
+            persistentInts:
+              serializedList:
+              - SceneName: Bellshrine_Enclave
+                ID: Bellshrine Sequence
+                Value: 3
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            act3_enclaveWakeSceneCompleted: false
+        acts:
+        - 2
+        dlc: base_game
+  wormways:
+    bench:
+      alchemist:
+        description: Bench at the Alchemist's in the Wormways.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Crawl_08
+            mapZone: 34
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      sharpdart:
+        description: Respawn point set on gaining the Sharpdart skill in the Wormways.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Crawl_05
+            mapZone: 34
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  cradle:
+    bench:
+      terminus:
+        description: Bench at the Terminus, the hub of the Citadel's Ventrica tube
+          network.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Tube_Hub
+            mapZone: 6
+            extraRestZone: 5
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+    spawn:
+      lace:
+        description: Respawn point set on waking from the third silk heart memory,
+          after defeating Lace at the top of the Cradle.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Song_Tower_01
+            mapZone: 29
+            extraRestZone: 0
+            respawnMarkerName: Silk Heart Memory Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            defeatedLaceTower: true
+        acts:
+        - 2
+        dlc: base_game
+  underworks:
+    bench:
+      west:
+        description: Bench in the west of the Underworks, below the Citadel's entrance.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_01b
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      north_a:
+        description: Bench in the north of the Underworks, in the room with the confessional.
+          First of the three benches in that room.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_08
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      north_b:
+        description: Bench in the north of the Underworks, in the room with the confessional.
+          Second of the three benches in that room.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_08
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      north_c:
+        description: Bench in the north of the Underworks, in the room with the confessional.
+          Third of the three benches in that room.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_08
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: RestBench (2)
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      architect:
+        description: Bench in the Underworks, by the Twelfth Architect.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Under_17
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      harpoon:
+        description: Respawn point set on gaining the Clawline (harpoon dash) in the
+          Underworks.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Under_18
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      architectcrest:
+        description: Respawn point set on waking from the Architect crest memory,
+          in the shrine behind the Twelfth Architect's workshop in the Underworks.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Under_20
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          playerData:
+            PurchasedArchitectKey: true
+            Collectables:
+              savedData:
+              - Name: Architect Key
+                Data:
+                  Amount: 0
+                  IsSeenMask: 1
+                  AmountWhileHidden: 0
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Under_17
+                ID: Architect Shrine Door
+                Value: true
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            completedMemory_toolmaster: true
+            chapelClosed_toolmaster: false
+        acts:
+        - 2
+        dlc: base_game
+      architectchapel:
+        description: Respawn point at the entrance and exit of the Architect crest
+          shrine, by its door in the Twelfth Architect's workshop in the Underworks.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Under_17
+            mapZone: 22
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker Architect Door
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  whiteward:
+    bench:
+      entrance:
+        description: Bench at the entrance to the Whiteward, reached by the large
+          lift that the Ward Key opens.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Ward_01
+            mapZone: 26
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            collectedWardKey: true
+            Collectables:
+              savedData:
+              - Name: Ward Key
+                Data:
+                  Amount: 0
+                  IsSeenMask: 1
+                  AmountWhileHidden: 0
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Ward_01
+                ID: under_lift_large
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  cogworkcore:
+    bench:
+      core:
+        description: Bench in the Cogwork Core, past the Cogwork Dancers. Usable once
+          its cog lever has been pulled.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Cog_Bench
+            mapZone: 23
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Cog_Bench
+                ID: cog_lever
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      architectmelody:
+        description: Respawn point set on gaining the Architect's Melody at the top
+          of the Cogwork Core.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Cog_09
+            mapZone: 23
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      cogwork_dancers:
+        description: Spawn point in the Cogwork Dancers' arena in the Cogwork Core,
+          set when the three melodies are played and the lift there is unlocked. Not
+          a bench.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Cog_Dancers
+            mapZone: 23
+            extraRestZone: 0
+            respawnMarkerName: Interim Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  whisperingvaults:
+    bench:
+      keeper:
+        description: Bench in the Whispering Vaults, by the vault keeper.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Library_08
+            mapZone: 20
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      south:
+        description: Bench in the south of the Whispering Vaults.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Library_10
+            mapZone: 20
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  mountfay:
+    bench:
+      shakra:
+        description: Bench at the foot of Mount Fay, where Shakra sells the area's
+          map. Present only until Shakra leaves the area.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Peak_02
+            mapZone: 24
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            MapperLeftPeak: false
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      climb:
+        description: Bench partway up the climb of Mount Fay, in a hidden nook that
+          has to be revealed first.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Peak_07
+            mapZone: 24
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Peak_07
+                ID: Secret Mask New
+                Value: true
+                Mutator: 0
+              - SceneName: Peak_07
+                ID: sack_multi_breakable (2)
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      peak:
+        description: Bench near the peak of Mount Fay.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Peak_12
+            mapZone: 24
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    tollbench:
+      southwest:
+        description: Toll bench in the southwest of Mount Fay. Usable once the toll
+          has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_Peak
+            mapZone: 24
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bellway_Peak
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      doublejump:
+        description: Respawn point set on gaining the double jump (Faydown Cloak)
+          on Mount Fay.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Peak_08b
+            mapZone: 24
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  sandsofkarak:
+    bench:
+      east:
+        description: Bench at the bellshrine in the east of the Sands of Karak. The
+          way out is through a coral crust wall in the lift room to its left.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellshrine_Coral
+            mapZone: 32
+            extraRestZone: 15
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Coral_38
+                ID: Coral Crust Wall Tall (2)
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      coraltower:
+        description: Bench at the Coral Tower in the Sands of Karak.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Coral_Tower_01
+            mapZone: 32
+            extraRestZone: 13
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  wispthicket:
+    bench:
+      entrance:
+        description: Bench at the entrance to the Wisp Thicket. It hangs out of reach
+          until the sack holding it is broken to knock it down.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Wisp_04
+            mapZone: 35
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Wisp_04
+                ID: Breakable Hang Sack 3
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  highhalls:
+    bench:
+      ventrica:
+        description: Bench by the Ventrica tube stop in the High Halls.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Hang_06b
+            mapZone: 27
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  memorium:
+    bench:
+      entrance:
+        description: Bench near the entrance to the Memorium, coming from the High
+          Halls.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Arborium_04
+            mapZone: 28
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  putrifiedducts:
+    tollbench:
+      station:
+        description: Toll bench at the Bellway in the Putrified Ducts. Usable once
+          the toll has been paid.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bellway_Aqueduct
+            mapZone: 38
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            hasActivatedBellBench: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bellway_Aqueduct
+                ID: bell_toll_machine
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+    bench:
+      huntress:
+        description: Bench in the Huntress's room in the Putrified Ducts.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Huntress
+            mapZone: 38
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+      fleatopia:
+        description: Bench at Fleatopia, the flea caravan's fourth camp, in the Putrified
+          Ducts. Present once the caravan has settled there and before the flea games
+          can start.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Aqueduct_05
+            mapZone: 38
+            extraRestZone: 7
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CaravanTroupeLocation: 3
+            FleaGamesCanStart: false
+        acts:
+        - 2
+        dlc: base_game
+    spawn:
+      fleacamp_4:
+        description: Respawn point set on arriving at Fleatopia, the flea caravan's
+          fourth and final camp, in the Putrified Ducts.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Aqueduct_05
+            mapZone: 38
+            extraRestZone: 7
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: base_game
+  pharloombay:
+    bench:
+      house:
+        description: Bench inside a house in Pharloom Bay.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_House
+            mapZone: 14
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      town:
+        description: Bench in the town at Pharloom Bay.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_01
+            mapZone: 14
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      01_twin_isles_boat:
+        description: The boat at the Twin Isles, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Island_Twins
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Island_Twins
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Twins
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      02_clambite_cove_boat:
+        description: The boat at Clambite Cove, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Island_Clam
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Island_Clam
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Clam
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      03_salty_shell_boat:
+        description: The boat at the Salty Shell, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Island_Tavern
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Island_Tavern
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Tavern
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      03_salty_shell:
+        description: Bench inside the Salty Shell, the tavern on an island off Pharloom
+          Bay.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Island_Tavern_Interior
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Tavern
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      04_sharpshoal_reef_boat:
+        description: The boat at Sharpshoal Reef, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Island_Test
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Island_Test
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Test
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Reef: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      05_reelers_raft_boat:
+        description: The boat at Reeler's Raft, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point. The raft can
+          no longer be reached once the battle there is over.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Raft
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Raft
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Raft
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            DiscoveredLocation_Raft: true
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      06_gamorga_boat:
+        description: The boat at Gamorga, off Pharloom Bay, which serves as a bench.
+          Arriving there by boat sets it as the respawn point. The boat can only reach
+          Gamorga once it has been given the lightning shield.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Island
+            mapZone: 44
+            extraRestZone: 24
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Island
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            pickedUpLightningBulb: true
+            Boatbug_gaveLightningShield: true
+            Collectables:
+              savedData:
+              - Name: Bay Lightning Shield
+                Data:
+                  Amount: 0
+                  IsSeenMask: 0
+                  AmountWhileHidden: 0
+            QuestCompletionData:
+              savedData:
+              - Name: Obtain Lightning Shield
+                Data:
+                  IsAccepted: true
+                  CompletedCount: 0
+                  IsCompleted: true
+                  WasEverCompleted: true
+            DiscoveredLocation_Blue: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      06_gamorga_basement:
+        description: Bench inside Gamorga, the island off Pharloom Bay, in the scene
+          the save calls Bay_Island_Basement.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Island_Basement
+            mapZone: 44
+            extraRestZone: 26
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            Collectables:
+              savedData:
+              - Name: Bay Island Lab Key
+                Data:
+                  Amount: 0
+                  IsSeenMask: 0
+                  AmountWhileHidden: 0
+            DiscoveredLocation_Blue: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bay_Island
+                ID: door_control
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      07_scourers_fort_boat:
+        description: The boat at Scourer's Fort, off Pharloom Bay, which serves as
+          a bench. Arriving there by boat sets it as the respawn point.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Fort_01
+            mapZone: 43
+            extraRestZone: 0
+            respawnMarkerName: RestBench_Boat
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BayBoatbugTargetScene: Bay_Fort_01
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Fort_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Fort: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      06_gamorga_basement_submarine:
+        description: Bench inside the submarine while it is docked in the basement
+          beneath Gamorga, the island off Pharloom Bay, where the submarine is first
+          found. The submarine is one scene wherever it is docked, so zoning here
+          also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 24
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 8
+            BaySubEnteredFromScene: Bay_Island_Basement_03
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Blue: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      town_submarine:
+        description: Bench inside the submarine while it is docked at the town at
+          Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 14
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 1
+            BaySubEnteredFromScene: Bay_01
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      03_salty_shell_submarine:
+        description: Bench inside the submarine while it is docked at the Salty Shell,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 3
+            BaySubEnteredFromScene: Bay_Island_Tavern
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Tavern
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      01_twin_isles_submarine:
+        description: Bench inside the submarine while it is docked at the Twin Isles,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 2
+            BaySubEnteredFromScene: Bay_Island_Twins
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Twins
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      02_clambite_cove_submarine:
+        description: Bench inside the submarine while it is docked at Clambite Cove,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 4
+            BaySubEnteredFromScene: Bay_Island_Clam
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Clam
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      04_sharpshoal_reef_submarine:
+        description: Bench inside the submarine while it is docked at Sharpshoal Reef,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 5
+            BaySubEnteredFromScene: Bay_Island_Test
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Test
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Reef: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      06_gamorga_submarine:
+        description: Bench inside the submarine while it is docked at Gamorga, the
+          island off Pharloom Bay. The submarine is one scene wherever it is docked,
+          so zoning here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 24
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 7
+            BaySubEnteredFromScene: Bay_Island
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Blue: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      07_scourers_fort_submarine:
+        description: Bench inside the submarine while it is docked at Scourer's Fort,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 43
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 6
+            BaySubEnteredFromScene: Bay_Fort_01
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Fort_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Fort: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '08_saltbreak_manor_submarine':
+        description: Bench inside the submarine while it is docked at Saltbreak Manor,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 9
+            BaySubEnteredFromScene: Bay_Mansion
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Mansion
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Mansion: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '09_drowned_depths_submarine':
+        description: Bench inside the submarine while it is docked at the Drowned
+          Depths, off Pharloom Bay. The submarine is one scene wherever it is docked,
+          so zoning here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 42
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 10
+            BaySubEnteredFromScene: Bay_Cave_01
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Cave_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_DeepCave: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      07_scourers_fort_meego:
+        description: Bench inside Scourer's Fort, off Pharloom Bay, in the room the
+          old list names after Meego.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Fort_12
+            mapZone: 43
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Fort_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Fort: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      07_scourers_fort_east:
+        description: Bench inside Scourer's Fort, off Pharloom Bay, which the old
+          list places in the east of the fort.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Fort_14
+            mapZone: 43
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Fort_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Fort: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '08_saltbreak_manor':
+        description: Bench inside Saltbreak Manor, off Pharloom Bay.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Mansion_Interior_top
+            mapZone: 44
+            extraRestZone: 28
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Mansion
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Mansion: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '09_drowned_depths_wrecked_sub':
+        description: Bench at the wrecked sub in the Drowned Depths, off Pharloom
+          Bay. Reached through a wall that has to be broken first.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Cave_Sub
+            mapZone: 42
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Cave_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_DeepCave: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bay_Cave_Sub
+                ID: BayCaveSubOneWayWall
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '09_drowned_depths_north':
+        description: Bench in the Drowned Depths, off Pharloom Bay, which the old
+          list places in the north. Reached through a wall that has to be broken first.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Cave_11
+            mapZone: 42
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Cave_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_DeepCave: true
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Bay_Cave_11
+                ID: Breakable Wall
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      '09_drowned_depths_east':
+        description: Bench in the Drowned Depths, off Pharloom Bay, which the old
+          list places in the east.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Cave_07
+            mapZone: 42
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Cave_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_DeepCave: true
+        hard_reqs: {}
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      10_armada_dauntilus:
+        description: Bench aboard the Dauntilus at the Armada, off Pharloom Bay. The
+          Armada is only available for a limited part of the story.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Ship_01
+            mapZone: 14
+            extraRestZone: 25
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Armada
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            armadaDepartedFort: true
+            DiscoveredLocation_Armada: true
+            destroyedBayGalleonEngine: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      10_armada_dauntilus_2:
+        description: Second bench aboard the Dauntilus at the Armada, off Pharloom
+          Bay. The Armada is only available for a limited part of the story.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Ship_09
+            mapZone: 14
+            extraRestZone: 25
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Armada
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            armadaDepartedFort: true
+            DiscoveredLocation_Armada: true
+            destroyedBayGalleonEngine: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      10_armada_hatchery_rock_submarine:
+        description: Bench inside the submarine while it is docked at Hatchery Rock,
+          part of the Armada off Pharloom Bay, after the final treasure quest is completed.
+          The submarine is one scene wherever it is docked, so zoning here also moves
+          the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 13
+            BaySubEnteredFromScene: Bay_Treasure_Island
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+            armadaDepartedFort: true
+            destroyedBayGalleonEngine: true
+            QuestCompletionData:
+              savedData:
+              - Name: Bay Final Treasure Final
+                Data:
+                  IsAccepted: true
+                  IsCompleted: true
+                  WasEverCompleted: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      11_pillars_submarine:
+        description: Bench inside the submarine while it is docked at the Pillars,
+          off Pharloom Bay. The submarine is one scene wherever it is docked, so zoning
+          here also moves the submarine.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bay_Submersible
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+            BaySubmersibleLocation: 12
+            BaySubEnteredFromScene: Bay_Island_Pillars
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Island_Pillars
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Pillars: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+            tavernBartender_hugeGull: true
+            bayHugeGullChasedFromTavern: true
+            QuestCompletionData:
+              savedData:
+              - Name: Giant Gull Hunt Pre
+                Data:
+                  IsAccepted: true
+                  IsCompleted: true
+                  WasEverCompleted: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+    spawn:
+      07_scourers_fort_seafarercrest:
+        description: Respawn point in Scourer's Fort, off Pharloom Bay, set on obtaining
+          the Seafarer crest, which is followed at once by a forced battle in the
+          same room.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Fort_08
+            mapZone: 43
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            bayFort08_battleCompleted: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Fort_01
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+            DiscoveredLocation_Fort: true
+        hard_reqs:
+          playerData:
+            completedMemory_seafarer: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      10_armada_submarine:
+        description: Spawn point at the Armada, off Pharloom Bay, where the submarine
+          arrives. Not a bench. The Armada is only available for a limited part of
+          the story, and zoning here also moves the submarine.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Armada
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker Sub
+            respawnType: 0
+            BaySubmersibleLocation: 11
+            BaySubEnteredFromScene: Bay_Armada
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+            BaySubmersibleDidFirstTravel: true
+            DiscoveredLocations:
+              savedData:
+              - Name: Bay_Armada
+                Data:
+                  HasAppeared: true
+                  IsSeen: true
+        hard_reqs:
+          playerData:
+            UnlockedBaySubmersible: true
+            armadaDepartedFort: true
+            DiscoveredLocation_Armada: true
+            destroyedBayGalleonEngine: false
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+      10_armada_hatchery_rock:
+        description: Spawn point at Hatchery Rock, part of the Armada off Pharloom
+          Bay, where Hornet arrives standing on the submarine after the galleon engine
+          is destroyed. Not a bench. The save records the submarine at position 0
+          here, with no entered-from scene.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Bay_Treasure_Island
+            mapZone: 44
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+            BaySubmersibleLocation: 0
+        soft_reqs:
+          playerData:
+            bayIntroSequenceCompleted: true
+        hard_reqs:
+          playerData:
+            armadaDepartedFort: true
+            destroyedBayGalleonEngine: true
+        acts:
+        - 2
+        dlc: sea_of_sorrow
+unconfirmed:
+  memory:
+    spawn:
+      silkheart_1:
+        description: Respawn point inside the Silk Heart memory that follows the Bell
+          Beast. Copied from the old list; not yet read from a save.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Silk_Heart_BellBeast
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
+  sinnersroad:
+    bench:
+      east_permadeathmode:
+        description: Second bench in the east of Sinner's Road, present in permadeath
+          mode. Copied from the old list; not yet read from a permadeath save.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dust_11
+            mapZone: 9
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game

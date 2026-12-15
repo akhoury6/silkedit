@@ -27,6 +27,14 @@ module Silkedit::Sys
     end
   end
 
+  # Asks a question answered with one key out of the given choices, and returns the key pressed
+  def self.choose question, choices
+    print "#{question} (#{choices.join('/')}): "
+    answer = STDIN.getch.chomp.downcase until choices.include?(answer)
+    print "#{answer}\n"
+    answer
+  end
+
   def self.yes_no? question, &block
     print "#{question} (y/n): "
     answer = STDIN.getch.chomp.downcase until %w[y n].include?(answer)
