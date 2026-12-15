@@ -23,12 +23,12 @@ module Silkedit::Cheat
       Silkedit::Cheat::SilksongZoner.module_eval { @shortcuts }
     end
 
-    def zone_to(zone, force_soft_reqs: false, enforce_min_act: true)
+    def zone_to(zone, force_soft_reqs: false, enforce_min_act: true, ignore_soft_reqs: false)
       zonedata = Silkedit::Cheat::SilksongZoner.module_eval { @zonedata }
       zonelist = Silkedit::Cheat::SilksongZoner.module_eval { @zonelist }
       shortcuts = Silkedit::Cheat::SilksongZoner.module_eval { @shortcuts }
       Rbcli.log.info "Zoning to #{zone}", 'ZONER'
-      return self.zone_to(shortcuts[zone], force_soft_reqs: force_soft_reqs, enforce_min_act: enforce_min_act) if shortcuts.key?(zone)
+      return self.zone_to(shortcuts[zone], force_soft_reqs: force_soft_reqs, enforce_min_act: enforce_min_act, ignore_soft_reqs: ignore_soft_reqs) if shortcuts.key?(zone)
       return :no_zone unless zonelist.find { |z| z['slug'] == zone }
       region, target = zone.split('.')
       Silkedit::Cheat.merge_cheat(
@@ -36,7 +36,8 @@ module Silkedit::Cheat
         zonedata[region][target],
         should_merge_arrays: true,
         force_soft_reqs: force_soft_reqs,
-        enforce_min_act: enforce_min_act
+        enforce_min_act: enforce_min_act,
+        ignore_soft_reqs: ignore_soft_reqs
       )
     end
 

@@ -214,7 +214,8 @@ zonedata:
     bench:
       fleacamp_1:
         description: Bench at the flea caravan's first camp, in The Marrow. Only present
-          while the caravan is still camped here.
+          while the caravan is still camped here. The same bench returns in act 3 as
+          the survivors' camp bench (see unconfirmed marrow.bench.survivors_camp).
         data:
           playerData:
             atBench: true
@@ -3262,6 +3263,30 @@ unconfirmed:
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+  marrow:
+    bench:
+      survivors_camp:
+        description: Bench at the survivors' camp in The Marrow in act 3. It is the
+          same bench as marrow.bench.fleacamp_1; save 2 was read resting at Bone_10
+          RestBench in act 3 with the caravan long gone. mapZone and extraRestZone
+          are copied from fleacamp_1. The hard requirement is a guess that the camp
+          is present for all of act 3; seenBonetownDestroyed is another candidate.
+          Not yet verified on save 3.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_10
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            blackThreadWorld: true
+        acts:
+        - 3
         dlc: base_game
   sinnersroad:
     bench:

@@ -1,8 +1,9 @@
 Rbcli.command 'zone' do
   description 'Zones the character to a different respawn point'
-  usage '<zone> (--(f)orce) | info <zone>'
+  usage '<zone> (--(f)orce) (--(i)gnore) | info <zone>'
   parameter :list, 'Display the full list of zones to select from', type: :bool, default: false
   parameter :force, 'Force select a spawn point even when requirements are not met. Changes may be made to your savegave.', type: :bool, default: false
+  parameter :ignore, 'Ignore soft requirements: select the spawn point without checking or applying them.', type: :bool, default: false
   action do |opts, params, args, config, env|
     s = Silkedit::Savegame::SaveFile.new(:silksong, opts[:savenum])
     s.load_from_dat
@@ -100,7 +101,7 @@ Rbcli.command 'zone' do
       Rbcli.exit(0)
     end
 
-    status = c.zone_to(args.first, force_soft_reqs: params[:force], enforce_min_act: !params[:force])
+    status = c.zone_to(args.first, force_soft_reqs: params[:force], enforce_min_act: !params[:force], ignore_soft_reqs: params[:ignore])
     case status
     when :no_zone
       Rbcli.log.warn "Could not zone to #{args.first}: Specified spawn point does not exist"
@@ -110,7 +111,7 @@ Rbcli.command 'zone' do
     when :failed_act_check
       Rbcli.log.warn "Could not zone to #{args.first.colorize(:red)}: The player is in the wrong act. Use --(f)orce to override."
     when :failed_soft_reqs
-      Rbcli.log.warn "Could not zone to #{args.first.colorize(:red)}: Soft requirements not met. Use --(f)orce to apply the required changes."
+      Rbcli.log.warn "Could not zone to #{args.first.colorize(:red)}: Soft requirements not met. Use --(f)orce to apply the required changes, or --(i)gnore to zone without them."
       Rbcli.log.info display_unmet_reqs.call(c.zone_unmet_reqs(args.first, 'soft_reqs'))
     when :failed_hard_reqs
       Rbcli.log.error "Could not zone to #{args.first.colorize(:red)}: Hard requirements not met. Zoning here would cause in-game errors."

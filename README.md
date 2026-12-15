@@ -143,7 +143,7 @@ Available Spawn Points
 
 Note: The act shown is the expected act in the game when you'd normally get there. In most cases, however, you can ignore it and spawn anywhere during any act. Notable exceptions are the flea games during Act 1/2, or fleatopia during act 3. These will cause glitches.
 
-Some spawn points have requirements, such as a bench that must already be unlocked. When they are not met, `zone` lists what is missing. Requirements that can be set safely are applied with `--force`; for example, the Pharloom Bay (Sea of Sorrow) spawn points expect the bay to have been opened by the courier quests, and `silkedit zone pharloombay --force` marks that as done.
+Some spawn points have requirements, such as a bench that must already be unlocked. When they are not met, `zone` lists what is missing. Requirements that can be set safely are applied with `--force`; for example, the Pharloom Bay (Sea of Sorrow) spawn points expect the bay to have been opened by the courier quests, and `silkedit zone pharloombay --force` marks that as done. To zone without checking or applying them, use `--ignore` instead; the spawn point may then not behave as it would in a normal game.
 
 ```
 $ silkedit zone -l

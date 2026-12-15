@@ -1,5 +1,5 @@
 module Silkedit::Cheat
-  def self.merge_cheat(data, cheat, should_merge_arrays: true, force_soft_reqs: false, enforce_min_act: false)
+  def self.merge_cheat(data, cheat, should_merge_arrays: true, force_soft_reqs: false, enforce_min_act: false, ignore_soft_reqs: false)
     # 1. Check act requirement
     game_act = self.get_game_act(data)
     Rbcli.log.debug "Game act is #{game_act}, required act is #{cheat['min_act']}", 'CHEATS'
@@ -10,9 +10,9 @@ module Silkedit::Cheat
       return :failed_hard_reqs unless verify_hash(data, cheat['hard_reqs'])
     end
 
-    # 3. Check soft reqs, and either queue them to be applied or abort
+    # 3. Check soft reqs, and either queue them to be applied or abort. When ignored, they are neither checked nor applied
     queue_soft_reqs = false
-    if cheat.key?('soft_reqs') && !cheat['soft_reqs'].nil? && !cheat['soft_reqs'].empty?
+    if !ignore_soft_reqs && cheat.key?('soft_reqs') && !cheat['soft_reqs'].nil? && !cheat['soft_reqs'].empty?
       unless verify_hash(data, cheat['soft_reqs'])
         return :failed_soft_reqs unless force_soft_reqs
         queue_soft_reqs = true
