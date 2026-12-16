@@ -2351,7 +2351,7 @@ playerData:
         Kills: 1
         HasBeenSeen: true
       GameName: Summoned Saviour
-      Location: "Summoned Saviour can be found behind a broken wall southwest of Bonegrave in Bone Bottom. It only appears at the conclusion of the A Vassal Lost wish."
+      Location: "Summoned Saviour can be found behind a broken wall southwest of Bonegrave in Bone Bottom. It only appears at the conclusion of the A Vassal Lost wish. Steel Soul Mode only."
       Respawning: false
       Position: 248
       Group: steelsoul

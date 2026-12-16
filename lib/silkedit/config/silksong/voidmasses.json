@@ -1,0 +1,693 @@
+{
+  "description": "Void Mass positions on the Pharloom map, with the save file entries that record them.",
+  "coordinates": {
+    "system": "Same as playerData.placedMarkers (overall map; x east, y up).",
+    "source": "Read from the red circles on the Hollow Knight wiki image Mapshot_SS_Void_Mass_01.png, converted with the map fit used for the spawn point overlay.",
+    "accuracy": "About 0.3 units; the circles are hand-placed. One circle (id 22) stands for two masses."
+  },
+  "totals": {
+    "wiki": 47,
+    "wiki_steel_soul": 45,
+    "circles_on_wiki_map": 46,
+    "save_entries_seen": 48
+  },
+  "save_data": {
+    "per_mass": {
+      "path": "sceneData.persistentBools.serializedList",
+      "match_on": [
+        "SceneName",
+        "ID"
+      ],
+      "values": "Absent until the room is visited, in any act (the Dust_11 entries were already present and false in act 2); Value false while not destroyed; Value true once destroyed.",
+      "destroyed_entry": {
+        "Value": true,
+        "Mutator": 0
+      }
+    },
+    "journal": {
+      "path": "playerData.EnemyJournalKillData.list",
+      "Name": "Black Thread Core",
+      "kills_required": 8,
+      "kills_per_mass": 1,
+      "new_record": {
+        "Kills": 0,
+        "HasBeenSeen": true
+      }
+    },
+    "quest": {
+      "path": "playerData.QuestCompletionData.savedData",
+      "Name": "Destroy Thread Cores",
+      "game_name": "Dark Hearts",
+      "kills_required": 12,
+      "started_data": {
+        "HasBeenSeen": true,
+        "IsAccepted": true,
+        "CompletedCount": 0,
+        "IsCompleted": false,
+        "WasEverCompleted": false
+      },
+      "completed_when": [
+        "IsCompleted",
+        "WasEverCompleted"
+      ],
+      "progress": "The quest keeps no count of its own: CompletedCount stayed 0 on save 3 from accepting the quest to handing it in. Its progress is the journal Kills of Black Thread Core, so reaching kills_required there is what fills it."
+    },
+    "styx_nest": {
+      "scene": "Dust_11",
+      "path": "playerData.silkFarmAbyssCoresCleared",
+      "values": "True once both masses on the Styx nest are destroyed. The two Dust_11 per-mass entries stay false even then, so this flag is the one that records them.",
+      "seen": "Save 3: flag went false to true when both were destroyed and the bench there became usable; journal kills rose by 2. The flag is false in every act 1 and act 2 save and restore point checked, where the bench is usable.",
+      "flag": "silkFarmAbyssCoresCleared",
+      "masses": 2,
+      "steel_soul": "The nest is destroyed in Steel Soul Mode (playerData.permadeathMode not 0), so these two masses do not exist there; that is the difference between the 47 and 45 totals."
+    }
+  },
+  "match_values": {
+    "confirmed": "Seen in a save: the mass was destroyed and its marker removed together.",
+    "inferred": "Worked out from other data; not checked in game.",
+    "unknown": "Not matched to a save entry yet."
+  },
+  "masses": [
+    {
+      "id": 1,
+      "x": -0.3359,
+      "y": 11.2018,
+      "save_entries": [
+        {
+          "SceneName": "Hang_13",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 2,
+      "x": -1.5532,
+      "y": 9.7535,
+      "save_entries": [
+        {
+          "SceneName": "Hang_03",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 3,
+      "x": -2.339,
+      "y": 8.2435,
+      "save_entries": [
+        {
+          "SceneName": "Song_17",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 4,
+      "x": -2.3698,
+      "y": 7.2881,
+      "save_entries": [
+        {
+          "SceneName": "Song_15",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 5,
+      "x": 8.6934,
+      "y": 6.5177,
+      "save_entries": [
+        {
+          "SceneName": "Library_04",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The scene has a second mass, Black_Thread_Core_Citadel (1), which was still alive."
+    },
+    {
+      "id": 6,
+      "x": 3.1772,
+      "y": 5.963,
+      "save_entries": [
+        {
+          "SceneName": "Cog_04",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 7,
+      "x": -4.9738,
+      "y": 5.3159,
+      "save_entries": [
+        {
+          "SceneName": "Song_04",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 8,
+      "x": 0.3267,
+      "y": 4.6995,
+      "save_entries": [
+        {
+          "SceneName": "Song_05",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 9,
+      "x": 1.2666,
+      "y": 5.1772,
+      "save_entries": [
+        {
+          "SceneName": "Song_27",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 10,
+      "x": 9.6179,
+      "y": 5.47,
+      "save_entries": [
+        {
+          "SceneName": "Library_04",
+          "ID": "Black_Thread_Core_Citadel (1)"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 11,
+      "x": 10.5732,
+      "y": 5.3467,
+      "save_entries": [
+        {
+          "SceneName": "Library_06",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 12,
+      "x": -5.4823,
+      "y": 3.0663,
+      "save_entries": [
+        {
+          "SceneName": "Song_01",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 13,
+      "x": 0.529715836,
+      "y": 0.1631587,
+      "wiki_x": 0.3883,
+      "wiki_y": 0.7088,
+      "save_entries": [
+        {
+          "SceneName": "Under_05",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 14,
+      "x": 3.6086,
+      "y": 0.9245,
+      "save_entries": [
+        {
+          "SceneName": "Under_18",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 15,
+      "x": -11.2142,
+      "y": 0.4931,
+      "save_entries": [
+        {
+          "SceneName": "Coral_32",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 16,
+      "x": -7.706043,
+      "y": -1.43615627,
+      "wiki_x": -8.3636,
+      "wiki_y": -1.2481,
+      "save_entries": [
+        {
+          "SceneName": "Under_27",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 17,
+      "x": -4.4191,
+      "y": -0.6317,
+      "save_entries": [
+        {
+          "SceneName": "Under_02",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 18,
+      "x": 16.3080845,
+      "y": -0.753588,
+      "wiki_x": 15.9815,
+      "wiki_y": -0.8166,
+      "save_entries": [
+        {
+          "SceneName": "Shadow_05",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 19,
+      "x": -16.2065,
+      "y": -1.8336,
+      "save_entries": [
+        {
+          "SceneName": "Coral_11",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 20,
+      "x": -12.7858,
+      "y": -2.2496,
+      "save_entries": [
+        {
+          "SceneName": "Coral_12",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 21,
+      "x": -5.7134,
+      "y": -2.3575,
+      "save_entries": [
+        {
+          "SceneName": "Shellwood_26",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 22,
+      "x": 15.9969,
+      "y": -2.4037,
+      "save_entries": [
+        {
+          "SceneName": "Dust_11",
+          "ID": "Black_Thread_Core"
+        },
+        {
+          "SceneName": "Dust_11",
+          "ID": "Black_Thread_Core (1)"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Both destroyed on save 3 (recorded by playerData.silkFarmAbyssCoresCleared, not by the scene entries) and the marker removed on the next save. One marker stands for the two masses."
+    },
+    {
+      "id": 23,
+      "x": 4.099563,
+      "y": -3.352778,
+      "wiki_x": 4.3482,
+      "wiki_y": -3.1125,
+      "save_entries": [
+        {
+          "SceneName": "Greymoor_11",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 24,
+      "x": 12.6533,
+      "y": -3.0817,
+      "save_entries": [
+        {
+          "SceneName": "Dust_03",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 25,
+      "x": 14.2866,
+      "y": -3.0663,
+      "save_entries": [
+        {
+          "SceneName": "Greymoor_02",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 26,
+      "x": 9.4792,
+      "y": -4.1757,
+      "save_entries": [
+        {
+          "SceneName": "Greymoor_12",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 27,
+      "x": -5.84029531,
+      "y": -5.41080236,
+      "wiki_x": -6.1294,
+      "wiki_y": -5.2851,
+      "save_entries": [
+        {
+          "SceneName": "Shellwood_02",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 28,
+      "x": -4.8197,
+      "y": -5.3929,
+      "save_entries": [
+        {
+          "SceneName": "Shellwood_01b",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 29,
+      "x": -3.72757387,
+      "y": -4.83767128,
+      "wiki_x": -3.6949,
+      "wiki_y": -4.6533,
+      "save_entries": [
+        {
+          "SceneName": "Shellwood_15",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 30,
+      "x": -11.41748,
+      "y": -6.156243,
+      "wiki_x": -11.6456,
+      "wiki_y": -6.1017,
+      "save_entries": [
+        {
+          "SceneName": "Shellwood_04b",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 31,
+      "x": 2.792,
+      "y": -5.7011,
+      "save_entries": [
+        {
+          "SceneName": "Greymoor_07",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 32,
+      "x": 5.08986759,
+      "y": -6.360128,
+      "wiki_x": 4.4715,
+      "wiki_y": -6.0401,
+      "save_entries": [
+        {
+          "SceneName": "Greymoor_16",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 33,
+      "x": -10.4284,
+      "y": -8.2743,
+      "save_entries": [
+        {
+          "SceneName": "Mosstown_02",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 34,
+      "x": 19.1094,
+      "y": -8.2126,
+      "save_entries": [
+        {
+          "SceneName": "Bone_East_26",
+          "ID": "Black_Thread_Core_Citadel"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 35,
+      "x": -2.8012,
+      "y": -8.6595,
+      "save_entries": [
+        {
+          "SceneName": "Bone_07",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 36,
+      "x": 2.22231317,
+      "y": -8.811536,
+      "wiki_x": 2.0678,
+      "wiki_y": -8.7827,
+      "save_entries": [
+        {
+          "SceneName": "Ant_04_left",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save. The wiki circle was off; x and y are from a marker placed in game at the real spot."
+    },
+    {
+      "id": 37,
+      "x": 6.7519,
+      "y": -9.2604,
+      "save_entries": [
+        {
+          "SceneName": "Ant_05b",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 38,
+      "x": -9.8274,
+      "y": -9.6302,
+      "save_entries": [
+        {
+          "SceneName": "Bone_04",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 39,
+      "x": 5.5809,
+      "y": -10.2311,
+      "save_entries": [
+        {
+          "SceneName": "Bone_East_05",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed, in a save where two masses and two markers went together (ids 39 and 43). Same scene as deepdocks.spawn.dash, 0.98 away."
+    },
+    {
+      "id": 40,
+      "x": 6.8136,
+      "y": -10.4931,
+      "save_entries": [
+        {
+          "SceneName": "Bone_East_03",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 41,
+      "x": 10.8659,
+      "y": -9.6456,
+      "save_entries": [
+        {
+          "SceneName": "Bone_East_17",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 42,
+      "x": -6.7304,
+      "y": -10.8629,
+      "save_entries": [
+        {
+          "SceneName": "Bone_02",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 43,
+      "x": 0.0647,
+      "y": -10.8166,
+      "save_entries": [
+        {
+          "SceneName": "Bone_09",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed, in a save where two masses and two markers went together (ids 39 and 43). The other of the two; Bone_East_05 is placed by its shared scene."
+    },
+    {
+      "id": 44,
+      "x": 11.775,
+      "y": -11.3097,
+      "save_entries": [
+        {
+          "SceneName": "Bone_East_02b",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 45,
+      "x": 3.131,
+      "y": -12.8505,
+      "save_entries": [
+        {
+          "SceneName": "Dock_04",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    },
+    {
+      "id": 46,
+      "x": -13.2018,
+      "y": -13.6672,
+      "save_entries": [
+        {
+          "SceneName": "Weave_03",
+          "ID": "Black_Thread_Core"
+        }
+      ],
+      "match": "confirmed",
+      "basis": "Destroyed on save 3 and its marker removed in the same save."
+    }
+  ],
+  "unmatched_save_entries": []
+}

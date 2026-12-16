@@ -1,4 +1,3 @@
-require 'open-uri'
 require 'nokogiri'
 require 'did_you_mean'
 require 'base64'
@@ -301,6 +300,8 @@ module Silkedit::Cheat
 
     def get_large_enemy_image(enemy_name, desired_filename)
       begin
+        # Loaded here, not at startup: fetching over HTTPS pulls in OpenSSL, which nothing else in silkedit needs.
+        require 'open-uri'
         page_url = "https://hollowknight.wiki/w/#{enemy_name}"
         html = URI.open(page_url, 'User-Agent' => 'Ruby/Nokogiri').read
         doc = Nokogiri::HTML(html)
@@ -325,7 +326,8 @@ module Silkedit::Cheat
           end
         end
         return true
-      rescue StandardError => _e
+      rescue StandardError, LoadError => _e
+        # LoadError covers a Ruby whose OpenSSL cannot be loaded: no image is fetched, and the caller carries on.
         return false
       end
     end

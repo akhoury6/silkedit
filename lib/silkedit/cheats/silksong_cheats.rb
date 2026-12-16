@@ -1,3 +1,4 @@
+require 'json'
 require 'yaml'
 
 module Silkedit::Cheat
@@ -293,6 +294,76 @@ module Silkedit::Cheat
       toggle = @data['playerData']['permadeathMode'] == 0
       Rbcli.log.info "Toggling permadeath mode #{toggle ? 'ON' : 'OFF'}", 'CHEATS'
       @data['playerData']['permadeathMode'] = toggle ? 1 : 0
+      :success
+    end
+
+    # The four Old Hearts, by cheat suffix and by the name the save gives them. Only one of them is ever kept as a
+    # memento: the one obtained after the other three were given up.
+    HEART_MEMENTOS = { 'flower' => 'Flower Heart', 'coral' => 'Coral Heart', 'hunter' => 'Hunter Heart', 'clover' => 'Clover Heart' }.freeze
+
+    # One cheat per heart: makes it the heart memento placed in the Bellhome, in place of any other heart there.
+    # Other mementos are left alone.
+    HEART_MEMENTOS.each do |suffix, heart|
+      define_method(:"memento_heart_#{suffix}") do
+        Rbcli.log.info "Applying cheat memento_heart_#{suffix}", 'CHEATS'
+        deposited = (@data['playerData']['MementosDeposited'] ||= {})
+        saved = (deposited['savedData'] ||= [])
+        saved.reject! { |memento| HEART_MEMENTOS.value?(memento['Name']) && memento['Name'] != heart }
+        entry = saved.find { |memento| memento['Name'] == heart }
+        saved << (entry = { 'Name' => heart }) if entry.nil?
+        entry['Data'] = { 'IsDeposited' => true, 'HasSeenInRelicBoard' => true }
+        :success
+      end
+    end
+
+    # Destroys every Void Mass, as listed in voidmasses.json, which also says how the save records them.
+    # - Each mass is marked destroyed in the scene data. The two on the Styx nest are recorded by one flag instead,
+    #   and are left out in Steel Soul Mode, where the nest and its masses do not exist.
+    # - The journal gains one kill for each mass this cheat destroyed, so masses already destroyed are not counted twice.
+    # - The Dark Hearts wish is started unless it was already started or completed. It keeps no count of its own: its
+    #   progress is the journal kills, which are raised to what the wish needs if they are still short of it.
+    def destroy_voidmasses
+      Rbcli.log.info 'Applying cheat destroy_voidmasses', 'CHEATS'
+      unless Silkedit::Cheat.get_game_act(@data) == 3
+        Rbcli.log.warn 'Void Masses only exist in Act 3.', 'CHEATS'
+        return :failed_hard_reqs
+      end
+      reference = JSON.parse(File.read(File.join(Silkedit::LIBDIR, 'config', 'silksong', 'voidmasses.json')))
+      per_mass, journal, quest, nest = reference['save_data'].values_at('per_mass', 'journal', 'quest', 'styx_nest')
+      pd = @data['playerData']
+      bools = (((@data['sceneData'] ||= {})['persistentBools'] ||= {})['serializedList'] ||= [])
+      destroyed = 0
+
+      reference['masses'].flat_map { |mass| mass['save_entries'] }.each do |mass|
+        next if mass['SceneName'] == nest['scene']
+        entry = bools.find { |bool| per_mass['match_on'].all? { |key| bool[key] == mass[key] } }
+        next if entry && entry['Value'] == true
+        bools << (entry = mass.dup) if entry.nil?
+        entry.merge!(per_mass['destroyed_entry'])
+        destroyed += 1
+      end
+
+      steel_soul = pd['permadeathMode'].to_i != 0
+      unless steel_soul || pd[nest['flag']] == true
+        pd[nest['flag']] = true
+        destroyed += nest['masses']
+      end
+
+      kill_list = ((pd['EnemyJournalKillData'] ||= {})['list'] ||= [])
+      kills = kill_list.find { |record| record['Name'] == journal['Name'] }
+      kill_list << (kills = { 'Name' => journal['Name'], 'Record' => journal['new_record'].dup }) if kills.nil?
+      kills['Record']['Kills'] = kills['Record']['Kills'].to_i + destroyed * journal['kills_per_mass']
+      kills['Record']['HasBeenSeen'] = true
+
+      quests = ((pd['QuestCompletionData'] ||= {})['savedData'] ||= [])
+      wish = quests.find { |q| q['Name'] == quest['Name'] }
+      quests << (wish = { 'Name' => quest['Name'], 'Data' => {} }) if wish.nil?
+      unless quest['completed_when'].any? { |key| wish['Data'][key] == true }
+        wish['Data'] = quest['started_data'].dup unless wish['Data']['IsAccepted'] == true
+        kills['Record']['Kills'] = [kills['Record']['Kills'], quest['kills_required']].max
+      end
+
+      Rbcli.log.info "Destroyed #{destroyed} Void Masses. Journal kills: #{kills['Record']['Kills']}", 'CHEATS'
       :success
     end
 

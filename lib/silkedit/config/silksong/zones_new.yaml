@@ -1,4 +1,17 @@
 ---
+# playerData keys that tell which act a save is in. A save is in the highest act
+# whose check passes; when none pass it is in act 1. "any" passes when at least
+# one listed key is true, "all" only when every listed key is true.
+act_keys:
+  2:
+    any:
+    - act2Started
+    - visitedCitadel
+    - defeatedLastJudge
+  3:
+    all:
+    - blackThreadWorld
+    - act3_wokeUp
 shortcuts:
   bonebottom: mossgrove.bench.bonebottom
   fleacamp1: marrow.bench.fleacamp_1
@@ -27,13 +40,14 @@ shortcuts:
   songclave: choralchambers.bench.songclave
   cogworkcore: cogworkcore.bench.core
   architect: underworks.bench.architect
-  mountfay: mountfay.tollbench.southwest
+  mountfay: mountfay.tollbench.cave
   faypeak: mountfay.bench.peak
   fleacamp3: blastedsteps.bench.fleacamp_3
   sauna: deepdocks.bench.sauna
   highhalls: highhalls.bench.ventrica
   ducts: putrifiedducts.tollbench.station
   fleatopia: putrifiedducts.bench.fleatopia
+  abyss: abyss.bench.south
   pharloombay: pharloombay.bench.town
   scourersfort_meego: pharloombay.bench.07_scourers_fort_meego
   scourersfort_east: pharloombay.bench.07_scourers_fort_east
@@ -52,6 +66,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker Init
             respawnType: 0
+        coordinates:
+          x: -13.28261
+          y: -13.386776
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -68,6 +85,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker Church
             respawnType: 0
+        coordinates:
+          x: -15.4502668
+          y: -11.2600231
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -83,6 +103,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -11.3478317
+          y: -8.381822
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -118,6 +141,9 @@ zonedata:
             extraRestZone: 3
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -18.7364922
+          y: -11.56729
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -139,6 +165,39 @@ zonedata:
         acts:
         - 1
         dlc: base_game
+      shamancrest:
+        description: Respawn point set on waking from the Shaman crest memory, reached
+          from the bench inside the chapel. Not a bench.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Tut_05
+            mapZone: 18
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Tut_05
+                ID: Snail_Collapse_wall
+                Value: true
+                Mutator: 0
+              - SceneName: Tut_05
+                ID: Snail_Collapse_wall (1)
+                Value: true
+                Mutator: 0
+              - SceneName: Tut_05
+                ID: Snail_Collapse_wall (2)
+                Value: true
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            completedMemory_shaman: true
+        acts:
+        - 3
+        dlc: base_game
     bench:
       chapel:
         description: Bench at the chapel, on the way to Bone Bottom.
@@ -150,10 +209,32 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -14.5953083
+          y: -11.91409
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+      chapel_inside:
+        description: Bench inside the chapel, in the room where the Snail Shamans
+          are met in act 3.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Tut_04
+            mapZone: 18
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: -15.9332161
+          y: -11.6676044
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
       bonebottom:
         description: Bench in Bone Bottom.
@@ -165,6 +246,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -12.3027258
+          y: -11.3277025
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -180,6 +264,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -9.899939
+          y: -8.70062351
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -197,6 +284,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -7.69816542
+          y: -11.3103409
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -215,7 +305,7 @@ zonedata:
       fleacamp_1:
         description: Bench at the flea caravan's first camp, in The Marrow. Only present
           while the caravan is still camped here. The same bench returns in act 3 as
-          the survivors' camp bench (see unconfirmed marrow.bench.survivors_camp).
+          the survivors' camp bench (marrow.bench.survivors_camp).
         data:
           playerData:
             atBench: true
@@ -224,12 +314,35 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -5.85051155
+          y: -10.40332
         soft_reqs: {}
         hard_reqs:
           playerData:
             CaravanTroupeLocation: 0
         acts:
         - 1
+        dlc: base_game
+      survivors_camp:
+        description: Bench at the survivors' camp in The Marrow in act 3. It is the
+          same bench as marrow.bench.fleacamp_1 (same scene, marker and map zone),
+          present in act 3 after the flea caravan has gone.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_10
+            mapZone: 2
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: -5.85051155
+          y: -10.40332
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
       shakra:
         description: Bench in The Marrow, near where Shakra is first met. A regular
@@ -242,6 +355,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -10.5477085
+          y: -9.425189
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -257,10 +373,33 @@ zonedata:
             extraRestZone: 10
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.727316
+          y: -10.219574
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+      jail_act3:
+        description: Bench at the bone jail in The Marrow as it reads in act 3. Same
+          room as marrow.bench.jail, but resting there in act 3 records a different
+          bench marker.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_12
+            mapZone: 2
+            extraRestZone: 10
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        coordinates:
+          x: -1.727316
+          y: -10.219574
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
     spawn:
       bellbeast:
@@ -274,6 +413,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Silk Heart Memory Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -8.84248352
+          y: -9.200473
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -293,6 +435,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -7.129712
+          y: -9.217415
         soft_reqs:
           playerData:
             bellShrineBoneForest: true
@@ -320,6 +465,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 2.65655279
+          y: -10.3578672
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -345,10 +493,82 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 4.55213451
+          y: -12.23186
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+      divingbell:
+        description: Bench inside the diving bell in the Deep Docks before its first
+          descent, reached in act 3 once Ballow has given the key and the diving bell
+          door is open. After the bell has been repaired use divingbell_repaired.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Diving_Bell
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 7.45694065
+          y: -14.8463879
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Dock_12
+                ID: Diving Bell Door
+                Value: true
+                Mutator: 0
+        hard_reqs:
+          playerData:
+            visitedAbyss: false
+        acts:
+        - 3
+        dlc: base_game
+      divingbell_repaired:
+        description: Bench inside the repaired diving bell in the Deep Docks. Ballow has
+          the bell ready once the Everbloom has been obtained.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Diving_Bell
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 7.45694065
+          y: -14.8463879
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CompletedRedMemory: true
+        acts:
+        - 3
+        dlc: base_game
+      fromabyss:
+        description: Bench in the Deep Docks at the top of the ascent out of the
+          Abyss, first rested at once the escape is complete.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dock_06_Church
+            mapZone: 15
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        coordinates:
+          x: 2.24123
+          y: -14.1456089
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
       sauna:
         description: Bench at the sauna in the Deep Docks.
@@ -360,6 +580,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 3.79705787
+          y: -13.9950523
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -376,6 +599,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 4.59799767
+          y: -10.2274485
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -393,6 +619,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 6.60605574
+          y: -11.5657387
         soft_reqs:
           playerData:
             bellShrineWilds: true
@@ -420,6 +649,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 8.027908
+          y: -10.28593
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -444,6 +676,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 13.7312813
+          y: -11.1245241
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -469,6 +704,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 14.01351
+          y: -9.633226
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -484,6 +722,9 @@ zonedata:
             extraRestZone: 2
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 16.16532
+          y: -12.2368813
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -499,10 +740,70 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 22.551899
+          y: -12.6953669
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+      sprintmaster:
+        description: Bench in the Sprintmaster's cave in the Far Fields.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Sprintmaster_Cave
+            mapZone: 16
+            extraRestZone: 20
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 23.3090343
+          y: -8.838383
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+      act3area:
+        description: Bench in the Far Fields, first reached in act 3.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Bone_East_27
+            mapZone: 16
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 17.5981369
+          y: -7.06361866
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+    spawn:
+      karmelita_memory_entrypoint:
+        description: Respawn point in the scene the save calls Ant_Queen, set on entering
+          the memory there (Memory_Ant_Queen). The save records HasStoredMemoryState
+          as true at the same moment.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Ant_Queen
+            mapZone: 16
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: 19.0283871
+          y: -7.781309
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
   greymoor:
     bench:
@@ -517,6 +818,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 14.4694223
+          y: -5.27426624
         soft_reqs:
           playerData:
             MapperLeftGreymoor: false
@@ -534,6 +838,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 7.34139538
+          y: -4.926355
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -550,6 +857,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 1.51688886
+          y: -6.393684
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -569,6 +879,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 13.7205276
+          y: -4.734074
         soft_reqs:
           playerData:
             bellShrineGreymoor: true
@@ -594,6 +907,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 17.3078957
+          y: -2.58748674
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -628,6 +944,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 1.40164721
+          y: -5.287701
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -644,6 +963,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 1.51688886
+          y: -6.393684
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -660,6 +982,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 0.802321434
+          y: -4.3843255
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -694,6 +1019,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.21372306
+          y: -6.50919533
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -712,6 +1040,9 @@ zonedata:
             extraRestZone: 21
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.21372306
+          y: -6.50919533
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -730,6 +1061,9 @@ zonedata:
             extraRestZone: 16
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.38627791
+          y: -5.87704
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -741,7 +1075,8 @@ zonedata:
     bellbench:
       widow:
         description: Bench at the bellshrine in Bellhart, where the Widow was fought.
-          Usable once the bellshrine has been rung.
+          Usable once the bellshrine has been rung. The bench is destroyed once
+          the black thread world begins, so this point only exists before then.
         data:
           playerData:
             atBench: true
@@ -750,6 +1085,9 @@ zonedata:
             extraRestZone: 9
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.22951055
+          y: -5.283919
         soft_reqs:
           playerData:
             bellShrineBellhart: true
@@ -763,13 +1101,14 @@ zonedata:
         hard_reqs:
           playerData:
             spinnerDefeated: true
+            blackThreadWorld: false
         acts:
         - 1
         dlc: base_game
     spawn:
       widow:
         description: Respawn point at the Widow's arena in the Bellhart bellshrine.
-          Taken from the old zone list, not read from a save in this playthrough.
+          Confirmed on a save in act 3, where the bellshrine bench beside it is destroyed.
         data:
           playerData:
             atBench: false
@@ -778,6 +1117,9 @@ zonedata:
             extraRestZone: 9
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -1.22951055
+          y: -5.283919
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -795,6 +1137,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -4.96711826
+          y: -4.984286
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -820,6 +1165,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -12.661726
+          y: -6.26134253
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -845,6 +1193,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -7.40848541
+          y: -3.412195
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -852,7 +1203,8 @@ zonedata:
         dlc: base_game
       witchchapel:
         description: Respawn point at the entrance and exit of the Chapel of the Witch
-          in Shellwood.
+          in Shellwood. The old list (shellwood.witch_crest_spawn) used the scene Shellwood_25
+          for this point.
         data:
           playerData:
             atBench: false
@@ -861,10 +1213,33 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -4.666603
+          y: -7.06646872
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 2
+        dlc: base_game
+      nyleth_memory_entrypoint:
+        description: Respawn point in the scene the save calls Shellwood_11b, set on entering
+          the memory there (Shellwood_11b_Memory). The save records HasStoredMemoryState
+          as true at the same moment.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Shellwood_11b
+            mapZone: 4
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: -11.0430965
+          y: -1.33915532
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
     bellbench:
       station:
@@ -878,6 +1253,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -10.8800659
+          y: -4.55326366
         soft_reqs:
           playerData:
             bellShrineShellwood: true
@@ -903,6 +1281,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -8.54582
+          y: -7.865548
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -910,6 +1291,22 @@ zonedata:
         dlc: base_game
   memory:
     spawn:
+      silkheart_1:
+        description: Respawn point inside the Silk Heart memory that follows the Bell
+          Beast. Data copied from the old list and confirmed by zoning a save to it.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Silk_Heart_BellBeast
+            mapZone: 33
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 1
+        dlc: base_game
       needolin:
         description: Respawn point inside the Needolin memory, entered after defeating
           the Widow in Bellhart.
@@ -974,6 +1371,22 @@ zonedata:
         acts:
         - 2
         dlc: base_game
+      redmemory:
+        description: Respawn point inside the Red Memory (the save calls the scene Memory_Red),
+          entered after the hearts have been given to the Snail Shamans.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Memory_Red
+            mapZone: 33
+            extraRestZone: 18
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
   huntersmarch:
     bench:
       trapped:
@@ -987,6 +1400,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 7.041645
+          y: -8.3016
         soft_reqs:
           playerData:
             antBenchTrapDefused: true
@@ -1025,6 +1441,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 10.8735342
+          y: -8.868054
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1033,8 +1452,8 @@ zonedata:
   sinnersroad:
     bench:
       east:
-        description: Bench in the east of Sinner's Road. Usable once the ambush fought
-          there has been won.
+        description: Bench in the east of Sinner's Road, in acts 1 and 2. Usable once the
+          ambush fought there has been won. In act 3 use east_act3.
         data:
           playerData:
             atBench: true
@@ -1043,12 +1462,63 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 16.46939
+          y: -2.687953
         soft_reqs:
           playerData:
             silkFarmBattle1_complete: true
-        hard_reqs: {}
+        hard_reqs:
+          playerData:
+            permadeathMode: 0
+            blackThreadWorld: false
         acts:
         - 1
+        dlc: base_game
+      east_act3:
+        description: Bench in the east of Sinner's Road, in act 3. Two Void Masses cover
+          the bench in act 3; usable once both have been destroyed.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dust_11
+            mapZone: 9
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 16.46939
+          y: -2.687953
+        soft_reqs:
+          playerData:
+            silkFarmBattle1_complete: true
+        hard_reqs:
+          playerData:
+            permadeathMode: 0
+            silkFarmAbyssCoresCleared: true
+        acts:
+        - 3
+        dlc: base_game
+      east_permadeathmode:
+        description: Second bench in the east of Sinner's Road, present in permadeath
+          (Steel Soul) mode.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Dust_11
+            mapZone: 9
+            extraRestZone: 0
+            respawnMarkerName: RestBench (1)
+            respawnType: 1
+        coordinates:
+          x: 16.46939
+          y: -2.687953
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            permadeathMode: 1
+        acts:
+        - 3
         dlc: base_game
     tollbench:
       west:
@@ -1062,6 +1532,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 9.932051
+          y: -2.25350261
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -1090,6 +1563,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -14.7513447
+          y: -3.82763815
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -1115,6 +1591,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -14.2458305
+          y: -0.487666726
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -1141,6 +1620,9 @@ zonedata:
             extraRestZone: 1
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -19.5723438
+          y: -1.7119956
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1158,6 +1640,9 @@ zonedata:
             extraRestZone: 4
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -9.827375
+          y: 0.6951964
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -1177,6 +1662,9 @@ zonedata:
             extraRestZone: 4
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -9.827375
+          y: 0.6951964
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1195,6 +1683,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -10.538518
+          y: -13.6566687
         soft_reqs:
           playerData:
             wokeLiftWeaver: true
@@ -1221,6 +1712,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -8.589029
+          y: -13.9100218
         soft_reqs:
           playerData:
             wokeLiftWeaver: true
@@ -1281,6 +1775,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -8.350406
+          y: 4.52647066
         soft_reqs:
           sceneData:
             persistentBools:
@@ -1311,6 +1808,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -8.350406
+          y: 4.52647066
         soft_reqs:
           sceneData:
             persistentBools:
@@ -1341,6 +1841,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -8.806909
+          y: 7.071314
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1357,6 +1860,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -11.2895441
+          y: 8.871742
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1373,6 +1879,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench (1)
             respawnType: 1
+        coordinates:
+          x: -10.4595537
+          y: 8.193237
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1388,6 +1897,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -10.093256
+          y: 4.842149
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1406,6 +1918,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 12.8996115
+          y: 0.0249433517
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -1432,6 +1947,9 @@ zonedata:
             extraRestZone: 6
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 10.0664806
+          y: 0.153516367
         soft_reqs:
           sceneData:
             persistentBools:
@@ -1454,6 +1972,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 20.05151
+          y: 4.22093153
         soft_reqs:
           sceneData:
             persistentBools:
@@ -1477,6 +1998,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 16.7223873
+          y: 6.25775576
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -1496,6 +2020,9 @@ zonedata:
             extraRestZone: 6
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 10.0698557
+          y: 0.7419498
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1514,6 +2041,9 @@ zonedata:
             extraRestZone: 17
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 6.80492
+          y: 4.06278133
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1530,6 +2060,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -3.24388313
+          y: 2.70876932
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1545,6 +2078,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -2.88892
+          y: 5.41684961
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1561,6 +2097,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -3.97412515
+          y: 8.017422
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1576,6 +2115,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 0.742017746
+          y: 5.933537
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1591,6 +2133,9 @@ zonedata:
             extraRestZone: 11
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 8.665577
+          y: 8.16225052
         soft_reqs:
           playerData:
             visitedEnclave: true
@@ -1610,6 +2155,9 @@ zonedata:
             extraRestZone: 12
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 8.665577
+          y: 8.16225052
         soft_reqs:
           playerData:
             bellShrineEnclave: true
@@ -1638,6 +2186,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -18.3865261
+          y: -7.554722
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1654,6 +2205,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -23.3460083
+          y: -8.772183
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1672,10 +2226,32 @@ zonedata:
             extraRestZone: 5
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 4.7324357
+          y: 13.2058229
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 1
+        dlc: base_game
+      destroyed_challenge:
+        description: Bench in the ruined Cradle, in the scene the save calls Cradle_Destroyed_Challenge_Bench.
+          First rested at in act 3, after gaining the Pale Nails skill.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Cradle_Destroyed_Challenge_Bench
+            mapZone: 29
+            extraRestZone: 19
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 3.79006028
+          y: 16.1212845
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
     spawn:
       lace:
@@ -1689,12 +2265,52 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Silk Heart Memory Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 2.754784
+          y: 13.124218
         soft_reqs: {}
         hard_reqs:
           playerData:
             defeatedLaceTower: true
         acts:
         - 2
+        dlc: base_game
+      destroyed:
+        description: Respawn point in the destroyed Cradle, where Hornet wakes at the
+          start of act 3 after Grand Mother Silk is snared.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Song_Tower_Destroyed
+            mapZone: 29
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: 2.754784
+          y: 13.124218
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+      palenails:
+        description: Respawn point set on gaining the Pale Nails skill in the ruined Cradle, in act 3.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Cradle_03_Destroyed
+            mapZone: 29
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: 2.65080047
+          y: 15.9640913
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
   underworks:
     bench:
@@ -1708,6 +2324,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -4.935349
+          y: -1.18686473
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1724,6 +2343,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -1.03874588
+          y: 1.35050678
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1740,6 +2362,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench (1)
             respawnType: 1
+        coordinates:
+          x: -1.03874588
+          y: 1.35050678
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1756,6 +2381,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench (2)
             respawnType: 1
+        coordinates:
+          x: -1.03874588
+          y: 1.35050678
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1771,6 +2399,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 3.4616816
+          y: 1.293787
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1788,6 +2419,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 3.27880764
+          y: 0.462660134
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1839,6 +2473,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker Architect Door
             respawnType: 0
+        coordinates:
+          x: 3.25588465
+          y: 1.65103233
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1857,6 +2494,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 1.41216457
+          y: 4.352081
         soft_reqs:
           playerData:
             collectedWardKey: true
@@ -1891,6 +2531,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 2.25263953
+          y: 7.693801
         soft_reqs:
           sceneData:
             persistentBools:
@@ -1915,6 +2558,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 2.71671438
+          y: 11.74721
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1932,6 +2578,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Interim Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 2.716181
+          y: 8.097899
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1949,6 +2598,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 10.2412424
+          y: 6.46831656
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1964,6 +2616,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 11.4135094
+          y: 4.083132
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -1982,6 +2637,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -13.8349934
+          y: 4.83823156
         soft_reqs:
           playerData:
             MapperLeftPeak: false
@@ -2000,6 +2658,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -13.0054846
+          y: 8.839256
         soft_reqs:
           sceneData:
             persistentBools:
@@ -2026,13 +2687,16 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench (1)
             respawnType: 1
+        coordinates:
+          x: -12.6189852
+          y: 12.4395523
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 2
         dlc: base_game
     tollbench:
-      southwest:
+      cave:
         description: Toll bench in the southwest of Mount Fay. Usable once the toll
           has been paid.
         data:
@@ -2043,6 +2707,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -20.7617226
+          y: 6.19884157
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -2069,6 +2736,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: -12.37299
+          y: 13.1859112
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -2087,6 +2757,9 @@ zonedata:
             extraRestZone: 15
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -9.095211
+          y: 2.39233017
         soft_reqs:
           sceneData:
             persistentBools:
@@ -2109,10 +2782,33 @@ zonedata:
             extraRestZone: 13
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: -20.0474834
+          y: 3.90840435
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 2
+        dlc: base_game
+    spawn:
+      khann_memory_entrypoint:
+        description: Respawn point in the scene the save calls Coral_Tower_01, set on entering
+          the memory there (Memory_Coral_Tower).
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Coral_Tower_01
+            mapZone: 32
+            extraRestZone: 13
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: -20.0474834
+          y: 3.90840435
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
   wispthicket:
     bench:
@@ -2127,6 +2823,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 4.13249
+          y: -2.50803232
         soft_reqs:
           sceneData:
             persistentBools:
@@ -2151,6 +2850,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 1.25151336
+          y: 8.563737
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -2169,6 +2871,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 5.39762354
+          y: 8.693664
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -2187,6 +2892,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 16.951931
+          y: 8.933095
         soft_reqs:
           playerData:
             hasActivatedBellBench: true
@@ -2212,6 +2920,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 14.0822315
+          y: 7.19432449
         soft_reqs: {}
         hard_reqs: {}
         acts:
@@ -2229,6 +2940,9 @@ zonedata:
             extraRestZone: 7
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 22.0402565
+          y: 7.40232754
         soft_reqs: {}
         hard_reqs:
           playerData:
@@ -2236,6 +2950,28 @@ zonedata:
             FleaGamesCanStart: false
         acts:
         - 2
+        dlc: base_game
+      fleafestival:
+        description: Bench at Fleatopia once the flea games can start, when the camp
+          is set up for the flea festival. Same place as putrifiedducts.bench.fleatopia.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Aqueduct_05
+            mapZone: 38
+            extraRestZone: 8
+            respawnMarkerName: RestBench Festival
+            respawnType: 1
+        coordinates:
+          x: 22.0402565
+          y: 7.40232754
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CaravanTroupeLocation: 3
+            FleaGamesCanStart: true
+        acts:
+        - 3
         dlc: base_game
     spawn:
       fleacamp_4:
@@ -2249,10 +2985,165 @@ zonedata:
             extraRestZone: 7
             respawnMarkerName: Death Respawn Marker
             respawnType: 0
+        coordinates:
+          x: 22.0402565
+          y: 7.40232754
         soft_reqs: {}
         hard_reqs: {}
         acts:
         - 2
+        dlc: base_game
+  abyss:
+    bench:
+      divingbell_broken:
+        description: Bench inside the diving bell after it has come down into the
+          Abyss, where Hornet wakes at the end of the descent from the Deep Docks.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Diving_Bell_Abyss
+            mapZone: 37
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 7.41134071
+          y: -17.7560844
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            SeenDivingBellGoneAbyss: false
+        acts:
+        - 3
+        dlc: base_game
+      divingbell_fixed:
+        description: Bench inside the repaired diving bell at its stop in the Abyss, reached
+          by riding the bell down from the Deep Docks in act 3 after its repair.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Room_Diving_Bell_Abyss_Fixed
+            mapZone: 37
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 7.446347
+          y: -17.74144
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            CompletedRedMemory: true
+        acts:
+        - 3
+        dlc: base_game
+      south:
+        description: Bench in the Abyss, the first bench rested at after leaving
+          the fallen diving bell. Named south after the old list.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Abyss_12
+            mapZone: 37
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 1.77998066
+          y: -20.4842987
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+      north:
+        description: Bench in the Abyss, rested at on the climb out after obtaining
+          the Silk Soar. Named north after the old list.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Abyss_09
+            mapZone: 37
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 2.11510944
+          y: -16.57939
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+    spawn:
+      silksoar:
+        description: Respawn point in the Abyss set on obtaining the Silk Soar. Not
+          a bench.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Abyss_08
+            mapZone: 37
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: 6.22079134
+          y: -20.2913857
+        soft_reqs: {}
+        hard_reqs:
+          playerData:
+            hasSuperJump: true
+        acts:
+        - 3
+        dlc: base_game
+  verdania:
+    bench:
+      ruins:
+        description: Bench in Verdania, in the scene the save calls Clover_20. First rested at in act 3.
+        data:
+          playerData:
+            atBench: true
+            respawnScene: Clover_20
+            mapZone: 21
+            extraRestZone: 0
+            respawnMarkerName: RestBench
+            respawnType: 1
+        coordinates:
+          x: 23.9187737
+          y: -4.80050039
+        soft_reqs:
+          sceneData:
+            persistentBools:
+              serializedList:
+              - SceneName: Clover_01
+                ID: Breakable Wall_Silhouette
+                Value: true
+                Mutator: 0
+        hard_reqs: {}
+        acts:
+        - 3
+        dlc: base_game
+    spawn:
+      green_prince_memory_entrypoint:
+        description: Respawn point in Verdania, in the scene the save calls Clover_01, set on entering
+          the memory of Lost Verdania from beside the Green Prince. The save records HasStoredMemoryState
+          as true at the same moment.
+        data:
+          playerData:
+            atBench: false
+            respawnScene: Clover_01
+            mapZone: 21
+            extraRestZone: 0
+            respawnMarkerName: Death Respawn Marker
+            respawnType: 0
+        coordinates:
+          x: 20.6792011
+          y: -4.9877305
+        soft_reqs: {}
+        hard_reqs: {}
+        acts:
+        - 3
         dlc: base_game
   pharloombay:
     bench:
@@ -2283,6 +3174,9 @@ zonedata:
             extraRestZone: 0
             respawnMarkerName: RestBench
             respawnType: 1
+        coordinates:
+          x: 23.3295822
+          y: 0.97741574
         soft_reqs:
           playerData:
             bayIntroSequenceCompleted: true
@@ -3245,64 +4139,4 @@ zonedata:
         acts:
         - 2
         dlc: sea_of_sorrow
-unconfirmed:
-  memory:
-    spawn:
-      silkheart_1:
-        description: Respawn point inside the Silk Heart memory that follows the Bell
-          Beast. Copied from the old list; not yet read from a save.
-        data:
-          playerData:
-            atBench: false
-            respawnScene: Memory_Silk_Heart_BellBeast
-            mapZone: 33
-            extraRestZone: 0
-            respawnMarkerName: Death Respawn Marker
-            respawnType: 0
-        soft_reqs: {}
-        hard_reqs: {}
-        acts:
-        - 1
-        dlc: base_game
-  marrow:
-    bench:
-      survivors_camp:
-        description: Bench at the survivors' camp in The Marrow in act 3. It is the
-          same bench as marrow.bench.fleacamp_1; save 2 was read resting at Bone_10
-          RestBench in act 3 with the caravan long gone. mapZone and extraRestZone
-          are copied from fleacamp_1. The hard requirement is a guess that the camp
-          is present for all of act 3; seenBonetownDestroyed is another candidate.
-          Not yet verified on save 3.
-        data:
-          playerData:
-            atBench: true
-            respawnScene: Bone_10
-            mapZone: 2
-            extraRestZone: 0
-            respawnMarkerName: RestBench
-            respawnType: 1
-        soft_reqs: {}
-        hard_reqs:
-          playerData:
-            blackThreadWorld: true
-        acts:
-        - 3
-        dlc: base_game
-  sinnersroad:
-    bench:
-      east_permadeathmode:
-        description: Second bench in the east of Sinner's Road, present in permadeath
-          mode. Copied from the old list; not yet read from a permadeath save.
-        data:
-          playerData:
-            atBench: true
-            respawnScene: Dust_11
-            mapZone: 9
-            extraRestZone: 0
-            respawnMarkerName: RestBench (1)
-            respawnType: 1
-        soft_reqs: {}
-        hard_reqs: {}
-        acts:
-        - 1
-        dlc: base_game
+unconfirmed: {}

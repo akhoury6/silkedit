@@ -896,6 +896,8 @@ cheats:
       playerData:
         ArchitectMentionedWebShot: true
         ForgeDaughterMentionedWebShot: true
+        MottledChildGivenTool: true
+        MottledChildNewTool: true
         Tools:
           savedData:
           - Name: Bone Necklace
